@@ -1,0 +1,2001 @@
+id_venta,fecha,producto,categoria,cantidad,precio_unitario,costo_envio,ciudad
+1554,2025-10-01,Mancuernas,Deportes,2,71100,25000,Cali
+2515,06/09/2025,Chaqueta,Ropa,2,448900,25000,
+2434,2025-03-08,"Televisor 55""",Electrónica,3,2961000,12000,Cali
+1867,2025-06-16,Tablet,Electrónica,5,1732500,0,Barranquilla
+1265,29/01/2025,Esterilla de yoga,Deportes,1,140200,20000,Medellín
+1716,2025-07-23,Esterilla de yoga,Deportes,5,45900,0,Bogotá
+1944,2025-03-11,Bicicleta,Deportes,4,1652100,25000,Medellín
+1518,2025-01-07,Chaqueta,Ropa,5,305900,20000,Barranquilla
+1924,26/01/2025,Licuadora,Hogar,3,176800,0,Barranquilla
+2276,2025-07-24,Sartén antiadherente,Hogar,5,60900,8000,Cali
+2354,27/02/2025,Camiseta,Ropa,1,47500,12000,Medellín
+2034,2025-06-25,Esterilla de yoga,Deportes,5,68800,20000,Bogotá
+2115,2025-09-02,Mancuernas,Deportes,3,88200,8000,Medellín
+2180,2025-11-13,Tablet,Electrónica,5,761800,20000,Bogotá
+2493,2025-03-25,Camiseta,Ropa,5,44400,0,
+2589,16/09/2025,Vestido,Ropa,1,240700,8000,Medellín
+1090,2025-06-27,Tablet,Electrónica,5,2087000,15000,Cali
+1770,2025-03-30,Audífonos inalámbricos,Electrónica,4,492300,25000,Bogotá
+1912,2025-07-20,Jean,Ropa,5,199000,0,Barranquilla
+1686,2025-05-12,Camiseta,Ropa,5,78200,20000,Cali
+2561,07/09/2025,Juego de sábanas,Hogar,4,241200,15000,Barranquilla
+1664,2025-09-01,Aspiradora,Hogar,5,341500,20000,
+1540,2025-11-30,Chaqueta,Ropa,3,346800,8000,Medellín
+2534,2025-11-16,Balón de fútbol,Deportes,5,114500,0,Barranquilla
+2908,03/10/2025,Zapatos casuales,Ropa,1,370000,0,Barranquilla
+2070,15/08/2025,Tablet,Electrónica,4,2247200,0,
+2077,2025-11-29,Smartphone,Electrónica,2,1648500,20000,Barranquilla
+2130,2025-11-19,Audífonos inalámbricos,Electrónica,4,84100,15000,Barranquilla
+2489,2025-03-06,Camiseta,Ropa,2,61300,15000,Bogotá
+1548,2025-12-15,Bicicleta,Deportes,4,1901100,20000,Cali
+2430,2025-07-06,Audífonos inalámbricos,Electrónica,3,137200,12000,Barranquilla
+1701,18/04/2025,Jean,Ropa,4,164800,25000,Cali
+2862,2025-04-21,Audífonos inalámbricos,Electrónica,4,378100,12000,Medellín
+2227,2025-11-14,Chaqueta,Ropa,4,276300,8000,Medellín
+1215,14/12/2025,Audífonos inalámbricos,Electrónica,4,129100,12000,Cali
+2402,2025-03-26,Smartphone,Electrónica,5,4290500,0,Bogotá
+1004,2025-06-22,Chaqueta,Ropa,1,196600,0,Barranquilla
+2069,2025-07-16,Smartphone,Electrónica,3,1661300,25000,Cali
+2915,2025-10-25,Tenis para correr,Deportes,4,456200,0,Barranquilla
+2709,2025-05-29,Smartphone,Electrónica,2,2099500,20000,Bogotá
+2244,2025-11-22,Chaqueta,Ropa,2,329900,0,Medellín
+1370,2025-02-16,Tenis para correr,Deportes,1,362300,12000,
+2848,2025-10-01,Vestido,Ropa,3,253800,0,Medellín
+2467,26/04/2025,Lámpara de mesa,Hogar,4,146600,25000,Bogotá
+1978,18/08/2025,Chaqueta,Ropa,5,194400,8000,Cali
+2243,2025-03-08,Balón de fútbol,Deportes,2,65400,8000,Barranquilla
+2846,2025-12-10,Portátil,Electrónica,4,4580700,15000,Bogotá
+2781,2025-03-14,Zapatos casuales,Ropa,3,289100,20000,Medellín
+2750,2025-08-26,Sartén antiadherente,Hogar,3,69700,25000,Bogotá
+1399,24/11/2025,Vestido,Ropa,3,211400,20000,Barranquilla
+2466,13/01/2025,Licuadora,Hogar,2,421000,15000,Barranquilla
+1990,28/10/2025,Mancuernas,Deportes,5,102100,0,Medellín
+2415,2025-06-03,Sartén antiadherente,Hogar,3,117200,15000,Medellín
+2113,2025-09-20,Mancuernas,Deportes,3,91400,15000,Medellín
+1857,2025-04-12,Chaqueta,Ropa,5,249700,0,Barranquilla
+2674,14/07/2025,Aspiradora,Hogar,1,827700,20000,Barranquilla
+2124,12/11/2025,Zapatos casuales,Ropa,3,331400,25000,Barranquilla
+2093,2025-06-12,Vestido,Ropa,5,120300,15000,Medellín
+2453,2025-11-21,Tenis para correr,Deportes,5,591500,20000,Medellín
+1986,2025-11-05,Bicicleta,Deportes,5,1879000,20000,Bogotá
+1086,28/02/2025,Juego de sábanas,Hogar,5,150000,8000,Barranquilla
+1268,2025-10-31,Tablet,Electrónica,5,1817900,8000,Medellín
+1786,2025-03-14,Esterilla de yoga,Deportes,1,120300,15000,Bogotá
+2104,11/02/2025,Audífonos inalámbricos,Electrónica,4,160000,25000,Barranquilla
+1729,2025-08-22,Lámpara de mesa,Hogar,5,62100,15000,Cali
+2344,30/04/2025,Audífonos inalámbricos,Electrónica,5,432500,15000,Barranquilla
+2899,22/12/2025,Jean,Ropa,2,206400,8000,Cali
+1161,2025-01-20,Smartphone,Electrónica,3,872300,15000,Bogotá
+1441,2025-10-02,Mancuernas,Deportes,5,89000,20000,Medellín
+2588,2025-04-17,Sartén antiadherente,Hogar,5,67800,20000,Cali
+1712,2025-05-30,Lámpara de mesa,Hogar,3,94100,20000,Barranquilla
+1824,2025-01-17,Audífonos inalámbricos,Electrónica,5,99100,20000,Cali
+2864,10/01/2025,Camiseta,Ropa,4,54400,25000,Medellín
+1992,2025-05-20,"Televisor 55""",Electrónica,4,2496100,8000,Barranquilla
+2518,2025-04-19,Mancuernas,Deportes,1,119100,25000,Barranquilla
+2540,2025-08-09,Jean,Ropa,2,243100,20000,Barranquilla
+2027,2025-07-26,Lámpara de mesa,Hogar,1,76000,8000,Barranquilla
+2627,13/04/2025,Jean,Ropa,3,150800,12000,Bogotá
+1103,2025-09-26,Tenis para correr,Deportes,5,526100,12000,Bogotá
+1101,2025-05-19,Chaqueta,Ropa,3,360900,12000,Medellín
+1696,2025-10-23,Vestido,Ropa,2,141100,0,Barranquilla
+1825,2025-08-02,Camiseta,Ropa,2,32900,8000,Cali
+2818,2025-09-25,Chaqueta,Ropa,4,381700,25000,Medellín
+1710,2025-08-26,Portátil,Electrónica,2,4416000,8000,Cali
+1530,16/09/2025,Chaqueta,Ropa,4,-397100,25000,Bogotá
+2174,2025-09-08,Jean,Ropa,1,111100,0,
+2054,23/11/2025,Sartén antiadherente,Hogar,5,95500,20000,Barranquilla
+1261,2025-10-10,Vestido,Ropa,2,274800,20000,Bogotá
+2036,2025-01-17,Mancuernas,Deportes,2,175700,20000,Cali
+2732,2025-05-21,Jean,Ropa,4,100200,15000,Medellín
+1248,2025-12-05,Camiseta,Ropa,3,34800,12000,Barranquilla
+1665,2025-03-08,"Televisor 55""",Electrónica,5,2619800,20000,Bogotá
+2390,2025-06-11,Sartén antiadherente,Hogar,4,189700,15000,Bogotá
+1356,2025-09-26,Licuadora,Hogar,2,423000,8000,Medellín
+1193,06/09/2025,Vestido,Ropa,5,242200,15000,Barranquilla
+2322,2025-10-17,"Televisor 55""",Electrónica,2,2454200,8000,Barranquilla
+1550,2025-08-23,Esterilla de yoga,Deportes,2,138200,12000,Medellín
+2172,2025-07-11,Audífonos inalámbricos,Electrónica,3,238600,12000,Barranquilla
+1791,2025-10-15,Aspiradora,Hogar,1,1168500,0,Medellín
+1688,2025-02-04,Portátil,Electrónica,4,2376700,25000,Medellín
+1274,2025-06-13,Zapatos casuales,Ropa,2,266000,15000,Bogotá
+2503,2025-11-09,Bicicleta,Deportes,5,1259400,0,Medellín
+1270,2025-11-24,Aspiradora,Hogar,1,645800,15000,Cali
+2038,20/10/2025,Esterilla de yoga,Deportes,4,115400,15000,Medellín
+1970,2025-01-11,Mancuernas,Deportes,3,239700,8000,Bogotá
+2075,27/01/2025,Vestido,Ropa,2,249900,25000,Barranquilla
+1547,2025-03-02,Zapatos casuales,Ropa,4,196500,0,Bogotá
+2773,2025-05-10,Licuadora,Hogar,4,373200,12000,Cali
+2528,2025-04-08,Bicicleta,Deportes,5,1565800,0,Cali
+2382,2025-12-03,Zapatos casuales,Ropa,1,164600,8000,Cali
+1773,2025-09-26,Portátil,Electrónica,1,2121900,12000,Medellín
+2047,2025-04-16,Balón de fútbol,Deportes,3,139800,15000,Cali
+1756,2025-11-24,Balón de fútbol,Deportes,1,110800,12000,Barranquilla
+2156,04/06/2025,Vestido,Ropa,1,268300,0,Cali
+2119,2025-07-21,Bicicleta,Deportes,1,2529600,0,Barranquilla
+2300,19/10/2025,Tablet,Electrónica,2,2103400,12000,
+1507,2025-03-29,Licuadora,Hogar,3,128500,0,Barranquilla
+2066,29/10/2025,Mancuernas,Deportes,1,128500,15000,Cali
+1052,28/07/2025,Zapatos casuales,Ropa,5,349900,25000,
+2387,2025-05-14,Balón de fútbol,Deportes,4,-121500,25000,Medellín
+2866,2025-04-24,Licuadora,Hogar,1,354000,20000,Cali
+1545,2025-05-13,Portátil,Electrónica,5,2424600,8000,Cali
+1841,2025-07-12,Camiseta,Ropa,5,-50300,8000,Barranquilla
+2806,23/05/2025,Camiseta,Ropa,2,81500,25000,Bogotá
+2650,2025-12-04,Lámpara de mesa,Hogar,3,-166700,15000,Bogotá
+2511,2025-02-23,Aspiradora,Hogar,3,257500,15000,Medellín
+2596,29/11/2025,Chaqueta,Ropa,4,179300,25000,Barranquilla
+2003,2025-10-06,Tablet,Electrónica,3,2030000,12000,Cali
+1979,2025-09-13,"Televisor 55""",Electrónica,2,2487800,15000,Cali
+2937,2025-10-07,Bicicleta,Deportes,3,1521300,20000,
+1159,2025-08-30,Camiseta,Ropa,1,70500,20000,Cali
+2451,2025-01-30,Esterilla de yoga,Deportes,1,72400,12000,Medellín
+2556,20/03/2025,Tablet,Electrónica,2,1572300,12000,Bogotá
+2361,12/07/2025,Sartén antiadherente,Hogar,1,99600,12000,Medellín
+1988,2025-06-07,Audífonos inalámbricos,Electrónica,4,259400,20000,Bogotá
+1639,2025-03-28,Chaqueta,Ropa,1,437600,12000,Medellín
+1137,2025-06-19,Aspiradora,Hogar,1,-1167100,15000,Bogotá
+2191,2025-02-03,Vestido,Ropa,4,217200,0,Barranquilla
+1856,2025-04-02,"Televisor 55""",Electrónica,5,2525000,20000,Barranquilla
+2452,2025-01-09,Jean,Ropa,5,123500,25000,
+1973,2025-06-06,Tenis para correr,Deportes,2,455300,12000,Medellín
+1299,2025-12-02,Audífonos inalámbricos,Electrónica,3,560500,25000,Barranquilla
+1876,2025-07-16,Bicicleta,Deportes,3,1214100,15000,Medellín
+2313,2025-04-12,Mancuernas,Deportes,2,141600,15000,Medellín
+2485,2025-06-03,Aspiradora,Hogar,4,913600,15000,Cali
+2543,2025-03-06,Licuadora,Hogar,5,354300,0,Barranquilla
+2374,2025-02-12,Camiseta,Ropa,1,37200,15000,Medellín
+2538,2025-08-01,Chaqueta,Ropa,2,401500,0,Barranquilla
+1860,07/12/2025,Vestido,Ropa,3,132200,12000,Barranquilla
+2939,2025-04-27,Juego de sábanas,Hogar,4,121000,12000,Cali
+1028,2025-07-28,Bicicleta,Deportes,2,2526200,0,Bogotá
+2028,2025-10-25,Tenis para correr,Deportes,5,544200,12000,Barranquilla
+2867,2025-11-01,Esterilla de yoga,Deportes,3,86300,20000,Barranquilla
+2712,2025-10-22,Smartphone,Electrónica,5,2848500,25000,
+2327,2025-08-07,Sartén antiadherente,Hogar,3,78200,25000,
+2184,28/09/2025,Sartén antiadherente,Hogar,3,54100,15000,Cali
+1100,11/10/2025,Zapatos casuales,Ropa,5,215900,12000,Barranquilla
+1449,29/01/2025,Mancuernas,Deportes,4,187500,20000,Medellín
+1076,2025-06-19,Licuadora,Hogar,5,256900,15000,
+1037,2025-09-15,"Televisor 55""",Electrónica,5,2793100,8000,Bogotá
+2936,21/10/2025,Juego de sábanas,Hogar,2,172100,20000,Bogotá
+2299,22/04/2025,Camiseta,Ropa,4,-34000,12000,Barranquilla
+1010,2025-05-19,Juego de sábanas,Hogar,5,147800,8000,Cali
+2755,2025-07-29,Camiseta,Ropa,2,48500,20000,Medellín
+1225,2025-07-15,Mancuernas,Deportes,5,247000,20000,Barranquilla
+1616,20/04/2025,Audífonos inalámbricos,Electrónica,3,195000,12000,Cali
+2919,2025-04-04,Vestido,Ropa,4,115600,0,Cali
+1694,2025-10-05,Portátil,Electrónica,1,4416700,15000,Cali
+2010,2025-03-08,Lámpara de mesa,Hogar,1,64400,15000,Bogotá
+1552,2025-03-28,Portátil,Electrónica,5,3021500,8000,Barranquilla
+2056,2025-02-02,Vestido,Ropa,2,184400,15000,Cali
+2026,2025-02-22,Mancuernas,Deportes,2,229900,0,Cali
+2527,07/04/2025,"Televisor 55""",Electrónica,4,2171700,25000,Medellín
+1769,17/02/2025,Lámpara de mesa,Hogar,5,170700,15000,Medellín
+2238,20/11/2025,Lámpara de mesa,Hogar,5,113300,12000,Bogotá
+1114,2025-12-26,Lámpara de mesa,Hogar,4,154600,0,Medellín
+1895,2025-09-30,Mancuernas,Deportes,2,-139300,15000,Barranquilla
+1247,2025-11-05,Portátil,Electrónica,2,2223600,20000,Cali
+1298,2025-03-16,Tenis para correr,Deportes,3,629600,0,Cali
+1900,20/12/2025,Aspiradora,Hogar,2,570500,12000,Bogotá
+2187,2025-04-03,Tablet,Electrónica,1,2426100,25000,Bogotá
+2491,2025-07-27,Tenis para correr,Deportes,4,493700,8000,Bogotá
+2032,2025-06-17,Sartén antiadherente,Hogar,2,-152800,12000,Bogotá
+2746,26/10/2025,Zapatos casuales,Ropa,2,218900,25000,Cali
+1875,2025-08-11,Vestido,Ropa,5,-183400,8000,Medellín
+2888,2025-07-28,"Televisor 55""",Electrónica,5,2959400,15000,Barranquilla
+2611,2025-11-02,Zapatos casuales,Ropa,4,321400,0,Cali
+2088,2025-06-15,"Televisor 55""",Electrónica,4,2597100,25000,Medellín
+1451,2025-01-07,Aspiradora,Hogar,2,252400,0,Barranquilla
+2239,2025-03-31,Smartphone,Electrónica,2,1451700,12000,Medellín
+2838,06/02/2025,Esterilla de yoga,Deportes,3,83300,15000,Bogotá
+1067,2025-04-26,Smartphone,Electrónica,2,3256600,8000,Bogotá
+1501,2025-03-29,Camiseta,Ropa,4,34500,8000,Bogotá
+1428,2025-03-03,"Televisor 55""",Electrónica,4,2982500,25000,
+2247,2025-09-23,Esterilla de yoga,Deportes,4,81200,8000,Cali
+1934,03/01/2025,Audífonos inalámbricos,Electrónica,5,260900,8000,Medellín
+1226,2025-03-12,Juego de sábanas,Hogar,3,212200,0,Barranquilla
+1985,2025-10-03,Jean,Ropa,4,83800,25000,Bogotá
+1111,2025-02-20,Tablet,Electrónica,2,2424200,25000,Medellín
+1418,2025-05-23,"Televisor 55""",Electrónica,3,2484800,15000,Barranquilla
+1379,2025-04-13,Zapatos casuales,Ropa,4,366300,12000,Medellín
+2741,2025-12-28,Portátil,Electrónica,5,2311800,12000,Medellín
+2679,06/03/2025,Licuadora,Hogar,4,145300,8000,Cali
+2107,15/07/2025,Tablet,Electrónica,1,2408600,15000,Cali
+1139,2025-07-23,Chaqueta,Ropa,1,337000,12000,Barranquilla
+2665,2025-05-29,Camiseta,Ropa,3,43400,15000,
+2889,2025-10-03,Portátil,Electrónica,1,-5826100,25000,Bogotá
+1774,2025-03-20,Zapatos casuales,Ropa,1,301400,25000,Barranquilla
+2842,2025-08-06,Vestido,Ropa,2,240400,12000,Cali
+1181,10/06/2025,Balón de fútbol,Deportes,3,90600,12000,Medellín
+1955,26/10/2025,Sartén antiadherente,Hogar,1,195800,15000,Barranquilla
+2368,22/10/2025,Licuadora,Hogar,1,239500,25000,Medellín
+1543,20/10/2025,Balón de fútbol,Deportes,2,125800,12000,Medellín
+1203,2025-06-23,Portátil,Electrónica,2,5469200,12000,Medellín
+1093,2025-10-03,Zapatos casuales,Ropa,4,330100,15000,Barranquilla
+1127,2025-11-19,Balón de fútbol,Deportes,5,53800,8000,Medellín
+1819,03/04/2025,Vestido,Ropa,1,156400,8000,Medellín
+1006,2025-05-31,Portátil,Electrónica,5,2223100,12000,Medellín
+2774,2025-10-17,Licuadora,Hogar,5,226100,15000,Bogotá
+1969,2025-10-05,Vestido,Ropa,2,313000,15000,Cali
+2024,2025-12-12,Tenis para correr,Deportes,4,280700,25000,Bogotá
+1033,04/09/2025,Juego de sábanas,Hogar,2,-137200,15000,Bogotá
+1662,02/11/2025,Lámpara de mesa,Hogar,5,188000,0,Medellín
+1843,2025-05-02,Vestido,Ropa,3,110000,15000,Cali
+1784,2025-02-26,Camiseta,Ropa,3,50600,15000,Barranquilla
+2796,2025-08-12,Lámpara de mesa,Hogar,5,155300,15000,Barranquilla
+2877,2025-12-07,Chaqueta,Ropa,3,339100,20000,Barranquilla
+2693,2025-12-14,Tablet,Electrónica,3,1337400,20000,Barranquilla
+1113,2025-11-01,Portátil,Electrónica,4,3747100,12000,Bogotá
+1735,2025-05-09,Juego de sábanas,Hogar,4,230200,0,Bogotá
+1058,14/05/2025,Camiseta,Ropa,2,36900,20000,
+1752,2025-02-26,Vestido,Ropa,1,237400,20000,Bogotá
+1636,2025-10-25,Camiseta,Ropa,4,41800,12000,Cali
+1771,2025-10-23,Camiseta,Ropa,4,73800,0,Bogotá
+1425,2025-11-29,Camiseta,Ropa,2,52300,0,Barranquilla
+2336,2025-02-21,Mancuernas,Deportes,1,224700,0,Cali
+2337,2025-01-22,Tablet,Electrónica,1,2099500,8000,Bogotá
+1885,29/08/2025,Portátil,Electrónica,5,3761500,25000,Cali
+1046,2025-05-16,Jean,Ropa,5,196900,15000,Cali
+2771,2025-02-12,Jean,Ropa,1,217600,20000,Medellín
+1572,10/06/2025,Chaqueta,Ropa,4,390500,25000,Bogotá
+1471,13/03/2025,Licuadora,Hogar,1,272500,0,Bogotá
+1835,2025-05-11,Smartphone,Electrónica,1,3322100,12000,Cali
+2145,2025-04-16,Smartphone,Electrónica,3,3093700,8000,Cali
+2933,2025-11-07,Bicicleta,Deportes,5,1416300,15000,Bogotá
+2052,2025-08-01,Esterilla de yoga,Deportes,4,74500,12000,Barranquilla
+1951,29/08/2025,Balón de fútbol,Deportes,5,55200,0,Barranquilla
+2236,2025-06-19,Sartén antiadherente,Hogar,4,-174900,8000,
+2133,01/03/2025,Vestido,Ropa,4,294500,20000,Cali
+1749,2025-09-17,Balón de fútbol,Deportes,4,150900,25000,Medellín
+1001,16/01/2025,Tablet,Electrónica,1,1401700,8000,Medellín
+1702,2025-04-03,Vestido,Ropa,5,154300,8000,Medellín
+1908,05/02/2025,Chaqueta,Ropa,4,203400,8000,Barranquilla
+2025,2025-12-13,Mancuernas,Deportes,1,190200,0,Medellín
+2520,2025-12-31,Balón de fútbol,Deportes,4,88800,15000,Medellín
+2613,2025-12-23,Smartphone,Electrónica,4,2894800,12000,Medellín
+1373,18/07/2025,Balón de fútbol,Deportes,1,87900,25000,Medellín
+2729,25/01/2025,Lámpara de mesa,Hogar,5,121500,20000,
+1218,2025-12-17,Jean,Ropa,5,193900,0,Barranquilla
+1864,14/11/2025,Esterilla de yoga,Deportes,2,85500,20000,Medellín
+1148,2025-07-16,Tenis para correr,Deportes,4,289600,0,Medellín
+2516,07/10/2025,Audífonos inalámbricos,Electrónica,2,316400,15000,
+2029,2025-07-27,Vestido,Ropa,4,243300,20000,Cali
+1150,2025-12-18,Camiseta,Ropa,1,64000,20000,Barranquilla
+1285,2025-08-31,Smartphone,Electrónica,5,3411600,15000,Medellín
+1760,2025-10-23,Balón de fútbol,Deportes,3,149600,25000,Barranquilla
+1307,2025-06-21,Zapatos casuales,Ropa,3,276700,15000,Barranquilla
+1264,2025-10-10,Jean,Ropa,5,229300,8000,Medellín
+2301,2025-12-22,Vestido,Ropa,2,245900,12000,Medellín
+2881,2025-11-09,Tablet,Electrónica,5,1026000,20000,Bogotá
+2362,27/01/2025,Juego de sábanas,Hogar,2,193100,15000,Barranquilla
+1333,05/12/2025,Lámpara de mesa,Hogar,5,180800,8000,Barranquilla
+1674,2025-12-04,Vestido,Ropa,1,259200,25000,Medellín
+1237,2025-01-01,Juego de sábanas,Hogar,5,115300,12000,Medellín
+2551,2025-01-12,Sartén antiadherente,Hogar,4,67100,0,Barranquilla
+1257,07/02/2025,Bicicleta,Deportes,4,1069800,8000,Barranquilla
+2141,2025-04-27,Vestido,Ropa,1,116200,20000,Medellín
+2905,2025-05-23,Jean,Ropa,5,118100,25000,Bogotá
+1395,2025-11-19,Bicicleta,Deportes,2,2555100,8000,Barranquilla
+1687,2025-05-05,Mancuernas,Deportes,3,199500,15000,Barranquilla
+1721,2025-10-01,Esterilla de yoga,Deportes,3,110400,12000,
+1602,2025-10-26,Audífonos inalámbricos,Electrónica,5,372400,25000,Barranquilla
+2008,2025-03-13,Chaqueta,Ropa,4,357300,20000,Cali
+1609,2025-08-15,Audífonos inalámbricos,Electrónica,2,185600,25000,Cali
+2710,2025-06-10,Tablet,Electrónica,5,1001800,25000,Cali
+1343,2025-12-27,Bicicleta,Deportes,2,2330400,15000,Medellín
+1470,2025-03-31,Chaqueta,Ropa,1,396000,15000,Barranquilla
+1697,2025-06-27,Esterilla de yoga,Deportes,4,43600,25000,Medellín
+1165,2025-05-01,Sartén antiadherente,Hogar,3,125600,0,Cali
+1799,2025-09-30,Lámpara de mesa,Hogar,1,55500,8000,Cali
+2637,04/01/2025,Chaqueta,Ropa,4,365700,20000,Medellín
+1935,13/11/2025,Tablet,Electrónica,3,2455900,20000,
+1172,04/08/2025,Lámpara de mesa,Hogar,5,53100,0,Bogotá
+1435,2025-09-18,Jean,Ropa,2,168000,25000,Barranquilla
+1567,03/07/2025,Zapatos casuales,Ropa,4,373000,12000,Medellín
+2555,2025-03-04,Aspiradora,Hogar,2,954600,20000,Bogotá
+2076,18/11/2025,Licuadora,Hogar,3,252200,12000,Bogotá
+1612,2025-01-03,Aspiradora,Hogar,3,1053700,15000,Medellín
+2780,2025-05-31,Camiseta,Ropa,3,56100,20000,Cali
+1479,2025-11-26,Bicicleta,Deportes,5,1722300,8000,Bogotá
+1452,2025-04-02,Vestido,Ropa,1,301700,20000,Barranquilla
+1243,2025-04-13,Audífonos inalámbricos,Electrónica,1,184800,12000,Cali
+1739,2025-06-02,Audífonos inalámbricos,Electrónica,2,330200,12000,Bogotá
+2695,2025-01-08,Bicicleta,Deportes,3,1090100,25000,Cali
+1782,2025-04-30,Balón de fútbol,Deportes,2,170100,25000,Cali
+1947,2025-11-06,Jean,Ropa,2,230700,25000,Medellín
+1520,2025-05-27,Tablet,Electrónica,5,2081100,12000,Barranquilla
+2302,2025-01-10,Vestido,Ropa,5,105500,20000,Barranquilla
+2343,2025-06-14,Licuadora,Hogar,1,445400,25000,Cali
+2216,11/04/2025,Balón de fútbol,Deportes,2,169200,12000,Cali
+1590,2025-12-04,Balón de fútbol,Deportes,2,62700,0,Cali
+1050,2025-08-09,Zapatos casuales,Ropa,2,263700,0,Cali
+2913,2025-02-07,Audífonos inalámbricos,Electrónica,2,490800,15000,Bogotá
+2769,2025-08-20,Zapatos casuales,Ropa,2,305800,20000,Bogotá
+2741,2025-12-28,Portátil,Electrónica,5,2311800,12000,Medellín
+1863,29/11/2025,Balón de fútbol,Deportes,1,92400,12000,
+1238,2025-02-13,Bicicleta,Deportes,5,2261600,12000,Bogotá
+1666,2025-01-23,Esterilla de yoga,Deportes,5,86300,15000,Medellín
+1566,2025-02-24,Audífonos inalámbricos,Electrónica,4,139300,8000,
+1859,25/04/2025,Vestido,Ropa,2,198200,20000,Cali
+1964,26/06/2025,Camiseta,Ropa,4,33800,15000,Bogotá
+1251,2025-12-14,Zapatos casuales,Ropa,2,328300,0,Medellín
+1529,2025-01-26,Smartphone,Electrónica,3,825700,25000,Medellín
+1785,2025-10-03,Audífonos inalámbricos,Electrónica,2,188700,8000,Cali
+1314,27/08/2025,Licuadora,Hogar,3,340400,8000,Barranquilla
+2788,2025-05-11,Zapatos casuales,Ropa,5,-319400,20000,Medellín
+2473,2025-08-17,Lámpara de mesa,Hogar,4,67900,0,Bogotá
+1301,2025-10-28,Licuadora,Hogar,2,323200,8000,Bogotá
+2546,2025-03-08,Balón de fútbol,Deportes,4,146500,25000,Cali
+1605,20/12/2025,Jean,Ropa,3,222700,8000,Bogotá
+2218,2025-05-03,Jean,Ropa,3,98300,0,Cali
+2245,2025-01-28,Jean,Ropa,3,135700,8000,Barranquilla
+1389,2025-12-14,Tenis para correr,Deportes,5,376000,25000,Medellín
+2214,2025-08-04,Smartphone,Electrónica,5,878500,15000,Cali
+2728,2025-09-18,Tenis para correr,Deportes,5,397400,12000,Bogotá
+2220,2025-01-18,"Televisor 55""",Electrónica,4,3456700,12000,Bogotá
+1606,2025-12-12,Vestido,Ropa,5,113600,8000,Barranquilla
+1005,2025-11-06,Audífonos inalámbricos,Electrónica,3,520700,0,Barranquilla
+1631,28/11/2025,Lámpara de mesa,Hogar,3,150000,0,Medellín
+1338,2025-03-10,Mancuernas,Deportes,4,198200,8000,Cali
+1910,2025-02-07,Tenis para correr,Deportes,1,246500,20000,Cali
+2580,2025-10-03,Lámpara de mesa,Hogar,1,171500,25000,Bogotá
+2622,2025-05-26,Audífonos inalámbricos,Electrónica,5,151600,25000,Medellín
+1231,29/11/2025,Camiseta,Ropa,3,80400,8000,Medellín
+1618,2025-11-25,Audífonos inalámbricos,Electrónica,5,311700,20000,Medellín
+1034,19/07/2025,Sartén antiadherente,Hogar,3,50400,15000,Cali
+1820,07/01/2025,Tablet,Electrónica,4,2054300,15000,Barranquilla
+1095,14/07/2025,Esterilla de yoga,Deportes,3,107100,0,Barranquilla
+2165,2025-03-08,"Televisor 55""",Electrónica,4,2522300,8000,Barranquilla
+2841,2025-04-19,Sartén antiadherente,Hogar,3,82000,15000,Bogotá
+1775,2025-02-16,Esterilla de yoga,Deportes,2,103300,15000,Cali
+1015,2025-03-20,"Televisor 55""",Electrónica,2,3263900,25000,Barranquilla
+1008,2025-07-06,Tenis para correr,Deportes,2,404000,12000,Cali
+2234,2025-02-23,Vestido,Ropa,4,165600,0,Barranquilla
+1852,2025-02-28,Jean,Ropa,1,106800,20000,Bogotá
+1049,2025-12-20,"Televisor 55""",Electrónica,2,1927900,20000,
+1326,03/10/2025,Camiseta,Ropa,4,40700,20000,Medellín
+1338,2025-03-10,Mancuernas,Deportes,4,198200,8000,Cali
+2579,2025-08-12,Audífonos inalámbricos,Electrónica,2,527900,8000,Bogotá
+2590,2025-11-14,Vestido,Ropa,5,314300,8000,Barranquilla
+1514,22/09/2025,Tablet,Electrónica,5,1685300,25000,Medellín
+2127,04/06/2025,Esterilla de yoga,Deportes,4,61000,8000,Barranquilla
+1532,2025-05-13,Chaqueta,Ropa,1,199100,12000,Bogotá
+1829,2025-02-25,Juego de sábanas,Hogar,5,176300,25000,Bogotá
+2314,2025-08-18,Lámpara de mesa,Hogar,2,89200,12000,Barranquilla
+2142,2025-07-01,Tenis para correr,Deportes,1,647100,20000,Cali
+1450,2025-02-22,Jean,Ropa,5,123400,25000,Bogotá
+2015,2025-09-14,Chaqueta,Ropa,5,198200,8000,Bogotá
+2182,06/05/2025,Audífonos inalámbricos,Electrónica,5,489100,15000,Bogotá
+2767,2025-07-28,Vestido,Ropa,5,111400,12000,Barranquilla
+2309,2025-12-23,Smartphone,Electrónica,2,3745500,20000,Barranquilla
+2356,2025-04-08,Camiseta,Ropa,4,65400,15000,Cali
+2592,2025-02-26,Sartén antiadherente,Hogar,2,199000,0,
+1577,2025-10-19,Esterilla de yoga,Deportes,4,93100,8000,Barranquilla
+1689,2025-06-30,Lámpara de mesa,Hogar,5,108900,20000,Bogotá
+2514,13/04/2025,Portátil,Electrónica,4,5049700,12000,Bogotá
+1465,14/04/2025,Jean,Ropa,2,92700,20000,Bogotá
+1845,2025-09-05,Portátil,Electrónica,5,3974600,8000,Medellín
+1564,18/12/2025,Bicicleta,Deportes,1,1252100,12000,Barranquilla
+2275,2025-08-23,Aspiradora,Hogar,3,930900,8000,Bogotá
+1858,24/12/2025,Licuadora,Hogar,4,388200,0,Barranquilla
+2628,25/08/2025,Zapatos casuales,Ropa,5,361100,8000,Barranquilla
+2349,2025-01-15,Licuadora,Hogar,2,154800,12000,Barranquilla
+2602,2025-05-28,Juego de sábanas,Hogar,5,126100,12000,Bogotá
+1201,2025-06-16,Camiseta,Ropa,2,54300,20000,
+1336,2025-07-12,Mancuernas,Deportes,2,104300,20000,Barranquilla
+2676,2025-11-12,Licuadora,Hogar,3,264500,12000,
+2471,2025-05-27,Lámpara de mesa,Hogar,3,141800,0,
+1685,2025-02-24,Jean,Ropa,5,149200,0,Cali
+2262,2025-04-07,Camiseta,Ropa,4,48800,25000,
+1977,2025-04-16,Tenis para correr,Deportes,5,366400,25000,Bogotá
+2192,2025-10-28,Licuadora,Hogar,1,208800,8000,Medellín
+1059,2025-06-26,"Televisor 55""",Electrónica,3,2814200,15000,Bogotá
+2544,2025-06-15,Zapatos casuales,Ropa,2,161400,0,Bogotá
+2455,11/08/2025,Sartén antiadherente,Hogar,3,89400,8000,Barranquilla
+2704,13/05/2025,Licuadora,Hogar,3,434100,0,Cali
+2870,2025-12-05,Tenis para correr,Deportes,5,381300,0,Barranquilla
+2671,2025-02-11,Esterilla de yoga,Deportes,5,121300,15000,Medellín
+1890,2025-02-27,Chaqueta,Ropa,5,154300,8000,Medellín
+1432,2025-03-13,Licuadora,Hogar,1,415900,20000,Barranquilla
+1340,2025-11-06,Audífonos inalámbricos,Electrónica,5,276100,0,Bogotá
+1281,25/07/2025,Vestido,Ropa,1,174200,20000,Medellín
+1871,2025-06-12,Bicicleta,Deportes,3,1252500,20000,Cali
+1002,2025-11-29,Tablet,Electrónica,5,977800,15000,Medellín
+2067,2025-09-01,Audífonos inalámbricos,Electrónica,2,363800,12000,Medellín
+1683,2025-10-14,"Televisor 55""",Electrónica,5,-2734300,12000,
+1625,2025-10-13,Smartphone,Electrónica,1,3718000,20000,Medellín
+2147,2025-04-14,Jean,Ropa,4,100900,15000,Bogotá
+2225,18/06/2025,Camiseta,Ropa,5,57200,8000,Bogotá
+2865,2025-11-22,Chaqueta,Ropa,3,288700,0,Medellín
+1869,2025-02-01,Vestido,Ropa,1,238300,8000,Medellín
+1887,2025-11-19,Zapatos casuales,Ropa,4,187700,20000,Medellín
+2916,2025-11-11,Aspiradora,Hogar,4,1015500,0,Cali
+2874,2025-03-09,Sartén antiadherente,Hogar,4,206600,20000,Bogotá
+1354,2025-10-10,Balón de fútbol,Deportes,4,50900,0,Bogotá
+1105,2025-10-11,Camiseta,Ropa,3,88500,25000,Medellín
+1534,2025-09-20,Lámpara de mesa,Hogar,1,146000,25000,Bogotá
+1417,18/05/2025,Bicicleta,Deportes,4,2070300,15000,Barranquilla
+2050,2025-06-22,Tablet,Electrónica,3,780000,0,Barranquilla
+2389,2025-05-18,Licuadora,Hogar,2,327800,25000,Cali
+2097,2025-04-28,Smartphone,Electrónica,2,1264800,0,Barranquilla
+1081,2025-01-14,Esterilla de yoga,Deportes,1,102100,25000,
+2468,25/04/2025,Bicicleta,Deportes,1,2979700,12000,Cali
+1323,25/12/2025,"Televisor 55""",Electrónica,1,2520300,20000,Bogotá
+2663,2025-07-12,Portátil,Electrónica,1,3652800,20000,Bogotá
+2601,21/12/2025,Smartphone,Electrónica,3,3488900,15000,Medellín
+1482,2025-08-30,Camiseta,Ropa,5,78500,12000,Medellín
+1585,2025-08-16,Bicicleta,Deportes,5,973400,15000,Bogotá
+1854,2025-11-10,Juego de sábanas,Hogar,3,73500,20000,Barranquilla
+1259,2025-12-25,Jean,Ropa,2,201000,12000,Medellín
+2259,26/07/2025,Chaqueta,Ropa,4,384900,20000,Bogotá
+2445,2025-04-22,Licuadora,Hogar,5,172800,25000,Bogotá
+2444,2025-07-25,Esterilla de yoga,Deportes,5,125700,12000,Medellín
+1877,2025-02-06,Jean,Ropa,1,102800,8000,Barranquilla
+1469,08/05/2025,Jean,Ropa,3,95500,15000,Bogotá
+2832,2025-08-24,Vestido,Ropa,1,181100,25000,Medellín
+1937,23/01/2025,Bicicleta,Deportes,1,1151500,25000,Cali
+2830,03/06/2025,Aspiradora,Hogar,5,408100,25000,Medellín
+1671,27/10/2025,Smartphone,Electrónica,3,2319100,12000,Barranquilla
+1183,2025-10-28,Jean,Ropa,5,174600,20000,Cali
+2126,2025-11-29,Licuadora,Hogar,2,189000,25000,Medellín
+1070,23/12/2025,Portátil,Electrónica,5,2797200,15000,Bogotá
+1129,20/03/2025,Balón de fútbol,Deportes,4,134200,25000,Cali
+2245,2025-01-28,Jean,Ropa,3,135700,8000,Barranquilla
+1044,2025-12-06,Tablet,Electrónica,1,1168800,8000,Cali
+1592,2025-07-29,Bicicleta,Deportes,1,2608000,12000,Medellín
+2249,14/04/2025,Smartphone,Electrónica,4,-1534200,8000,Barranquilla
+2595,2025-09-18,Sartén antiadherente,Hogar,3,135400,0,Barranquilla
+2078,2025-03-10,Vestido,Ropa,3,200000,8000,Cali
+2265,2025-12-18,Jean,Ropa,4,151300,25000,Cali
+2530,2025-06-30,Mancuernas,Deportes,5,164400,15000,Cali
+2744,2025-04-20,Licuadora,Hogar,1,433800,15000,Bogotá
+1344,01/10/2025,Chaqueta,Ropa,3,264200,12000,Cali
+2558,2025-02-17,Chaqueta,Ropa,3,294500,25000,Cali
+1075,2025-03-19,Zapatos casuales,Ropa,2,141000,15000,Medellín
+2316,2025-09-04,Bicicleta,Deportes,1,2603100,15000,
+1392,2025-12-23,Vestido,Ropa,4,112500,12000,Bogotá
+2651,2025-11-07,Mancuernas,Deportes,2,291400,20000,Cali
+2414,2025-01-04,Balón de fútbol,Deportes,2,168700,25000,Cali
+2202,2025-01-05,Tablet,Electrónica,2,1505400,15000,Barranquilla
+1205,16/03/2025,Jean,Ropa,3,120200,8000,Medellín
+2039,2025-10-30,Portátil,Electrónica,4,2979900,20000,Cali
+2639,2025-01-13,Juego de sábanas,Hogar,5,79700,15000,Barranquilla
+1208,2025-09-17,Zapatos casuales,Ropa,1,134600,12000,Barranquilla
+2470,2025-11-04,Sartén antiadherente,Hogar,2,140200,25000,Barranquilla
+1672,2025-12-15,Zapatos casuales,Ropa,4,191600,8000,Barranquilla
+1738,09/06/2025,Mancuernas,Deportes,3,226700,8000,
+2155,2025-04-16,Sartén antiadherente,Hogar,5,125900,20000,Barranquilla
+1074,2025-05-27,Lámpara de mesa,Hogar,2,113200,12000,Cali
+1797,2025-12-01,Esterilla de yoga,Deportes,2,54500,20000,Medellín
+1763,2025-08-09,Vestido,Ropa,3,265800,20000,Medellín
+1773,2025-09-26,Portátil,Electrónica,1,2121900,12000,Medellín
+1190,21/04/2025,"Televisor 55""",Electrónica,4,3068400,15000,Barranquilla
+2525,12/06/2025,Bicicleta,Deportes,1,1898800,25000,Barranquilla
+1337,2025-12-29,Juego de sábanas,Hogar,2,117100,15000,Bogotá
+1191,2025-06-16,Jean,Ropa,5,142900,20000,Bogotá
+2132,2025-08-05,Licuadora,Hogar,5,294300,12000,Bogotá
+2901,2025-07-06,Aspiradora,Hogar,5,261500,25000,Barranquilla
+1241,07/10/2025,Jean,Ropa,3,87500,25000,Medellín
+1420,2025-08-08,Tablet,Electrónica,2,1355700,15000,Cali
+2802,27/12/2025,Balón de fútbol,Deportes,3,179400,12000,Bogotá
+2526,2025-08-19,Zapatos casuales,Ropa,2,307800,25000,Barranquilla
+2186,20/03/2025,Lámpara de mesa,Hogar,3,164100,15000,Medellín
+2509,2025-11-16,Tenis para correr,Deportes,3,430600,12000,Bogotá
+2646,03/12/2025,Camiseta,Ropa,5,68700,15000,Bogotá
+1830,28/12/2025,Esterilla de yoga,Deportes,3,142700,15000,Cali
+1673,12/10/2025,Bicicleta,Deportes,4,1614500,12000,
+2095,2025-05-15,Tenis para correr,Deportes,5,606300,12000,Cali
+1434,2025-11-08,Aspiradora,Hogar,3,820900,25000,Bogotá
+1366,2025-02-08,"Televisor 55""",Electrónica,3,2543100,20000,Barranquilla
+2159,2025-06-05,Jean,Ropa,4,221500,20000,Bogotá
+1668,30/04/2025,Lámpara de mesa,Hogar,1,119000,12000,Barranquilla
+1250,2025-01-30,Tenis para correr,Deportes,1,487800,25000,Barranquilla
+2432,2025-05-24,Jean,Ropa,5,128500,0,Barranquilla
+1544,29/03/2025,Tenis para correr,Deportes,5,428300,8000,Cali
+1557,27/03/2025,Esterilla de yoga,Deportes,1,104800,0,Cali
+2482,2025-02-24,Tenis para correr,Deportes,5,224300,0,Barranquilla
+1438,2025-10-19,Jean,Ropa,4,145800,12000,Medellín
+1556,2025-06-26,Juego de sábanas,Hogar,3,191800,8000,Bogotá
+1828,2025-12-22,Vestido,Ropa,3,120900,12000,Barranquilla
+2063,14/09/2025,Licuadora,Hogar,1,308400,20000,Cali
+1555,29/09/2025,Audífonos inalámbricos,Electrónica,2,473600,0,Bogotá
+2616,2025-10-24,Chaqueta,Ropa,5,207200,25000,Cali
+1570,08/02/2025,Licuadora,Hogar,1,377200,12000,Medellín
+1414,15/06/2025,Zapatos casuales,Ropa,3,260100,12000,Cali
+1229,14/01/2025,Sartén antiadherente,Hogar,4,200400,0,Barranquilla
+2723,25/07/2025,Mancuernas,Deportes,5,151500,8000,Cali
+2654,2025-04-29,Mancuernas,Deportes,2,144400,0,Medellín
+2585,2025-09-05,Chaqueta,Ropa,2,381800,0,Cali
+2053,22/09/2025,Licuadora,Hogar,2,327200,20000,Barranquilla
+2137,2025-05-25,Bicicleta,Deportes,1,2168100,25000,Barranquilla
+1278,21/07/2025,Balón de fútbol,Deportes,5,61700,15000,Medellín
+2720,2025-08-21,Bicicleta,Deportes,1,2779700,8000,Bogotá
+2840,2025-07-23,Tablet,Electrónica,1,1738400,25000,Medellín
+2409,2025-05-31,Audífonos inalámbricos,Electrónica,3,235600,8000,Bogotá
+1680,2025-12-24,Tablet,Electrónica,2,1570000,20000,Medellín
+1663,2025-01-09,Mancuernas,Deportes,2,100400,20000,Barranquilla
+1879,2025-10-10,Sartén antiadherente,Hogar,4,136600,15000,Cali
+2759,2025-07-11,Lámpara de mesa,Hogar,3,169200,15000,Medellín
+2869,2025-09-13,Sartén antiadherente,Hogar,2,-195200,20000,Medellín
+2380,2025-10-22,Camiseta,Ropa,2,32300,25000,Medellín
+1179,2025-11-30,"Televisor 55""",Electrónica,5,-3249700,25000,Medellín
+1708,2025-03-04,Chaqueta,Ropa,3,156000,25000,Medellín
+2209,04/12/2025,Bicicleta,Deportes,5,2013900,25000,Medellín
+1751,2025-09-12,Bicicleta,Deportes,5,1953000,8000,Cali
+1956,2025-07-09,Sartén antiadherente,Hogar,4,81400,25000,Bogotá
+1038,04/02/2025,Smartphone,Electrónica,2,960400,15000,Bogotá
+1030,25/02/2025,Portátil,Electrónica,2,4885700,8000,Medellín
+2722,2025-01-13,Licuadora,Hogar,2,395200,0,Medellín
+1407,2025-02-12,Mancuernas,Deportes,5,-182400,0,Medellín
+1066,2025-03-28,Aspiradora,Hogar,1,699500,12000,Cali
+1950,2025-10-30,Esterilla de yoga,Deportes,2,64500,20000,Bogotá
+1675,2025-09-18,Bicicleta,Deportes,4,1020600,12000,Bogotá
+2872,2025-01-16,Vestido,Ropa,2,245100,20000,Medellín
+1581,2025-05-08,Portátil,Electrónica,4,4613000,12000,Barranquilla
+1023,20/12/2025,Aspiradora,Hogar,2,967500,25000,Cali
+1482,2025-08-30,Camiseta,Ropa,5,78500,12000,Medellín
+1814,13/01/2025,Mancuernas,Deportes,2,144400,15000,Medellín
+2114,2025-11-28,Sartén antiadherente,Hogar,5,139600,0,Cali
+2688,2025-11-09,Camiseta,Ropa,4,33600,15000,Bogotá
+1088,2025-06-09,Tablet,Electrónica,5,648800,25000,Barranquilla
+2280,22/03/2025,Balón de fútbol,Deportes,3,81200,25000,Cali
+2685,2025-03-12,Camiseta,Ropa,5,42200,8000,Cali
+2110,2025-06-08,Mancuernas,Deportes,5,239300,8000,Cali
+2764,20/07/2025,Licuadora,Hogar,2,362800,20000,Cali
+2910,17/05/2025,Licuadora,Hogar,5,-443200,12000,Bogotá
+1803,2025-09-02,Audífonos inalámbricos,Electrónica,2,121300,20000,Barranquilla
+2293,2025-06-22,Balón de fútbol,Deportes,2,178600,25000,Bogotá
+2749,28/05/2025,Camiseta,Ropa,4,43100,15000,Cali
+1269,15/01/2025,Zapatos casuales,Ropa,1,130700,0,Cali
+2923,2025-04-18,Audífonos inalámbricos,Electrónica,5,562300,25000,Medellín
+1309,2025-01-08,Tenis para correr,Deportes,3,523400,12000,Medellín
+2831,2025-01-28,Juego de sábanas,Hogar,1,186000,12000,Medellín
+1732,2025-09-10,Licuadora,Hogar,2,169700,12000,Barranquilla
+2702,2025-11-13,Juego de sábanas,Hogar,1,87900,8000,Bogotá
+1957,2025-06-20,Portátil,Electrónica,5,5563100,0,Cali
+1998,13/05/2025,Esterilla de yoga,Deportes,4,88000,25000,Bogotá
+1286,2025-06-13,Lámpara de mesa,Hogar,2,189400,15000,Cali
+2813,2025-04-22,Smartphone,Electrónica,3,3697200,15000,Bogotá
+2642,25/12/2025,Juego de sábanas,Hogar,5,157200,8000,
+2258,2025-10-06,Aspiradora,Hogar,3,1198100,0,Cali
+2738,2025-03-12,Tenis para correr,Deportes,3,239100,25000,Bogotá
+2689,25/04/2025,Mancuernas,Deportes,2,172100,15000,Medellín
+1868,05/02/2025,Lámpara de mesa,Hogar,5,193200,0,Barranquilla
+1054,2025-05-08,Vestido,Ropa,3,274500,8000,Bogotá
+1099,2025-04-24,Balón de fútbol,Deportes,4,62100,25000,Medellín
+1632,2025-11-02,"Televisor 55""",Electrónica,4,1808600,20000,Bogotá
+1982,2025-01-21,Camiseta,Ropa,2,73900,25000,Bogotá
+1455,2025-05-25,Balón de fútbol,Deportes,3,164000,12000,Bogotá
+1604,2025-04-13,Licuadora,Hogar,3,341200,8000,Cali
+1817,23/01/2025,Sartén antiadherente,Hogar,2,143600,12000,Medellín
+1765,2025-05-26,Balón de fútbol,Deportes,5,144400,0,Medellín
+2292,2025-05-03,Juego de sábanas,Hogar,2,131200,0,Bogotá
+2517,2025-11-04,Lámpara de mesa,Hogar,4,133100,0,Cali
+2552,2025-07-12,Smartphone,Electrónica,3,3311900,25000,Barranquilla
+1000,06/05/2025,"Televisor 55""",Electrónica,2,3060600,8000,Bogotá
+1610,2025-04-01,Juego de sábanas,Hogar,1,115900,8000,Medellín
+2696,01/06/2025,Smartphone,Electrónica,3,3631100,20000,Barranquilla
+2457,2025-03-25,Lámpara de mesa,Hogar,2,48300,15000,Medellín
+1630,2025-03-11,Bicicleta,Deportes,4,1973600,20000,Cali
+1574,2025-02-17,Esterilla de yoga,Deportes,3,69500,12000,Medellín
+1491,2025-03-11,Audífonos inalámbricos,Electrónica,2,236900,25000,Barranquilla
+2033,27/08/2025,Tablet,Electrónica,2,2058400,12000,Barranquilla
+1169,02/11/2025,Lámpara de mesa,Hogar,1,165000,12000,Medellín
+2297,2025-01-08,Audífonos inalámbricos,Electrónica,4,248200,25000,Cali
+2562,2025-11-07,Chaqueta,Ropa,4,336900,15000,Medellín
+1821,2025-05-02,Tablet,Electrónica,2,2277100,20000,
+2215,2025-02-11,Portátil,Electrónica,5,2697900,0,Medellín
+2103,2025-12-15,Camiseta,Ropa,1,-47100,15000,Cali
+1211,19/03/2025,Zapatos casuales,Ropa,1,243700,15000,Bogotá
+2851,21/01/2025,Balón de fútbol,Deportes,1,110400,15000,Barranquilla
+2911,09/03/2025,Licuadora,Hogar,5,419000,12000,Bogotá
+1922,2025-10-24,Esterilla de yoga,Deportes,2,56400,0,Bogotá
+2747,2025-04-03,Esterilla de yoga,Deportes,3,112300,8000,Cali
+2678,2025-10-02,Sartén antiadherente,Hogar,5,177100,0,Bogotá
+1378,30/11/2025,Vestido,Ropa,5,167000,8000,Cali
+2523,20/10/2025,Tenis para correr,Deportes,4,610700,0,Medellín
+1966,2025-08-23,Smartphone,Electrónica,1,4089200,0,Barranquilla
+1258,30/12/2025,Audífonos inalámbricos,Electrónica,1,427300,20000,Cali
+1580,2025-10-23,Tablet,Electrónica,5,2058300,8000,Cali
+1654,2025-02-09,Sartén antiadherente,Hogar,5,78200,25000,Cali
+1055,24/04/2025,Balón de fútbol,Deportes,2,161600,15000,Cali
+2510,2025-12-16,Esterilla de yoga,Deportes,1,89500,20000,Bogotá
+2281,2025-07-30,Smartphone,Electrónica,5,4153200,0,Cali
+1953,07/01/2025,Licuadora,Hogar,4,304300,8000,Medellín
+2634,29/11/2025,"Televisor 55""",Electrónica,1,-2259300,12000,Bogotá
+1789,2025-11-29,"Televisor 55""",Electrónica,4,2297200,8000,Barranquilla
+2477,04/08/2025,Sartén antiadherente,Hogar,5,64200,20000,Medellín
+1682,2025-07-27,Tenis para correr,Deportes,5,501300,8000,Bogotá
+1210,22/01/2025,Mancuernas,Deportes,4,203500,20000,Medellín
+1109,2025-03-02,Camiseta,Ropa,5,89600,15000,Medellín
+2487,2025-07-22,Aspiradora,Hogar,4,402300,25000,Barranquilla
+2644,24/02/2025,Vestido,Ropa,4,178700,15000,Barranquilla
+2488,2025-12-30,Zapatos casuales,Ropa,2,250500,15000,Medellín
+1189,2025-10-17,Smartphone,Electrónica,4,4005500,0,Medellín
+2505,28/03/2025,Balón de fútbol,Deportes,3,109100,8000,Bogotá
+2246,2025-12-06,Licuadora,Hogar,5,378900,0,Medellín
+1524,2025-06-05,Chaqueta,Ropa,3,156100,12000,Barranquilla
+2307,2025-11-26,Jean,Ropa,1,127300,20000,Barranquilla
+2497,2025-07-20,Esterilla de yoga,Deportes,3,61400,8000,Bogotá
+1783,28/01/2025,Licuadora,Hogar,2,157100,20000,Medellín
+2933,2025-11-07,Bicicleta,Deportes,5,1416300,15000,Bogotá
+2931,2025-05-21,Aspiradora,Hogar,1,727800,0,Medellín
+1122,2025-12-10,Vestido,Ropa,1,166700,8000,Cali
+1402,2025-07-11,Lámpara de mesa,Hogar,2,63100,20000,Barranquilla
+1266,2025-12-30,Jean,Ropa,2,107500,12000,Cali
+1734,2025-07-20,Licuadora,Hogar,1,207900,20000,
+1200,2025-10-21,Audífonos inalámbricos,Electrónica,4,379400,25000,Barranquilla
+2486,2025-03-21,Balón de fútbol,Deportes,1,87300,25000,Bogotá
+1262,03/09/2025,Audífonos inalámbricos,Electrónica,5,287000,15000,Barranquilla
+1929,25/10/2025,Sartén antiadherente,Hogar,1,91400,8000,Bogotá
+1206,18/11/2025,Licuadora,Hogar,4,178500,15000,Barranquilla
+1939,2025-04-01,"Televisor 55""",Electrónica,2,3372300,0,Barranquilla
+1397,2025-04-16,Balón de fútbol,Deportes,3,141600,25000,Bogotá
+2528,2025-04-08,Bicicleta,Deportes,5,1565800,0,Cali
+1672,2025-12-15,Zapatos casuales,Ropa,4,191600,8000,Barranquilla
+2576,10/06/2025,Vestido,Ropa,4,108300,20000,Bogotá
+2335,02/02/2025,Portátil,Electrónica,3,2411200,0,Medellín
+1904,2025-03-08,"Televisor 55""",Electrónica,4,3255900,25000,Medellín
+2768,2025-07-15,Zapatos casuales,Ropa,1,251700,15000,
+2439,2025-10-09,Smartphone,Electrónica,3,1428500,20000,Cali
+2504,2025-03-15,Balón de fútbol,Deportes,3,-154600,20000,Bogotá
+1718,2025-03-06,Lámpara de mesa,Hogar,2,113700,20000,Medellín
+1217,2025-02-13,Bicicleta,Deportes,3,2109100,20000,Barranquilla
+1406,16/09/2025,Sartén antiadherente,Hogar,4,213900,15000,Barranquilla
+2619,2025-03-25,Zapatos casuales,Ropa,3,265100,15000,Cali
+1521,2025-10-20,Vestido,Ropa,5,240600,15000,Bogotá
+2914,2025-02-21,Balón de fútbol,Deportes,5,111900,20000,Medellín
+1595,2025-03-10,Esterilla de yoga,Deportes,4,145200,0,Bogotá
+2158,22/11/2025,Zapatos casuales,Ropa,2,-208600,0,Bogotá
+2346,2025-03-15,Zapatos casuales,Ropa,5,170700,20000,Bogotá
+2092,02/04/2025,Aspiradora,Hogar,3,289100,8000,Barranquilla
+2264,05/01/2025,Lámpara de mesa,Hogar,4,191200,25000,Cali
+2690,2025-06-06,Esterilla de yoga,Deportes,1,45700,20000,Cali
+1235,2025-01-25,Jean,Ropa,2,131200,15000,Barranquilla
+2615,2025-06-28,Lámpara de mesa,Hogar,3,186100,15000,Barranquilla
+1036,2025-10-05,Licuadora,Hogar,1,311100,25000,Cali
+1603,2025-09-25,Vestido,Ropa,1,275900,0,Barranquilla
+2058,06/05/2025,Smartphone,Electrónica,3,1429300,15000,Barranquilla
+2745,2025-12-30,Esterilla de yoga,Deportes,2,107200,0,
+2705,25/02/2025,Tablet,Electrónica,1,1045900,20000,Barranquilla
+2498,2025-09-15,Vestido,Ropa,1,296200,20000,Medellín
+1424,2025-05-21,Jean,Ropa,1,228700,25000,Cali
+1684,2025-04-10,Jean,Ropa,4,183100,15000,Bogotá
+1899,2025-07-20,Audífonos inalámbricos,Electrónica,4,420300,25000,Medellín
+1928,14/03/2025,Camiseta,Ropa,4,37200,8000,Cali
+1522,13/11/2025,Lámpara de mesa,Hogar,5,-107500,25000,Barranquilla
+2270,2025-07-17,Smartphone,Electrónica,3,1456200,8000,Medellín
+2917,2025-11-20,Esterilla de yoga,Deportes,2,69800,12000,Barranquilla
+2922,2025-09-14,Smartphone,Electrónica,3,1510200,12000,Barranquilla
+1396,12/04/2025,Balón de fútbol,Deportes,4,145900,20000,Barranquilla
+1754,2025-11-25,Licuadora,Hogar,4,130500,25000,Barranquilla
+1813,2025-02-27,Balón de fútbol,Deportes,2,143900,20000,Medellín
+2359,2025-03-17,Sartén antiadherente,Hogar,5,165600,12000,Medellín
+1140,2025-01-19,Vestido,Ropa,5,290600,0,Medellín
+1994,05/06/2025,Audífonos inalámbricos,Electrónica,4,514000,20000,Barranquilla
+2547,2025-04-24,Juego de sábanas,Hogar,3,184000,8000,Medellín
+1224,08/06/2025,Bicicleta,Deportes,4,1974800,8000,Cali
+2786,2025-10-14,Licuadora,Hogar,2,235600,12000,Bogotá
+2179,2025-12-29,Camiseta,Ropa,1,82000,20000,Cali
+2661,2025-11-25,Audífonos inalámbricos,Electrónica,5,176400,15000,Medellín
+1230,11/02/2025,Jean,Ropa,3,-145600,8000,Bogotá
+2465,2025-06-01,"Televisor 55""",Electrónica,1,1974800,20000,Barranquilla
+2775,2025-09-08,Jean,Ropa,5,208400,15000,Cali
+2422,2025-06-25,Smartphone,Electrónica,4,897800,20000,Bogotá
+1571,2025-01-26,Tenis para correr,Deportes,1,318900,8000,Bogotá
+1660,07/11/2025,Camiseta,Ropa,4,43000,15000,Medellín
+2139,2025-10-13,Tenis para correr,Deportes,1,305600,0,Cali
+2379,2025-11-03,Licuadora,Hogar,2,179600,0,Barranquilla
+2121,2025-02-10,Jean,Ropa,5,115900,12000,Bogotá
+2701,2025-05-22,Portátil,Electrónica,3,2637200,15000,Medellín
+1118,2025-08-13,Zapatos casuales,Ropa,1,260400,20000,Bogotá
+2199,12/10/2025,Balón de fútbol,Deportes,3,158000,15000,Medellín
+2378,2025-09-29,Esterilla de yoga,Deportes,4,129900,0,Bogotá
+2388,2025-05-11,Mancuernas,Deportes,4,89100,25000,Medellín
+2536,2025-03-05,Smartphone,Electrónica,3,3954100,15000,Barranquilla
+1561,2025-11-30,Licuadora,Hogar,1,241000,15000,Cali
+1158,2025-12-11,Tenis para correr,Deportes,3,502800,20000,Barranquilla
+1736,15/08/2025,Sartén antiadherente,Hogar,2,181100,25000,Bogotá
+1657,28/11/2025,Bicicleta,Deportes,4,2099700,0,Medellín
+2125,2025-01-08,Camiseta,Ropa,2,37500,0,Bogotá
+2030,2025-05-09,Sartén antiadherente,Hogar,4,68400,15000,Medellín
+1063,2025-08-04,Zapatos casuales,Ropa,4,153100,25000,Medellín
+2157,2025-10-04,Bicicleta,Deportes,3,-1945000,8000,Bogotá
+2429,2025-09-03,Juego de sábanas,Hogar,1,123900,20000,Barranquilla
+2532,2025-12-04,Mancuernas,Deportes,4,135600,25000,Cali
+1071,2025-08-26,Licuadora,Hogar,5,270600,20000,Cali
+1351,2025-01-31,Aspiradora,Hogar,5,1190800,0,Bogotá
+2278,2025-03-31,Chaqueta,Ropa,4,267300,8000,Medellín
+1846,2025-09-26,Vestido,Ropa,3,258500,12000,Medellín
+1915,28/11/2025,Balón de fútbol,Deportes,1,132200,12000,Cali
+2573,22/10/2025,Camiseta,Ropa,1,68600,15000,Cali
+1368,2025-10-27,Mancuernas,Deportes,4,112700,0,Cali
+1094,2025-02-14,Chaqueta,Ropa,3,405500,15000,Medellín
+2294,07/12/2025,Licuadora,Hogar,2,383000,25000,Medellín
+2752,17/09/2025,Licuadora,Hogar,2,216000,15000,Bogotá
+2221,15/08/2025,Licuadora,Hogar,1,423300,12000,Barranquilla
+2290,2025-11-22,Sartén antiadherente,Hogar,5,168400,25000,Bogotá
+2647,2025-08-23,Jean,Ropa,3,159500,0,Medellín
+1143,2025-03-16,Chaqueta,Ropa,2,262500,20000,Barranquilla
+1069,05/05/2025,Sartén antiadherente,Hogar,2,134000,25000,Bogotá
+1065,2025-06-14,Esterilla de yoga,Deportes,4,-106700,15000,Barranquilla
+1508,2025-08-30,Audífonos inalámbricos,Electrónica,4,488100,25000,Cali
+2242,03/05/2025,Jean,Ropa,3,131900,12000,Medellín
+2808,2025-12-08,Portátil,Electrónica,1,3607200,0,Medellín
+1853,2025-06-13,Aspiradora,Hogar,3,582800,8000,Cali
+2198,16/10/2025,Smartphone,Electrónica,1,3508900,12000,Bogotá
+1582,2025-11-10,Aspiradora,Hogar,1,1097500,0,Medellín
+1579,2025-02-02,Portátil,Electrónica,3,3706800,25000,Cali
+2306,25/11/2025,Juego de sábanas,Hogar,1,131400,8000,Barranquilla
+2143,2025-02-23,Aspiradora,Hogar,1,-824100,15000,
+2022,2025-07-17,Audífonos inalámbricos,Electrónica,3,336700,15000,Cali
+2820,2025-12-25,Chaqueta,Ropa,5,212200,20000,Cali
+2727,2025-10-31,Smartphone,Electrónica,5,4103300,12000,Barranquilla
+1750,2025-11-14,Tablet,Electrónica,2,2228000,12000,Bogotá
+2598,2025-11-27,Balón de fútbol,Deportes,2,-138600,0,Medellín
+2269,2025-10-11,Smartphone,Electrónica,2,1096400,0,Barranquilla
+1932,2025-05-19,Juego de sábanas,Hogar,5,87200,15000,Barranquilla
+1984,10/04/2025,Camiseta,Ropa,5,66500,20000,Medellín
+2370,2025-03-02,Bicicleta,Deportes,5,2879100,25000,
+1643,2025-01-10,Camiseta,Ropa,5,73600,25000,Bogotá
+1026,31/01/2025,"Televisor 55""",Electrónica,2,3003300,0,Bogotá
+1563,2025-07-14,"Televisor 55""",Electrónica,1,2508500,20000,Cali
+1384,07/02/2025,Sartén antiadherente,Hogar,4,184100,20000,Barranquilla
+2351,2025-09-09,Aspiradora,Hogar,1,851900,25000,Cali
+1322,22/07/2025,Tenis para correr,Deportes,3,525500,0,Medellín
+1993,2025-07-15,Juego de sábanas,Hogar,3,95300,20000,Barranquilla
+1777,2025-09-14,Tenis para correr,Deportes,4,238300,25000,Medellín
+2353,15/10/2025,Mancuernas,Deportes,4,220400,8000,Medellín
+2852,2025-12-18,Camiseta,Ropa,3,83300,12000,Barranquilla
+2091,15/07/2025,Audífonos inalámbricos,Electrónica,3,342400,15000,Cali
+1402,2025-07-11,Lámpara de mesa,Hogar,2,63100,20000,Barranquilla
+2043,2025-10-31,Juego de sábanas,Hogar,1,183100,25000,Bogotá
+2252,2025-09-20,Aspiradora,Hogar,5,289100,12000,Barranquilla
+2045,2025-08-04,Mancuernas,Deportes,3,200700,0,Barranquilla
+2765,2025-01-12,Vestido,Ropa,3,207800,12000,Barranquilla
+1600,13/04/2025,Zapatos casuales,Ropa,2,284500,20000,Cali
+2717,2025-08-18,Vestido,Ropa,4,229200,8000,Medellín
+1291,25/12/2025,Licuadora,Hogar,1,308900,8000,Bogotá
+2333,2025-04-04,Juego de sábanas,Hogar,2,71200,12000,Barranquilla
+2660,13/03/2025,Smartphone,Electrónica,1,826300,12000,Barranquilla
+1723,2025-03-11,Camiseta,Ropa,3,30000,12000,Barranquilla
+1958,10/11/2025,Tenis para correr,Deportes,5,514100,20000,Medellín
+1861,2025-02-27,Balón de fútbol,Deportes,3,58500,15000,Barranquilla
+2397,2025-01-05,Esterilla de yoga,Deportes,5,54000,25000,Medellín
+1280,2025-02-25,Zapatos casuales,Ropa,4,122100,8000,Cali
+1110,2025-06-02,Mancuernas,Deportes,5,279000,15000,Cali
+2839,2025-05-01,Aspiradora,Hogar,3,419300,12000,Cali
+1454,27/01/2025,Tablet,Electrónica,2,1879300,8000,Bogotá
+1608,2025-12-17,Mancuernas,Deportes,3,165800,20000,Bogotá
+1160,2025-08-26,Licuadora,Hogar,3,329700,25000,Barranquilla
+1878,2025-11-25,Bicicleta,Deportes,4,986300,15000,Barranquilla
+2310,2025-01-04,Jean,Ropa,1,155200,15000,Bogotá
+1640,2025-07-04,Sartén antiadherente,Hogar,2,97000,25000,Cali
+2837,10/03/2025,Lámpara de mesa,Hogar,4,163300,12000,Cali
+2882,2025-05-08,Balón de fútbol,Deportes,2,92300,20000,Barranquilla
+2009,02/03/2025,Lámpara de mesa,Hogar,2,49500,8000,Medellín
+2456,2025-04-05,Portátil,Electrónica,2,2644200,8000,Barranquilla
+2213,2025-09-23,Tenis para correr,Deportes,4,254800,15000,Cali
+1431,2025-04-20,Sartén antiadherente,Hogar,2,109700,15000,Barranquilla
+2211,12/01/2025,Jean,Ropa,5,224100,20000,Cali
+1659,03/04/2025,Licuadora,Hogar,5,174900,15000,
+2633,2025-08-25,Sartén antiadherente,Hogar,5,163900,15000,Bogotá
+2436,05/11/2025,Smartphone,Electrónica,1,3092300,0,Medellín
+1987,2025-08-07,Vestido,Ropa,3,124000,15000,Cali
+1303,09/10/2025,Smartphone,Electrónica,2,719700,15000,Barranquilla
+1147,2025-06-03,Tenis para correr,Deportes,4,644400,25000,Cali
+1209,2025-05-27,Balón de fútbol,Deportes,1,57400,25000,Bogotá
+2151,2025-01-06,Portátil,Electrónica,5,2496900,0,Bogotá
+1305,2025-01-20,Tablet,Electrónica,2,1041200,15000,Medellín
+1011,2025-06-11,Smartphone,Electrónica,4,3822800,12000,Bogotá
+2822,20/11/2025,"Televisor 55""",Electrónica,2,2679000,15000,Medellín
+1433,2025-03-13,Vestido,Ropa,2,162300,12000,Bogotá
+2063,14/09/2025,Licuadora,Hogar,1,308400,20000,Cali
+1254,2025-07-07,Tablet,Electrónica,4,861600,12000,Cali
+2298,2025-04-23,Portátil,Electrónica,1,2772300,25000,Cali
+2763,27/12/2025,"Televisor 55""",Electrónica,4,1925600,0,Bogotá
+1536,2025-07-12,Chaqueta,Ropa,3,277100,15000,Cali
+1940,2025-08-16,"Televisor 55""",Electrónica,5,3321600,20000,Cali
+2342,13/11/2025,Jean,Ropa,4,142600,20000,Barranquilla
+2698,2025-06-14,Audífonos inalámbricos,Electrónica,3,375600,8000,Barranquilla
+2138,07/11/2025,Juego de sábanas,Hogar,4,97900,0,Barranquilla
+2858,2025-01-20,"Televisor 55""",Electrónica,2,2355200,20000,Bogotá
+2574,2025-10-01,Sartén antiadherente,Hogar,5,56300,0,
+2777,2025-07-12,Portátil,Electrónica,2,4766900,0,Medellín
+1611,23/05/2025,Portátil,Electrónica,5,2066600,12000,Medellín
+2748,20/07/2025,Mancuernas,Deportes,5,253300,12000,Barranquilla
+1661,26/10/2025,Sartén antiadherente,Hogar,2,152100,20000,Cali
+2682,02/07/2025,Sartén antiadherente,Hogar,2,169900,15000,Cali
+1549,2025-03-19,Balón de fútbol,Deportes,2,163200,8000,Cali
+2148,16/09/2025,Sartén antiadherente,Hogar,2,108000,0,Cali
+1321,2025-08-01,Portátil,Electrónica,4,2441000,20000,Bogotá
+1496,27/03/2025,Lámpara de mesa,Hogar,1,197300,25000,Cali
+2230,05/01/2025,Chaqueta,Ropa,5,260600,20000,Medellín
+1279,2025-01-26,Aspiradora,Hogar,3,585300,15000,Barranquilla
+1802,2025-04-29,Zapatos casuales,Ropa,5,267400,8000,Medellín
+2560,2025-02-22,Lámpara de mesa,Hogar,5,194100,20000,Cali
+2219,2025-11-14,Licuadora,Hogar,4,376000,0,Barranquilla
+1494,18/10/2025,Tablet,Electrónica,1,1344000,8000,Cali
+1635,2025-10-09,Tablet,Electrónica,1,1476400,12000,Bogotá
+1364,2025-05-04,Audífonos inalámbricos,Electrónica,5,164500,15000,Cali
+1335,2025-11-26,Balón de fútbol,Deportes,4,176400,20000,Cali
+2791,29/04/2025,Bicicleta,Deportes,2,1169800,0,Medellín
+2484,2025-08-02,Tablet,Electrónica,2,2179000,8000,Barranquilla
+2604,05/02/2025,Juego de sábanas,Hogar,2,119900,8000,Cali
+2577,2025-08-21,Tenis para correr,Deportes,4,513400,25000,Bogotá
+2295,2025-06-17,Portátil,Electrónica,3,4001300,20000,Medellín
+2791,29/04/2025,Bicicleta,Deportes,2,1169800,0,Medellín
+2443,2025-09-20,Mancuernas,Deportes,1,227500,8000,Barranquilla
+2205,2025-07-09,Licuadora,Hogar,2,161200,15000,Bogotá
+1146,2025-12-13,Portátil,Electrónica,5,5595000,8000,Bogotá
+1728,2025-07-31,Zapatos casuales,Ropa,2,330300,0,Medellín
+1282,2025-07-17,Zapatos casuales,Ropa,5,195000,15000,Cali
+2583,27/10/2025,Lámpara de mesa,Hogar,4,178600,25000,Barranquilla
+2408,2025-07-11,Mancuernas,Deportes,1,157200,12000,Medellín
+2903,2025-09-06,Vestido,Ropa,2,289000,20000,Barranquilla
+2610,23/08/2025,Vestido,Ropa,1,148300,12000,Cali
+2308,2025-06-19,Camiseta,Ropa,3,43700,8000,Medellín
+2151,2025-01-06,Portátil,Electrónica,5,2496900,0,Bogotá
+1933,2025-01-20,Juego de sábanas,Hogar,5,176000,8000,Barranquilla
+2315,27/03/2025,Audífonos inalámbricos,Electrónica,4,-287100,15000,Barranquilla
+2929,2025-01-10,Sartén antiadherente,Hogar,2,180400,8000,Cali
+1617,2025-11-13,Jean,Ropa,5,241600,15000,Bogotá
+1473,2025-02-03,Camiseta,Ropa,2,31300,25000,Barranquilla
+1997,04/02/2025,Vestido,Ropa,5,318700,25000,Cali
+1541,2025-11-04,Licuadora,Hogar,4,385800,25000,Cali
+2200,2025-12-29,Chaqueta,Ropa,4,340600,12000,Medellín
+1870,2025-08-20,Smartphone,Electrónica,5,3211300,12000,Barranquilla
+1628,15/09/2025,"Televisor 55""",Electrónica,1,2408100,12000,Cali
+2373,2025-11-29,Portátil,Electrónica,4,5446100,12000,Barranquilla
+2612,2025-04-23,Smartphone,Electrónica,2,4418800,12000,Barranquilla
+2173,2025-10-29,Smartphone,Electrónica,4,1240100,0,Cali
+1965,30/09/2025,Esterilla de yoga,Deportes,3,114600,15000,Cali
+1523,19/06/2025,Portátil,Electrónica,2,5547300,0,Barranquilla
+2925,01/12/2025,Zapatos casuales,Ropa,5,375100,15000,
+2334,2025-11-22,Esterilla de yoga,Deportes,2,52000,0,Cali
+1481,2025-06-13,Tenis para correr,Deportes,5,280900,8000,Bogotá
+2046,19/07/2025,Audífonos inalámbricos,Electrónica,3,276400,20000,Bogotá
+2021,2025-12-27,Sartén antiadherente,Hogar,3,179600,20000,Bogotá
+1255,06/04/2025,Licuadora,Hogar,4,128600,20000,Barranquilla
+2845,2025-10-22,Smartphone,Electrónica,5,1912300,15000,Barranquilla
+1832,2025-11-09,Mancuernas,Deportes,2,255800,25000,Cali
+2533,23/02/2025,"Televisor 55""",Electrónica,1,3170100,25000,Bogotá
+1624,2025-06-19,Smartphone,Electrónica,1,790300,0,Bogotá
+2649,2025-06-30,Smartphone,Electrónica,5,3192500,12000,
+2855,2025-09-30,Audífonos inalámbricos,Electrónica,4,460600,8000,Medellín
+2494,08/06/2025,Aspiradora,Hogar,2,260400,20000,Medellín
+2478,2025-04-15,Smartphone,Electrónica,1,2074500,12000,Barranquilla
+2559,2025-07-24,Mancuernas,Deportes,2,170300,12000,Medellín
+1800,31/07/2025,Licuadora,Hogar,4,372600,12000,Barranquilla
+2405,2025-01-04,Balón de fútbol,Deportes,4,130100,25000,Cali
+2421,2025-01-11,Licuadora,Hogar,2,436000,8000,Cali
+1199,2025-01-22,Portátil,Electrónica,4,5433200,0,Barranquilla
+1715,2025-07-23,Camiseta,Ropa,1,42600,0,Bogotá
+1339,19/08/2025,Lámpara de mesa,Hogar,3,145200,0,Medellín
+1727,05/08/2025,Bicicleta,Deportes,2,1378600,20000,Cali
+1591,2025-07-11,Chaqueta,Ropa,1,314300,0,Medellín
+1348,2025-04-28,Jean,Ropa,4,113400,20000,Medellín
+1568,2025-04-17,Tablet,Electrónica,4,1543100,12000,Medellín
+1287,30/09/2025,Zapatos casuales,Ropa,4,-335400,25000,Cali
+1805,2025-01-08,Juego de sábanas,Hogar,3,66100,15000,Medellín
+1487,29/01/2025,Sartén antiadherente,Hogar,2,56500,20000,Medellín
+1649,2025-04-16,Jean,Ropa,5,87300,12000,Barranquilla
+2719,2025-02-11,Chaqueta,Ropa,4,244200,15000,Medellín
+1239,2025-01-23,Portátil,Electrónica,4,5480700,12000,Cali
+2825,2025-02-21,Chaqueta,Ropa,2,344400,12000,Cali
+2826,12/01/2025,Sartén antiadherente,Hogar,4,143000,20000,Barranquilla
+2921,2025-12-18,Portátil,Electrónica,5,3304000,8000,Medellín
+1252,01/05/2025,Balón de fútbol,Deportes,3,66400,12000,Barranquilla
+1427,26/04/2025,Balón de fútbol,Deportes,5,67300,25000,Barranquilla
+2875,2025-02-26,Portátil,Electrónica,5,2795100,12000,Medellín
+1457,2025-09-10,Tenis para correr,Deportes,2,466300,25000,Medellín
+1018,15/05/2025,Bicicleta,Deportes,5,1798200,8000,Bogotá
+2383,2025-05-31,Tablet,Electrónica,5,2318800,15000,Medellín
+1484,2025-07-18,Aspiradora,Hogar,3,1054200,8000,Medellín
+2366,2025-01-28,Zapatos casuales,Ropa,3,345100,15000,Medellín
+2074,2025-09-17,Smartphone,Electrónica,1,3354200,12000,Barranquilla
+1131,2025-09-18,Bicicleta,Deportes,2,2828100,0,Cali
+2524,15/06/2025,Tablet,Electrónica,3,1771400,0,
+1705,2025-06-11,Aspiradora,Hogar,4,757300,12000,Cali
+2783,2025-08-31,Juego de sábanas,Hogar,1,159600,12000,Barranquilla
+1382,2025-08-25,Aspiradora,Hogar,2,275600,15000,Cali
+2204,2025-07-12,Balón de fútbol,Deportes,5,95900,12000,Barranquilla
+2207,2025-09-10,Jean,Ropa,3,119800,0,Cali
+1288,11/12/2025,Balón de fútbol,Deportes,1,97900,15000,Cali
+1542,2025-06-01,Licuadora,Hogar,3,336300,15000,Barranquilla
+2044,2025-01-11,Camiseta,Ropa,5,50300,12000,Bogotá
+1613,2025-11-02,Smartphone,Electrónica,1,4228800,25000,Cali
+2743,06/04/2025,Vestido,Ropa,4,-124800,12000,Medellín
+2609,21/06/2025,Licuadora,Hogar,4,153000,15000,Cali
+2567,2025-01-06,"Televisor 55""",Electrónica,3,2341600,8000,Barranquilla
+1633,2025-06-26,Jean,Ropa,2,207200,15000,Medellín
+2885,2025-01-16,Jean,Ropa,2,129800,20000,
+1318,09/02/2025,Esterilla de yoga,Deportes,5,117400,0,Bogotá
+1645,29/10/2025,Lámpara de mesa,Hogar,3,105800,8000,Barranquilla
+2880,03/08/2025,Portátil,Electrónica,4,4278600,15000,Medellín
+1954,2025-02-16,Chaqueta,Ropa,1,221700,15000,Cali
+2240,2025-04-11,Zapatos casuales,Ropa,1,184000,8000,Cali
+2112,16/02/2025,Zapatos casuales,Ropa,4,276100,12000,Medellín
+2816,07/04/2025,Vestido,Ropa,3,142000,8000,Medellín
+2624,01/07/2025,Jean,Ropa,2,85500,25000,Barranquilla
+2371,2025-07-26,Bicicleta,Deportes,2,2179300,0,Bogotá
+1221,2025-11-13,Audífonos inalámbricos,Electrónica,2,535700,20000,Barranquilla
+2758,2025-10-02,Tablet,Electrónica,2,999900,8000,Barranquilla
+1506,2025-08-07,Licuadora,Hogar,1,239100,12000,Barranquilla
+1531,2025-11-01,Smartphone,Electrónica,4,2115400,8000,Barranquilla
+1240,26/06/2025,Audífonos inalámbricos,Electrónica,2,490000,25000,
+2821,13/05/2025,Tablet,Electrónica,2,2069500,15000,Cali
+1296,2025-12-27,Lámpara de mesa,Hogar,2,164500,25000,Barranquilla
+1622,2025-10-03,Smartphone,Electrónica,5,4392200,0,Bogotá
+1488,2025-06-19,Tablet,Electrónica,5,1508200,8000,
+2790,28/10/2025,Smartphone,Electrónica,4,3728200,12000,Cali
+1331,30/04/2025,Licuadora,Hogar,5,252700,8000,Bogotá
+1068,2025-11-09,Smartphone,Electrónica,1,4439000,15000,Barranquilla
+2251,2025-02-13,Zapatos casuales,Ropa,3,142000,15000,Cali
+2572,16/07/2025,Aspiradora,Hogar,2,560500,20000,Bogotá
+1061,07/12/2025,Vestido,Ropa,3,106100,20000,Cali
+2375,2025-10-21,Tablet,Electrónica,4,1688700,12000,Bogotá
+1562,05/12/2025,Tablet,Electrónica,1,2489900,25000,Bogotá
+2055,2025-08-25,Tablet,Electrónica,2,981200,8000,Medellín
+1872,26/10/2025,Tenis para correr,Deportes,1,645600,20000,Barranquilla
+1445,2025-12-29,Jean,Ropa,2,100300,25000,Bogotá
+1443,2025-11-29,Esterilla de yoga,Deportes,1,109800,12000,Barranquilla
+1511,08/12/2025,Smartphone,Electrónica,1,3558500,0,Cali
+1741,2025-05-05,Zapatos casuales,Ropa,1,151100,0,Barranquilla
+2233,2025-06-19,Mancuernas,Deportes,5,207900,20000,Cali
+1498,2025-08-13,"Televisor 55""",Electrónica,4,1881900,8000,Barranquilla
+2017,2025-10-03,Jean,Ropa,1,233300,25000,Bogotá
+2016,2025-09-28,Tablet,Electrónica,2,2050200,25000,Medellín
+2352,04/11/2025,Aspiradora,Hogar,1,978000,25000,Cali
+1562,05/12/2025,Tablet,Electrónica,1,2489900,25000,Bogotá
+1874,01/05/2025,Audífonos inalámbricos,Electrónica,4,530200,25000,Barranquilla
+1849,20/06/2025,Tablet,Electrónica,4,2256600,0,Bogotá
+1310,27/07/2025,Aspiradora,Hogar,4,1063300,20000,Cali
+2071,2025-05-01,Chaqueta,Ropa,3,177100,8000,Medellín
+1401,11/12/2025,Zapatos casuales,Ropa,2,273400,12000,Bogotá
+2798,27/06/2025,Vestido,Ropa,4,267300,8000,Medellín
+1022,26/03/2025,Sartén antiadherente,Hogar,3,211000,20000,Barranquilla
+2566,2025-07-10,Licuadora,Hogar,3,191000,8000,Cali
+2737,2025-02-26,Sartén antiadherente,Hogar,1,100100,15000,Barranquilla
+2212,2025-11-25,Balón de fútbol,Deportes,1,171900,12000,Barranquilla
+1153,09/03/2025,Tablet,Electrónica,1,1293200,12000,Cali
+1483,2025-05-04,Licuadora,Hogar,3,201800,20000,Bogotá
+1400,2025-06-30,Esterilla de yoga,Deportes,4,52600,20000,Medellín
+1016,2025-08-28,Portátil,Electrónica,5,3464600,12000,Bogotá
+1097,2025-04-08,Zapatos casuales,Ropa,1,122600,8000,
+2753,30/07/2025,Chaqueta,Ropa,4,352500,15000,Barranquilla
+1188,26/12/2025,Camiseta,Ropa,3,-40800,12000,Cali
+2057,04/11/2025,Jean,Ropa,2,123600,15000,Medellín
+2109,2025-05-26,Sartén antiadherente,Hogar,2,182500,0,Cali
+1176,2025-02-11,Mancuernas,Deportes,3,86900,20000,Medellín
+1927,2025-04-20,Lámpara de mesa,Hogar,1,174600,20000,Medellín
+2863,06/11/2025,Zapatos casuales,Ropa,4,294600,8000,Cali
+1837,2025-06-23,Juego de sábanas,Hogar,4,122800,15000,Bogotá
+1810,2025-11-19,Tablet,Electrónica,1,1336100,8000,Cali
+2288,2025-07-20,Lámpara de mesa,Hogar,2,64200,0,Bogotá
+2048,2025-08-12,Aspiradora,Hogar,2,534500,15000,Bogotá
+2770,2025-09-02,Bicicleta,Deportes,5,1783600,0,Cali
+1409,2025-10-21,Esterilla de yoga,Deportes,1,96200,12000,Cali
+2116,2025-06-01,Jean,Ropa,5,168900,0,Bogotá
+2365,08/10/2025,Jean,Ropa,4,199200,0,Medellín
+2621,09/08/2025,Portátil,Electrónica,3,3153900,25000,Bogotá
+1390,01/06/2025,Camiseta,Ropa,4,59000,0,Bogotá
+2223,2025-07-30,Balón de fútbol,Deportes,2,130200,20000,Bogotá
+2636,11/09/2025,Aspiradora,Hogar,2,386900,8000,Medellín
+2548,2025-05-21,Tenis para correr,Deportes,1,496700,8000,Bogotá
+1894,2025-03-01,Audífonos inalámbricos,Electrónica,1,472900,8000,Barranquilla
+2734,2025-10-10,Jean,Ropa,5,96300,8000,Bogotá
+2892,2025-10-24,Smartphone,Electrónica,1,3918900,25000,Medellín
+1429,15/02/2025,Balón de fútbol,Deportes,1,79800,0,Cali
+2772,2025-02-12,Sartén antiadherente,Hogar,2,150900,15000,Barranquilla
+2406,2025-01-22,Aspiradora,Hogar,5,899900,15000,Medellín
+1755,2025-11-07,Camiseta,Ropa,1,52000,0,Medellín
+2807,2025-03-28,Chaqueta,Ropa,5,419300,25000,Cali
+1156,2025-03-14,Portátil,Electrónica,2,5847900,25000,Barranquilla
+1463,11/08/2025,Tablet,Electrónica,2,1678900,8000,Cali
+1475,10/08/2025,Smartphone,Electrónica,4,4211700,15000,Bogotá
+2363,08/10/2025,Jean,Ropa,4,248500,12000,Barranquilla
+1889,23/05/2025,Smartphone,Electrónica,3,2621300,8000,Cali
+1474,2025-06-19,Licuadora,Hogar,1,418700,0,Barranquilla
+1412,2025-10-29,Juego de sábanas,Hogar,3,214000,25000,Barranquilla
+1995,2025-03-20,Licuadora,Hogar,3,381100,12000,Barranquilla
+1967,2025-02-09,Lámpara de mesa,Hogar,1,193500,8000,Cali
+1866,2025-03-30,Zapatos casuales,Ropa,1,300500,25000,Barranquilla
+2481,2025-03-02,Licuadora,Hogar,2,366500,15000,Bogotá
+1945,2025-03-07,Chaqueta,Ropa,1,210700,25000,Bogotá
+2330,2025-12-23,Balón de fútbol,Deportes,4,62600,20000,Barranquilla
+1472,2025-07-25,Juego de sábanas,Hogar,3,97600,25000,Bogotá
+1939,2025-04-01,"Televisor 55""",Electrónica,2,3372300,0,Barranquilla
+2829,23/10/2025,Mancuernas,Deportes,4,248000,20000,Bogotá
+2522,03/08/2025,Juego de sábanas,Hogar,4,126400,15000,Medellín
+1361,2025-12-21,Smartphone,Electrónica,5,1503400,15000,Cali
+2715,2025-06-11,Lámpara de mesa,Hogar,1,80800,25000,Medellín
+2629,2025-08-15,Balón de fútbol,Deportes,3,68000,20000,Cali
+2193,2025-02-12,Zapatos casuales,Ropa,5,225800,8000,Medellín
+1161,2025-01-20,Smartphone,Electrónica,3,872300,15000,Bogotá
+1233,2025-02-10,Esterilla de yoga,Deportes,1,40600,12000,Medellín
+1194,28/02/2025,Jean,Ropa,3,208300,15000,
+1762,2025-08-15,Aspiradora,Hogar,3,1198500,12000,Cali
+2697,2025-05-18,Tablet,Electrónica,3,1121100,25000,Bogotá
+2285,2025-03-11,Camiseta,Ropa,3,72500,25000,Barranquilla
+1500,2025-01-18,Sartén antiadherente,Hogar,3,62500,0,Cali
+2827,05/05/2025,Mancuernas,Deportes,3,178900,25000,Cali
+2188,2025-03-14,Vestido,Ropa,4,112700,12000,
+2762,2025-07-13,Audífonos inalámbricos,Electrónica,4,470000,8000,Cali
+2391,2025-09-30,Licuadora,Hogar,1,209100,25000,Barranquilla
+2893,14/03/2025,Vestido,Ropa,2,241000,15000,Medellín
+2655,2025-02-01,Mancuernas,Deportes,5,282100,12000,Bogotá
+1923,2025-08-30,Sartén antiadherente,Hogar,5,161200,0,Medellín
+1653,2025-06-26,Aspiradora,Hogar,4,635600,15000,Bogotá
+1537,2025-09-24,Sartén antiadherente,Hogar,5,101400,15000,Bogotá
+2666,2025-02-08,Smartphone,Electrónica,5,4378800,20000,Medellín
+1740,2025-08-11,Licuadora,Hogar,3,197900,0,Medellín
+2123,2025-12-03,Mancuernas,Deportes,5,229100,25000,Barranquilla
+1180,2025-07-31,Mancuernas,Deportes,3,274300,15000,Barranquilla
+1024,2025-09-22,Tenis para correr,Deportes,4,397100,0,Medellín
+1913,2025-02-05,Mancuernas,Deportes,5,162900,8000,
+1163,2025-03-21,Esterilla de yoga,Deportes,4,121600,25000,Bogotá
+1880,2025-01-04,Juego de sábanas,Hogar,5,140700,15000,Medellín
+1123,2025-07-25,Mancuernas,Deportes,5,-136300,0,Barranquilla
+2195,2025-11-14,"Televisor 55""",Electrónica,3,3181500,25000,Medellín
+2011,2025-08-09,"Televisor 55""",Electrónica,1,3117000,8000,Bogotá
+1128,2025-07-28,Zapatos casuales,Ropa,1,123600,8000,Bogotá
+1126,2025-10-09,Balón de fútbol,Deportes,2,76500,12000,Barranquilla
+2871,2025-09-29,Camiseta,Ropa,3,42500,12000,Cali
+2801,2025-11-28,Tablet,Electrónica,3,1118800,25000,Barranquilla
+2371,2025-07-26,Bicicleta,Deportes,2,2179300,0,Bogotá
+1515,27/03/2025,Portátil,Electrónica,2,2608800,8000,Medellín
+1014,23/04/2025,Esterilla de yoga,Deportes,2,83900,20000,Barranquilla
+1493,2025-12-19,Sartén antiadherente,Hogar,3,102200,8000,Medellín
+2928,26/07/2025,Mancuernas,Deportes,1,71300,15000,Cali
+2433,2025-07-06,Lámpara de mesa,Hogar,3,192000,12000,Bogotá
+2623,2025-04-11,Audífonos inalámbricos,Electrónica,4,154200,20000,Bogotá
+1446,2025-09-25,Sartén antiadherente,Hogar,5,212000,25000,Cali
+1584,2025-04-25,Chaqueta,Ropa,5,165100,25000,Barranquilla
+2037,09/06/2025,Sartén antiadherente,Hogar,4,123200,15000,Bogotá
+2291,2025-11-03,Tenis para correr,Deportes,1,399800,0,
+2848,2025-10-01,Vestido,Ropa,3,253800,0,Medellín
+2853,13/01/2025,Chaqueta,Ropa,5,380100,12000,Medellín
+1332,30/04/2025,Aspiradora,Hogar,5,1193800,12000,Cali
+2891,2025-09-19,Vestido,Ropa,4,254800,15000,Bogotá
+2392,2025-07-05,Audífonos inalámbricos,Electrónica,3,412900,12000,Medellín
+1383,2025-03-13,Portátil,Electrónica,3,4659200,8000,Cali
+2582,12/03/2025,Tenis para correr,Deportes,5,514400,15000,Bogotá
+1155,2025-09-04,Lámpara de mesa,Hogar,3,186700,25000,Cali
+1253,2025-08-19,Tablet,Electrónica,3,891500,12000,Barranquilla
+2441,2025-09-15,Esterilla de yoga,Deportes,1,-142400,8000,Cali
+2521,2025-02-17,Jean,Ropa,4,221200,12000,Cali
+2926,2025-06-05,Lámpara de mesa,Hogar,3,118200,8000,Cali
+2081,2025-12-26,Portátil,Electrónica,2,2712900,0,Barranquilla
+1360,2025-08-11,Smartphone,Electrónica,3,1014200,20000,Bogotá
+2087,08/05/2025,Aspiradora,Hogar,3,678400,20000,Barranquilla
+2386,2025-10-30,Aspiradora,Hogar,3,774500,12000,Medellín
+2703,14/08/2025,Smartphone,Electrónica,5,-3300900,12000,Bogotá
+1378,30/11/2025,Vestido,Ropa,5,167000,8000,Cali
+2199,12/10/2025,Balón de fútbol,Deportes,3,158000,15000,Medellín
+1125,23/09/2025,Mancuernas,Deportes,3,82500,20000,Barranquilla
+2407,2025-03-10,Juego de sábanas,Hogar,5,74300,12000,Bogotá
+2463,2025-03-25,Esterilla de yoga,Deportes,3,138200,12000,Barranquilla
+1648,07/09/2025,Tenis para correr,Deportes,2,218200,0,Cali
+2557,2025-04-23,Licuadora,Hogar,1,228100,25000,Medellín
+1404,2025-05-28,Aspiradora,Hogar,2,408500,8000,Cali
+2898,06/06/2025,Jean,Ropa,4,176500,25000,Barranquilla
+1394,2025-10-10,Juego de sábanas,Hogar,2,158000,12000,Barranquilla
+2804,2025-01-20,Esterilla de yoga,Deportes,3,128800,0,Medellín
+2183,2025-09-09,Vestido,Ropa,1,225400,12000,Barranquilla
+2364,2025-07-20,Tenis para correr,Deportes,1,541000,20000,Cali
+1162,2025-03-11,Smartphone,Electrónica,4,4071600,15000,Cali
+1102,2025-10-02,Smartphone,Electrónica,2,1899100,8000,Medellín
+2440,2025-03-02,Vestido,Ropa,4,234900,0,Barranquilla
+1477,14/11/2025,Bicicleta,Deportes,5,876200,8000,Cali
+2196,04/09/2025,"Televisor 55""",Electrónica,3,3387000,20000,Cali
+2384,2025-06-30,Tenis para correr,Deportes,5,435200,20000,Medellín
+2856,16/03/2025,Tablet,Electrónica,4,779700,15000,Cali
+1187,2025-08-08,Audífonos inalámbricos,Electrónica,5,378500,20000,Bogotá
+2564,2025-11-06,Zapatos casuales,Ropa,5,226600,12000,
+1166,2025-04-08,Camiseta,Ropa,1,53900,15000,Bogotá
+2868,24/06/2025,Esterilla de yoga,Deportes,3,41400,12000,Barranquilla
+1284,2025-07-25,Juego de sábanas,Hogar,5,174500,0,Bogotá
+2833,2025-02-11,Juego de sábanas,Hogar,2,117200,8000,Medellín
+1249,29/06/2025,Bicicleta,Deportes,4,2317500,0,Cali
+1216,2025-12-06,Lámpara de mesa,Hogar,2,57600,12000,Cali
+2542,2025-06-12,Bicicleta,Deportes,5,1686900,8000,
+2324,2025-05-05,Mancuernas,Deportes,4,239200,0,Cali
+2272,30/07/2025,Lámpara de mesa,Hogar,4,178300,8000,Bogotá
+2496,2025-06-08,"Televisor 55""",Electrónica,1,2334800,12000,Cali
+1698,24/08/2025,Balón de fútbol,Deportes,3,140800,25000,Bogotá
+1027,2025-05-23,Camiseta,Ropa,4,60800,8000,Medellín
+1019,2025-03-20,Zapatos casuales,Ropa,3,278300,8000,Bogotá
+1154,2025-10-04,Bicicleta,Deportes,3,-1241700,20000,Cali
+1178,2025-08-21,Esterilla de yoga,Deportes,5,98400,20000,Barranquilla
+1485,2025-12-24,Aspiradora,Hogar,3,552100,20000,Bogotá
+1315,2025-06-01,Camiseta,Ropa,3,68300,20000,Medellín
+2553,02/04/2025,Juego de sábanas,Hogar,5,116800,25000,Bogotá
+2739,2025-04-24,Camiseta,Ropa,1,74700,12000,
+2190,2025-07-17,Esterilla de yoga,Deportes,1,122800,12000,Bogotá
+1152,2025-11-18,Jean,Ropa,1,186800,12000,Barranquilla
+1497,08/05/2025,Balón de fútbol,Deportes,1,84500,12000,Cali
+1219,2025-04-03,Camiseta,Ropa,2,51800,12000,Barranquilla
+2800,2025-06-18,Licuadora,Hogar,1,313400,12000,Cali
+1047,2025-05-22,"Televisor 55""",Electrónica,1,-2878300,0,Cali
+2217,2025-08-10,"Televisor 55""",Electrónica,1,1847400,20000,Cali
+2042,2025-07-30,Tenis para correr,Deportes,3,646400,0,Medellín
+2476,2025-10-09,Juego de sábanas,Hogar,4,132800,20000,Barranquilla
+1173,2025-09-20,Mancuernas,Deportes,5,248900,0,Barranquilla
+1921,2025-01-22,Audífonos inalámbricos,Electrónica,4,109100,0,Medellín
+2181,10/01/2025,Sartén antiadherente,Hogar,1,135400,25000,Medellín
+1546,07/06/2025,Smartphone,Electrónica,4,2050100,12000,Cali
+1576,2025-12-23,Bicicleta,Deportes,1,1048700,8000,Bogotá
+2001,22/11/2025,Audífonos inalámbricos,Electrónica,3,267800,0,Cali
+2680,2025-12-02,Audífonos inalámbricos,Electrónica,2,261800,12000,Medellín
+2475,2025-09-04,Chaqueta,Ropa,4,298300,20000,Cali
+1709,2025-12-11,Lámpara de mesa,Hogar,5,100000,15000,Barranquilla
+1271,2025-12-17,Vestido,Ropa,4,146300,12000,Barranquilla
+1700,2025-05-18,Aspiradora,Hogar,4,499700,20000,Cali
+2824,2025-01-05,Camiseta,Ropa,2,67800,15000,
+1869,2025-02-01,Vestido,Ropa,1,238300,8000,Medellín
+2049,2025-06-02,Lámpara de mesa,Hogar,5,-86100,15000,Medellín
+1751,2025-09-12,Bicicleta,Deportes,5,1953000,8000,Cali
+2416,2025-12-03,Camiseta,Ropa,4,89400,8000,Medellín
+1768,12/03/2025,Portátil,Electrónica,3,3358200,12000,Medellín
+1553,2025-11-21,Smartphone,Electrónica,4,3035000,15000,Barranquilla
+2483,14/03/2025,Licuadora,Hogar,1,168500,8000,Bogotá
+2321,2025-06-07,Tenis para correr,Deportes,5,372800,0,Barranquilla
+2502,04/07/2025,Bicicleta,Deportes,5,1545800,15000,Bogotá
+1962,28/02/2025,Lámpara de mesa,Hogar,4,82000,25000,Medellín
+2289,2025-04-02,Jean,Ropa,2,154900,25000,Bogotá
+1779,09/08/2025,Juego de sábanas,Hogar,3,73600,25000,Bogotá
+1619,2025-02-28,Audífonos inalámbricos,Electrónica,4,278300,12000,Cali
+1039,2025-11-14,Aspiradora,Hogar,1,814800,15000,Cali
+2893,14/03/2025,Vestido,Ropa,2,241000,15000,Medellín
+2263,2025-10-13,Sartén antiadherente,Hogar,1,126500,12000,Medellín
+1064,2025-01-01,Vestido,Ropa,3,216000,12000,Medellín
+2377,2025-10-03,Audífonos inalámbricos,Electrónica,2,113000,15000,
+1681,2025-01-01,Audífonos inalámbricos,Electrónica,2,204400,0,Cali
+1164,2025-05-24,Esterilla de yoga,Deportes,1,84900,25000,Cali
+1938,2025-06-21,Jean,Ropa,5,153900,15000,
+2519,12/02/2025,Chaqueta,Ropa,2,340700,0,Cali
+1082,2025-05-14,Sartén antiadherente,Hogar,4,80900,12000,Medellín
+2287,24/03/2025,Sartén antiadherente,Hogar,2,189500,0,Bogotá
+1886,2025-05-31,Tenis para correr,Deportes,3,632300,8000,Bogotá
+2501,2025-03-24,Juego de sábanas,Hogar,5,206100,20000,Cali
+1538,11/07/2025,Tablet,Electrónica,5,2498900,25000,
+1866,2025-03-30,Zapatos casuales,Ropa,1,300500,25000,Barranquilla
+1489,2025-06-15,Jean,Ropa,1,236200,0,Medellín
+1106,2025-10-21,Balón de fútbol,Deportes,3,163500,15000,Barranquilla
+1341,14/10/2025,Aspiradora,Hogar,2,938100,15000,Medellín
+1652,2025-02-09,Zapatos casuales,Ropa,5,289900,12000,Barranquilla
+2002,2025-02-09,Zapatos casuales,Ropa,5,286100,8000,Medellín
+2279,2025-12-04,Mancuernas,Deportes,2,158500,25000,Bogotá
+2065,2025-02-24,Sartén antiadherente,Hogar,2,87100,8000,Cali
+1573,12/03/2025,"Televisor 55""",Electrónica,2,1816400,12000,Cali
+2051,2025-02-09,Bicicleta,Deportes,3,-1564100,20000,Cali
+2550,2025-02-17,Chaqueta,Ropa,1,418400,15000,Cali
+1517,2025-02-04,Chaqueta,Ropa,1,423200,15000,Barranquilla
+1747,21/05/2025,Chaqueta,Ropa,5,369700,20000,Medellín
+1346,2025-07-31,Jean,Ropa,1,143000,20000,Medellín
+2754,2025-05-18,Tenis para correr,Deportes,4,610600,25000,
+1032,30/11/2025,Esterilla de yoga,Deportes,5,50800,0,Bogotá
+2789,2025-04-21,Tablet,Electrónica,3,889600,8000,Cali
+1726,08/05/2025,Esterilla de yoga,Deportes,2,88100,25000,Barranquilla
+1170,31/03/2025,Aspiradora,Hogar,1,488100,25000,Bogotá
+1598,2025-05-08,Esterilla de yoga,Deportes,3,140800,15000,
+2630,2025-08-04,Tenis para correr,Deportes,4,392500,15000,Bogotá
+1403,2025-07-16,Esterilla de yoga,Deportes,4,55200,8000,Barranquilla
+1227,31/12/2025,Zapatos casuales,Ropa,5,362900,0,Cali
+1306,2025-04-06,Portátil,Electrónica,3,5130600,0,Bogotá
+1806,2025-08-13,Juego de sábanas,Hogar,5,72600,15000,
+2339,2025-06-25,Tenis para correr,Deportes,3,366900,8000,Cali
+1276,2025-03-23,Bicicleta,Deportes,3,2917900,20000,Cali
+2541,2025-01-27,Aspiradora,Hogar,5,862200,15000,Medellín
+1141,11/08/2025,Jean,Ropa,1,207000,25000,Bogotá
+1757,2025-05-17,Camiseta,Ropa,5,79400,0,Bogotá
+1174,2025-12-04,Aspiradora,Hogar,5,291200,12000,Barranquilla
+2751,2025-09-05,Vestido,Ropa,4,252100,20000,Barranquilla
+1704,05/01/2025,Juego de sábanas,Hogar,2,149900,15000,
+2160,2025-09-17,Audífonos inalámbricos,Electrónica,3,215100,0,Bogotá
+2007,2025-03-01,Mancuernas,Deportes,2,-280700,0,Barranquilla
+2206,2025-12-15,Licuadora,Hogar,3,370300,8000,Bogotá
+1916,2025-05-29,Portátil,Electrónica,2,5017900,8000,Bogotá
+2718,2025-12-07,Sartén antiadherente,Hogar,2,164600,20000,Cali
+2171,29/05/2025,"Televisor 55""",Electrónica,1,2428300,20000,Medellín
+2197,2025-04-19,Tenis para correr,Deportes,5,579100,20000,Cali
+1903,2025-12-03,"Televisor 55""",Electrónica,2,3395500,20000,Bogotá
+1742,08/05/2025,Lámpara de mesa,Hogar,2,164500,15000,Bogotá
+2200,2025-12-29,Chaqueta,Ropa,4,340600,12000,Medellín
+2372,2025-12-19,Sartén antiadherente,Hogar,5,133100,8000,Barranquilla
+1349,2025-12-17,Esterilla de yoga,Deportes,3,112000,12000,Barranquilla
+2861,2025-06-05,Aspiradora,Hogar,5,497900,20000,Medellín
+1776,2025-02-12,Bicicleta,Deportes,4,1090800,20000,Bogotá
+1968,2025-04-15,Smartphone,Electrónica,5,2586000,25000,Bogotá
+2385,2025-04-07,"Televisor 55""",Electrónica,2,2203100,12000,Medellín
+2907,2025-07-24,Lámpara de mesa,Hogar,1,148000,12000,Bogotá
+1080,28/08/2025,Vestido,Ropa,2,256600,20000,Bogotá
+2491,2025-07-27,Tenis para correr,Deportes,4,493700,8000,Bogotá
+2699,27/08/2025,Balón de fútbol,Deportes,1,107200,12000,Barranquilla
+1300,2025-05-19,Juego de sábanas,Hogar,5,217300,25000,Cali
+1232,2025-08-30,Audífonos inalámbricos,Electrónica,2,557000,25000,Barranquilla
+1510,2025-08-27,Balón de fútbol,Deportes,3,84200,8000,Cali
+1575,2025-08-22,Portátil,Electrónica,3,3541000,15000,Barranquilla
+1961,27/12/2025,Jean,Ropa,1,190200,20000,Medellín
+2131,2025-09-06,Camiseta,Ropa,5,59200,20000,Barranquilla
+2797,11/08/2025,Camiseta,Ropa,3,63500,8000,Bogotá
+1324,2025-07-29,Portátil,Electrónica,2,-2030100,8000,Barranquilla
+2687,2025-01-18,Balón de fútbol,Deportes,3,52800,12000,Barranquilla
+2090,30/08/2025,Audífonos inalámbricos,Electrónica,3,564200,20000,Bogotá
+1242,2025-03-11,Mancuernas,Deportes,1,215300,25000,Barranquilla
+1850,09/06/2025,Camiseta,Ropa,2,64700,12000,Medellín
+1334,30/10/2025,Chaqueta,Ropa,2,168300,25000,Barranquilla
+1311,05/04/2025,Portátil,Electrónica,2,4643900,15000,Cali
+1327,2025-06-02,Licuadora,Hogar,4,369500,25000,Barranquilla
+2150,2025-07-31,Juego de sábanas,Hogar,4,212300,15000,Cali
+1207,04/02/2025,Chaqueta,Ropa,4,195300,15000,Cali
+1621,2025-11-30,Balón de fútbol,Deportes,2,88500,12000,Bogotá
+1593,2025-07-21,Licuadora,Hogar,2,427000,15000,Medellín
+1358,23/12/2025,Esterilla de yoga,Deportes,2,66800,12000,Bogotá
+1693,2025-07-02,Juego de sábanas,Hogar,2,218900,0,Bogotá
+1972,2025-12-23,Vestido,Ropa,5,226500,20000,Barranquilla
+1914,2025-10-02,Mancuernas,Deportes,3,97900,12000,Cali
+2194,2025-05-06,Zapatos casuales,Ropa,5,376200,15000,Barranquilla
+1646,2025-01-06,Portátil,Electrónica,2,3391800,20000,Medellín
+1743,2025-11-27,Camiseta,Ropa,2,33600,25000,Bogotá
+1135,30/04/2025,Juego de sábanas,Hogar,4,168600,0,Cali
+1629,2025-08-13,Audífonos inalámbricos,Electrónica,4,477900,15000,Bogotá
+1436,2025-05-03,Camiseta,Ropa,4,77000,15000,Bogotá
+2268,2025-10-19,Sartén antiadherente,Hogar,4,68500,25000,Cali
+1415,2025-07-30,Smartphone,Electrónica,1,4358500,12000,Medellín
+1730,19/03/2025,Bicicleta,Deportes,1,1505400,20000,Bogotá
+1641,2025-06-06,Mancuernas,Deportes,4,172400,20000,Bogotá
+1184,2025-12-07,Portátil,Electrónica,4,3349800,25000,Bogotá
+1678,2025-09-24,Mancuernas,Deportes,3,211200,25000,Bogotá
+2814,2025-11-25,Lámpara de mesa,Hogar,2,174800,25000,Medellín
+1017,25/11/2025,Tablet,Electrónica,3,2026700,0,Cali
+1043,13/08/2025,Lámpara de mesa,Hogar,5,89200,25000,Cali
+1175,2025-07-25,"Televisor 55""",Electrónica,4,3497600,25000,Bogotá
+2879,30/09/2025,Sartén antiadherente,Hogar,3,99000,15000,Medellín
+2714,2025-10-22,Chaqueta,Ropa,3,208500,8000,Cali
+2376,27/11/2025,Sartén antiadherente,Hogar,4,132300,12000,Medellín
+2086,16/03/2025,Sartén antiadherente,Hogar,1,80700,12000,Cali
+2360,2025-09-15,Tablet,Electrónica,1,1208300,12000,Barranquilla
+2250,2025-07-13,Lámpara de mesa,Hogar,5,110900,8000,Cali
+1647,2025-10-17,Sartén antiadherente,Hogar,5,77100,25000,Medellín
+1996,2025-09-09,Audífonos inalámbricos,Electrónica,2,-296900,0,Bogotá
+1267,2025-10-10,Audífonos inalámbricos,Electrónica,3,182100,8000,Cali
+2591,2025-03-26,Licuadora,Hogar,3,211700,20000,Bogotá
+1959,2025-01-29,Tablet,Electrónica,5,-2273600,25000,Cali
+1648,07/09/2025,Tenis para correr,Deportes,2,218200,0,Cali
+1842,2025-06-07,Aspiradora,Hogar,3,361000,25000,Bogotá
+1308,09/04/2025,Aspiradora,Hogar,1,694600,12000,Medellín
+2658,14/12/2025,Lámpara de mesa,Hogar,3,121100,8000,Medellín
+2640,2025-09-05,"Televisor 55""",Electrónica,2,2309900,8000,Cali
+2332,26/02/2025,Sartén antiadherente,Hogar,4,80900,20000,Medellín
+2535,19/04/2025,Audífonos inalámbricos,Electrónica,2,522900,15000,Barranquilla
+2927,11/06/2025,Chaqueta,Ropa,4,398800,12000,Barranquilla
+1559,2025-09-08,Lámpara de mesa,Hogar,3,199400,8000,Medellín
+1352,2025-11-19,"Televisor 55""",Electrónica,2,2501100,0,
+2162,2025-12-08,Lámpara de mesa,Hogar,5,91400,25000,Medellín
+1657,28/11/2025,Bicicleta,Deportes,4,2099700,0,Medellín
+1422,17/11/2025,Camiseta,Ropa,4,32800,0,Bogotá
+2617,2025-10-18,Portátil,Electrónica,3,5160900,12000,Bogotá
+1907,2025-07-15,Audífonos inalámbricos,Electrónica,4,484100,12000,Bogotá
+2686,14/03/2025,Licuadora,Hogar,1,242900,8000,Barranquilla
+2340,2025-07-02,Mancuernas,Deportes,3,210500,0,Bogotá
+2059,2025-01-19,Mancuernas,Deportes,2,218800,8000,Cali
+2731,12/11/2025,Esterilla de yoga,Deportes,3,70600,0,Cali
+1320,2025-09-08,Smartphone,Electrónica,1,3424300,20000,Barranquilla
+2129,2025-04-14,Portátil,Electrónica,3,4299400,20000,Barranquilla
+2318,21/08/2025,Vestido,Ropa,3,196600,15000,Barranquilla
+2795,2025-06-12,Chaqueta,Ropa,5,401600,0,Medellín
+1408,2025-10-03,Camiseta,Ropa,3,46500,8000,Barranquilla
+1104,2025-04-02,Lámpara de mesa,Hogar,3,80300,0,Medellín
+1217,2025-02-13,Bicicleta,Deportes,3,2109100,20000,Barranquilla
+2277,21/01/2025,Mancuernas,Deportes,1,176400,12000,Barranquilla
+1615,16/09/2025,Aspiradora,Hogar,2,314800,15000,Barranquilla
+2323,08/09/2025,Chaqueta,Ropa,3,302900,25000,Bogotá
+2593,05/12/2025,Lámpara de mesa,Hogar,5,49400,15000,Cali
+2890,2025-01-31,Mancuernas,Deportes,3,260400,15000,Bogotá
+1963,17/05/2025,Lámpara de mesa,Hogar,5,99700,25000,Barranquilla
+1719,2025-06-16,"Televisor 55""",Electrónica,4,2928000,15000,Cali
+1804,2025-09-09,Jean,Ropa,4,224900,8000,Medellín
+1437,2025-02-06,Sartén antiadherente,Hogar,5,158500,0,Cali
+2597,2025-04-01,Lámpara de mesa,Hogar,5,74400,12000,Barranquilla
+2725,01/07/2025,"Televisor 55""",Electrónica,4,3055900,15000,Barranquilla
+1836,2025-06-20,Camiseta,Ropa,3,36800,15000,Bogotá
+2673,2025-04-27,Mancuernas,Deportes,1,139800,0,Bogotá
+1948,2025-09-25,Licuadora,Hogar,4,255900,8000,Barranquilla
+2428,2025-07-14,Licuadora,Hogar,4,405200,20000,Cali
+2876,30/06/2025,Sartén antiadherente,Hogar,2,143500,15000,Cali
+2417,2025-12-30,Vestido,Ropa,2,91300,0,Medellín
+2887,2025-03-23,Tablet,Electrónica,2,2192000,15000,Bogotá
+1391,22/08/2025,Lámpara de mesa,Hogar,2,93300,20000,Barranquilla
+1444,11/08/2025,Licuadora,Hogar,1,200700,15000,Bogotá
+2410,2025-11-26,Bicicleta,Deportes,5,2830700,0,Barranquilla
+2549,02/11/2025,"Televisor 55""",Electrónica,1,2580500,0,Medellín
+2085,2025-04-16,Bicicleta,Deportes,5,1748900,8000,Cali
+2537,2025-04-25,Balón de fútbol,Deportes,5,172200,12000,Cali
+1816,2025-11-21,"Televisor 55""",Electrónica,3,3000600,0,
+1667,2025-12-23,Mancuernas,Deportes,5,150600,0,Barranquilla
+1691,2025-10-21,Tenis para correr,Deportes,3,359100,8000,Medellín
+1744,2025-10-13,Sartén antiadherente,Hogar,3,89600,15000,Medellín
+1949,2025-08-08,Tenis para correr,Deportes,2,206500,8000,Cali
+2345,2025-09-01,Audífonos inalámbricos,Electrónica,1,302500,25000,Barranquilla
+1909,04/10/2025,Sartén antiadherente,Hogar,4,68400,8000,Bogotá
+1926,14/12/2025,Smartphone,Electrónica,4,2319600,12000,Bogotá
+1943,2025-01-28,Portátil,Electrónica,4,4298900,8000,
+1855,2025-12-12,Smartphone,Electrónica,1,810200,0,Barranquilla
+1862,06/11/2025,Lámpara de mesa,Hogar,5,164000,8000,Bogotá
+1831,2025-11-16,Zapatos casuales,Ropa,3,269500,8000,Barranquilla
+1426,2025-02-16,Jean,Ropa,1,153000,0,Medellín
+1722,2025-07-07,Licuadora,Hogar,4,265800,12000,Medellín
+2506,2025-02-15,Zapatos casuales,Ropa,1,214500,8000,Barranquilla
+1256,2025-12-27,Audífonos inalámbricos,Electrónica,4,483000,8000,Cali
+2537,2025-04-25,Balón de fútbol,Deportes,5,172200,12000,Cali
+1818,2025-12-31,Juego de sábanas,Hogar,1,94000,15000,Cali
+2108,24/07/2025,Juego de sábanas,Hogar,1,243400,0,Medellín
+1840,19/06/2025,Smartphone,Electrónica,3,2894100,0,Medellín
+1941,2025-06-16,Bicicleta,Deportes,2,2443600,0,Cali
+1087,2025-11-07,Chaqueta,Ropa,1,200300,8000,Cali
+1294,24/08/2025,Tenis para correr,Deportes,5,630500,12000,Cali
+1614,07/02/2025,Esterilla de yoga,Deportes,3,100500,20000,Medellín
+1884,2025-06-09,Tablet,Electrónica,5,2116400,0,
+1429,15/02/2025,Balón de fútbol,Deportes,1,79800,0,Cali
+1753,2025-01-17,Smartphone,Electrónica,2,1378800,0,Barranquilla
+1328,27/06/2025,Bicicleta,Deportes,2,1344500,12000,
+1526,28/07/2025,Smartphone,Electrónica,4,2378500,20000,Cali
+1795,2025-07-15,Bicicleta,Deportes,5,993100,25000,Medellín
+1357,23/07/2025,Chaqueta,Ropa,1,230200,12000,Barranquilla
+2304,05/03/2025,Licuadora,Hogar,3,323400,8000,Barranquilla
+1587,2025-01-01,Balón de fútbol,Deportes,1,122400,20000,Cali
+2823,2025-10-16,Esterilla de yoga,Deportes,4,75500,25000,Bogotá
+2883,2025-11-04,Audífonos inalámbricos,Electrónica,4,91800,20000,Medellín
+1737,2025-02-18,Sartén antiadherente,Hogar,5,175000,25000,Medellín
+2479,28/06/2025,Licuadora,Hogar,3,139700,8000,Cali
+1930,07/09/2025,Bicicleta,Deportes,1,834400,0,Bogotá
+2424,2025-05-24,Aspiradora,Hogar,1,427500,12000,Medellín
+1981,2025-10-21,Tenis para correr,Deportes,2,636300,20000,Barranquilla
+2675,2025-12-23,Portátil,Electrónica,2,5039300,15000,Barranquilla
+2721,2025-12-31,Tenis para correr,Deportes,4,544500,25000,Bogotá
+1706,2025-03-25,Portátil,Electrónica,1,2305800,8000,Cali
+1512,2025-02-01,Esterilla de yoga,Deportes,4,65000,20000,Barranquilla
+2254,2025-04-30,Balón de fútbol,Deportes,3,73300,25000,Bogotá
+2618,2025-03-17,Portátil,Electrónica,4,-5701700,25000,Medellín
+1486,2025-10-16,Zapatos casuales,Ropa,2,266500,15000,Cali
+1920,2025-09-13,Tablet,Electrónica,5,1822500,15000,Bogotá
+2934,2025-05-22,"Televisor 55""",Electrónica,5,2887400,12000,Barranquilla
+2261,2025-10-28,Sartén antiadherente,Hogar,5,89700,15000,Barranquilla
+2930,2025-08-07,Chaqueta,Ropa,4,157100,12000,Medellín
+1790,2025-11-02,Audífonos inalámbricos,Electrónica,5,332000,0,Medellín
+1309,2025-01-08,Tenis para correr,Deportes,3,523400,12000,Medellín
+2170,2025-07-09,Smartphone,Electrónica,1,4287500,20000,Barranquilla
+1975,24/03/2025,Bicicleta,Deportes,5,2161000,12000,Medellín
+2328,2025-07-30,Esterilla de yoga,Deportes,1,73900,0,Cali
+1040,2025-06-10,Jean,Ropa,2,193900,12000,Barranquilla
+1151,2025-06-30,Jean,Ropa,2,183200,25000,Medellín
+2117,06/08/2025,Tablet,Electrónica,4,804500,0,Barranquilla
+2154,2025-06-10,Esterilla de yoga,Deportes,3,136100,0,Cali
+1072,2025-09-16,Esterilla de yoga,Deportes,4,129700,20000,Barranquilla
+2286,2025-10-08,Mancuernas,Deportes,2,85700,25000,
+1032,30/11/2025,Esterilla de yoga,Deportes,5,50800,0,Bogotá
+2809,2025-08-16,Lámpara de mesa,Hogar,1,58000,12000,Medellín
+2161,2025-01-03,Portátil,Electrónica,4,3121600,12000,
+2779,2025-10-08,Aspiradora,Hogar,4,712800,15000,Bogotá
+1119,2025-01-14,Tenis para correr,Deportes,1,471700,8000,Bogotá
+2152,26/03/2025,Chaqueta,Ropa,4,270500,0,Barranquilla
+1007,2025-05-29,"Televisor 55""",Electrónica,1,2924100,8000,Bogotá
+2860,2025-05-12,Mancuernas,Deportes,1,75100,15000,Bogotá
+1012,2025-06-11,Aspiradora,Hogar,2,1082500,25000,Barranquilla
+1478,2025-09-03,Mancuernas,Deportes,1,273000,0,Cali
+2840,2025-07-23,Tablet,Electrónica,1,1738400,25000,Medellín
+2404,2025-12-13,Mancuernas,Deportes,5,188500,25000,Bogotá
+1078,2025-06-30,Mancuernas,Deportes,3,71400,15000,Barranquilla
+2924,22/07/2025,Jean,Ropa,2,112600,8000,Medellín
+2614,2025-07-13,Smartphone,Electrónica,1,4198500,12000,
+1347,27/10/2025,Licuadora,Hogar,5,206100,25000,Barranquilla
+2266,17/01/2025,Zapatos casuales,Ropa,2,126000,8000,Cali
+1035,2025-09-07,Esterilla de yoga,Deportes,2,112800,8000,Cali
+2587,2025-01-07,Portátil,Electrónica,2,2147100,15000,Barranquilla
+2060,2025-05-23,Licuadora,Hogar,5,205300,8000,Bogotá
+1839,2025-06-03,Balón de fútbol,Deportes,5,158600,25000,Cali
+2854,2025-08-17,Chaqueta,Ropa,3,275100,12000,Bogotá
+2460,2025-01-07,Balón de fútbol,Deportes,1,64300,8000,Medellín
+1116,06/02/2025,Lámpara de mesa,Hogar,1,173100,8000,Cali
+1650,2025-01-21,Mancuernas,Deportes,3,272800,0,Cali
+2120,2025-08-21,Chaqueta,Ropa,4,326200,20000,
+1293,2025-10-15,Smartphone,Electrónica,3,2671000,25000,Barranquilla
+1329,2025-08-03,"Televisor 55""",Electrónica,5,3176100,0,Medellín
+2742,2025-10-28,"Televisor 55""",Electrónica,4,2218100,8000,Medellín
+1589,2025-11-04,Zapatos casuales,Ropa,4,319500,25000,Cali
+2082,2025-02-15,Esterilla de yoga,Deportes,3,-68600,8000,Bogotá
+2232,14/04/2025,Juego de sábanas,Hogar,1,181700,12000,Medellín
+2378,2025-09-29,Esterilla de yoga,Deportes,4,129900,0,Bogotá
+2724,2025-06-22,Audífonos inalámbricos,Electrónica,5,546700,20000,Bogotá
+2707,2025-05-25,Balón de fútbol,Deportes,2,133400,0,Cali
+1051,2025-04-18,Camiseta,Ropa,2,83900,25000,Bogotá
+2334,2025-11-22,Esterilla de yoga,Deportes,2,52000,0,Cali
+2347,04/06/2025,Sartén antiadherente,Hogar,5,185500,15000,Medellín
+1687,2025-05-05,Mancuernas,Deportes,3,199500,15000,Barranquilla
+2799,2025-01-06,Tenis para correr,Deportes,2,280600,15000,Cali
+2938,2025-02-04,Smartphone,Electrónica,3,3634000,12000,Barranquilla
+1376,2025-05-07,Audífonos inalámbricos,Electrónica,4,210900,20000,Medellín
+1461,29/04/2025,Lámpara de mesa,Hogar,5,59400,15000,Cali
+2805,03/03/2025,Juego de sábanas,Hogar,1,75700,15000,Bogotá
+2035,2025-03-02,Portátil,Electrónica,4,5508500,15000,Cali
+1597,2025-11-04,Licuadora,Hogar,5,247800,12000,Barranquilla
+1313,2025-01-06,Zapatos casuales,Ropa,3,307900,25000,Cali
+1778,07/09/2025,Sartén antiadherente,Hogar,4,145100,25000,Medellín
+1801,24/02/2025,Jean,Ropa,2,212400,8000,Bogotá
+1115,2025-04-12,Zapatos casuales,Ropa,4,291900,0,Medellín
+2319,2025-08-29,Audífonos inalámbricos,Electrónica,2,151100,8000,Medellín
+2757,2025-02-16,"Televisor 55""",Electrónica,3,3164100,12000,Bogotá
+1946,27/08/2025,Jean,Ropa,4,98900,15000,Medellín
+1717,02/12/2025,Zapatos casuales,Ropa,4,160400,12000,Medellín
+1359,2025-07-13,"Televisor 55""",Electrónica,5,2489000,15000,Bogotá
+1513,01/09/2025,Esterilla de yoga,Deportes,3,137000,0,Barranquilla
+1699,21/02/2025,Smartphone,Electrónica,3,2141800,12000,Cali
+1312,01/05/2025,Licuadora,Hogar,4,206100,12000,Cali
+1029,28/08/2025,Tenis para correr,Deportes,1,390600,25000,Bogotá
+2164,2025-12-31,Vestido,Ropa,4,112500,15000,Bogotá
+1089,2025-12-20,Bicicleta,Deportes,2,967200,0,Cali
+1651,2025-03-31,Zapatos casuales,Ropa,4,261500,25000,Barranquilla
+1430,10/03/2025,Chaqueta,Ropa,2,191100,0,Bogotá
+1387,2025-11-27,Aspiradora,Hogar,4,292100,12000,Barranquilla
+2031,2025-01-28,Licuadora,Hogar,1,152900,15000,Bogotá
+2499,2025-09-02,Tablet,Electrónica,5,2112500,0,Cali
+1084,2025-10-04,Portátil,Electrónica,1,1979500,12000,Medellín
+2222,2025-10-14,"Televisor 55""",Electrónica,1,2951900,12000,Barranquilla
+1905,2025-08-28,Smartphone,Electrónica,1,1662700,25000,Barranquilla
+1292,31/07/2025,Tenis para correr,Deportes,2,388500,15000,Barranquilla
+1897,16/12/2025,Tenis para correr,Deportes,1,632800,0,Cali
+2571,04/08/2025,Balón de fútbol,Deportes,1,178700,0,Barranquilla
+2260,2025-03-18,Esterilla de yoga,Deportes,4,148800,8000,Medellín
+1892,2025-03-16,Audífonos inalámbricos,Electrónica,5,591700,8000,Barranquilla
+1495,2025-09-12,Aspiradora,Hogar,2,348900,12000,Bogotá
+1138,2025-07-29,Balón de fútbol,Deportes,2,143900,0,Barranquilla
+2420,24/07/2025,Bicicleta,Deportes,5,1514800,25000,Barranquilla
+1171,2025-05-02,Licuadora,Hogar,5,238200,12000,Bogotá
+2760,2025-01-11,Licuadora,Hogar,5,131900,0,Barranquilla
+1794,2025-05-24,Balón de fútbol,Deportes,2,172700,8000,Cali
+1077,2025-07-19,Smartphone,Electrónica,5,3865000,25000,Bogotá
+1468,2025-12-23,Lámpara de mesa,Hogar,5,173100,0,Medellín
+1228,2025-09-20,Smartphone,Electrónica,2,1736600,15000,Bogotá
+1223,2025-05-02,Portátil,Electrónica,4,3393600,20000,Cali
+1980,2025-10-07,Licuadora,Hogar,5,440100,12000,Cali
+1960,2025-08-27,"Televisor 55""",Electrónica,5,2451000,0,Cali
+1073,2025-05-07,Sartén antiadherente,Hogar,3,126500,20000,Barranquilla
+2684,2025-01-28,Zapatos casuales,Ropa,3,250900,15000,Barranquilla
+1260,02/05/2025,Smartphone,Electrónica,4,3709800,0,Cali
+2632,2025-10-17,Jean,Ropa,3,185600,0,Barranquilla
+2608,2025-05-29,"Televisor 55""",Electrónica,2,2764400,20000,Medellín
+2136,2025-07-19,Lámpara de mesa,Hogar,4,157100,25000,Cali
+1177,2025-11-21,Smartphone,Electrónica,5,1745100,20000,Cali
+1413,16/04/2025,Aspiradora,Hogar,2,382300,0,Cali
+1808,2025-10-20,Vestido,Ropa,5,230600,20000,Bogotá
+2787,2025-08-07,Lámpara de mesa,Hogar,5,89000,25000,Cali
+1222,2025-12-21,Juego de sábanas,Hogar,5,94400,8000,Barranquilla
+2932,2025-10-31,Lámpara de mesa,Hogar,4,157000,0,Barranquilla
+2828,03/06/2025,Vestido,Ropa,1,246100,8000,Bogotá
+2480,10/10/2025,Bicicleta,Deportes,4,2637600,8000,Medellín
+1586,2025-09-12,Mancuernas,Deportes,1,142700,0,Barranquilla
+2098,2025-08-12,Jean,Ropa,1,200000,15000,Bogotá
+1583,2025-02-08,Mancuernas,Deportes,4,270000,12000,Medellín
+1815,2025-12-21,Balón de fútbol,Deportes,2,82500,25000,Bogotá
+1358,23/12/2025,Esterilla de yoga,Deportes,2,66800,12000,Bogotá
+2464,21/12/2025,Juego de sábanas,Hogar,3,70600,25000,Bogotá
+2570,2025-04-12,Tenis para correr,Deportes,2,566000,0,Barranquilla
+1525,2025-08-15,Smartphone,Electrónica,3,1210700,12000,Barranquilla
+2683,2025-12-01,Zapatos casuales,Ropa,2,196100,20000,Cali
+1670,19/12/2025,Portátil,Electrónica,3,4583600,15000,Cali
+2099,15/10/2025,Tenis para correr,Deportes,4,645000,15000,Barranquilla
+1375,2025-05-22,Licuadora,Hogar,4,175200,12000,Barranquilla
+1136,06/12/2025,Mancuernas,Deportes,2,158800,15000,Bogotá
+2000,2025-12-21,Lámpara de mesa,Hogar,2,116500,12000,Medellín
+1325,13/07/2025,Vestido,Ropa,4,193200,0,Medellín
+1236,2025-09-13,"Televisor 55""",Electrónica,5,3222400,20000,Bogotá
+1234,2025-11-08,Aspiradora,Hogar,5,1143200,15000,Bogotá
+2305,2025-03-12,Aspiradora,Hogar,3,325400,15000,Cali
+1144,09/11/2025,Juego de sábanas,Hogar,4,93300,20000,Medellín
+1456,30/05/2025,Balón de fútbol,Deportes,5,98000,12000,Medellín
+2412,2025-04-06,Camiseta,Ropa,4,30300,12000,Bogotá
+2357,2025-11-05,Jean,Ropa,5,168400,8000,Bogotá
+2904,2025-01-08,Sartén antiadherente,Hogar,1,202500,12000,Medellín
+1919,2025-10-31,Licuadora,Hogar,2,357500,15000,Barranquilla
+2425,2025-02-22,Bicicleta,Deportes,5,1842600,20000,Medellín
+2600,2025-11-14,Audífonos inalámbricos,Electrónica,4,197800,15000,Barranquilla
+1809,2025-01-22,Portátil,Electrónica,2,3773300,20000,Barranquilla
+2418,04/08/2025,Camiseta,Ropa,3,38000,0,Medellín
+2283,25/08/2025,Jean,Ropa,1,166000,0,Barranquilla
+1021,2025-02-13,Aspiradora,Hogar,4,1149600,0,Medellín
+2229,2025-03-16,Zapatos casuales,Ropa,2,350200,15000,Cali
+1519,2025-10-18,Portátil,Electrónica,5,2513500,20000,
+1999,09/01/2025,Zapatos casuales,Ropa,3,310600,8000,Bogotá
+1388,2025-04-24,"Televisor 55""",Electrónica,5,1967600,25000,Medellín
+1569,2025-02-26,"Televisor 55""",Electrónica,5,2941800,25000,Barranquilla
+2620,2025-01-21,Audífonos inalámbricos,Electrónica,2,88100,12000,Bogotá
+2803,20/11/2025,Portátil,Electrónica,4,5988600,15000,Medellín
+1851,2025-06-13,Lámpara de mesa,Hogar,4,87900,25000,Bogotá
+1020,2025-07-05,Vestido,Ropa,3,94500,8000,Bogotá
+2413,2025-02-13,Portátil,Electrónica,5,3917400,20000,Medellín
+1838,2025-08-24,Sartén antiadherente,Hogar,5,76400,12000,Barranquilla
+1558,2025-11-02,Vestido,Ropa,5,257400,12000,Barranquilla
+2508,25/07/2025,Audífonos inalámbricos,Electrónica,4,526700,20000,Medellín
+2338,17/05/2025,Esterilla de yoga,Deportes,4,97200,15000,Cali
+1419,2025-02-17,Zapatos casuales,Ropa,4,120600,25000,Cali
+2835,2025-08-30,Bicicleta,Deportes,5,1558400,25000,Barranquilla
+2624,01/07/2025,Jean,Ropa,2,85500,25000,Barranquilla
+2454,2025-04-15,Bicicleta,Deportes,5,1513400,25000,Barranquilla
+2168,2025-03-07,Bicicleta,Deportes,4,1117600,25000,Barranquilla
+2393,13/07/2025,Lámpara de mesa,Hogar,2,46500,15000,Bogotá
+1865,2025-04-17,Mancuernas,Deportes,5,85200,15000,Barranquilla
+1528,2025-01-15,Aspiradora,Hogar,2,1085400,8000,Medellín
+2279,2025-12-04,Mancuernas,Deportes,2,158500,25000,Bogotá
+2273,05/02/2025,Aspiradora,Hogar,4,647500,8000,Medellín
+2664,2025-03-02,Aspiradora,Hogar,4,533300,8000,Bogotá
+2226,04/02/2025,"Televisor 55""",Electrónica,5,2811800,8000,Medellín
+1290,26/09/2025,Tablet,Electrónica,5,1512900,15000,Medellín
+1319,2025-03-26,Aspiradora,Hogar,3,759800,20000,Barranquilla
+2568,2025-07-17,Jean,Ropa,3,175500,20000,Medellín
+1823,2025-04-17,Zapatos casuales,Ropa,1,283400,8000,Medellín
+1761,03/04/2025,Balón de fútbol,Deportes,5,71700,15000,Cali
+1467,2025-08-26,Jean,Ropa,3,156800,0,Bogotá
+1798,26/09/2025,Lámpara de mesa,Hogar,2,151700,15000,Medellín
+2708,30/11/2025,Chaqueta,Ropa,3,442500,15000,Cali
+1677,2025-04-24,Balón de fútbol,Deportes,3,58300,0,Bogotá
+2652,2025-10-25,Lámpara de mesa,Hogar,3,136300,20000,Barranquilla
+1492,2025-10-15,Tenis para correr,Deportes,5,278400,12000,Medellín
+2733,2025-05-13,Lámpara de mesa,Hogar,5,-190600,0,Medellín
+1594,2025-01-24,Camiseta,Ropa,5,75400,0,Barranquilla
+2669,2025-06-18,Smartphone,Electrónica,1,1476100,8000,
+2411,2025-11-12,Balón de fútbol,Deportes,4,96200,12000,Cali
+1421,23/10/2025,Chaqueta,Ropa,2,251300,20000,Barranquilla
+1781,29/06/2025,Audífonos inalámbricos,Electrónica,5,168000,15000,Medellín
+1092,24/08/2025,Tenis para correr,Deportes,2,486000,15000,Medellín
+1031,2025-05-23,Bicicleta,Deportes,4,1728100,8000,Bogotá
+2700,2025-02-10,Sartén antiadherente,Hogar,3,60000,20000,Cali
+2311,14/03/2025,Licuadora,Hogar,2,329300,8000,Bogotá
+2594,2025-02-13,Camiseta,Ropa,3,85600,15000,Medellín
+1423,2025-08-08,Sartén antiadherente,Hogar,2,127600,25000,Medellín
+2014,2025-01-15,Juego de sábanas,Hogar,1,187400,8000,Cali
+1416,2025-06-14,Juego de sábanas,Hogar,2,87800,25000,Barranquilla
+2462,2025-06-23,Tablet,Electrónica,1,1998600,8000,Medellín
+1149,01/06/2025,Esterilla de yoga,Deportes,3,79500,0,Barranquilla
+2920,2025-02-03,Mancuernas,Deportes,4,107500,25000,Cali
+2459,07/01/2025,Tablet,Electrónica,5,860900,0,Barranquilla
+1453,13/06/2025,Lámpara de mesa,Hogar,3,83500,0,Cali
+1380,2025-12-22,Tenis para correr,Deportes,4,331200,20000,Medellín
+1936,10/04/2025,Bicicleta,Deportes,1,1408100,8000,Barranquilla
+2778,2025-02-28,Smartphone,Electrónica,1,1450000,15000,Barranquilla
+1439,04/02/2025,Balón de fútbol,Deportes,1,52200,12000,Medellín
+1091,2025-01-07,Tablet,Electrónica,4,1830300,15000,Bogotá
+2603,2025-12-25,Smartphone,Electrónica,5,2612300,15000,Cali
+2394,2025-06-06,Smartphone,Electrónica,5,2700600,15000,Bogotá
+1759,2025-12-03,Bicicleta,Deportes,2,1224900,20000,Medellín
+2575,01/08/2025,"Televisor 55""",Electrónica,3,2598800,12000,Cali
+1365,2025-12-19,Bicicleta,Deportes,1,2539100,20000,Cali
+2073,31/07/2025,Portátil,Electrónica,3,3831500,25000,Barranquilla
+2041,17/11/2025,Zapatos casuales,Ropa,3,127000,15000,Bogotá
+2512,2025-08-25,Balón de fútbol,Deportes,1,79000,12000,Barranquilla
+1888,16/11/2025,Audífonos inalámbricos,Electrónica,1,500600,12000,Barranquilla
+2401,2025-07-28,Camiseta,Ropa,3,86800,0,Bogotá
+1107,2025-01-27,Tenis para correr,Deportes,3,283000,15000,Bogotá
+2101,2025-10-16,Aspiradora,Hogar,5,1031400,8000,Bogotá
+1720,2025-12-24,Bicicleta,Deportes,5,2933000,8000,
+2599,22/10/2025,"Televisor 55""",Electrónica,3,3321600,8000,
+1559,2025-09-08,Lámpara de mesa,Hogar,3,199400,8000,Medellín
+1620,11/07/2025,Tablet,Electrónica,5,2162000,20000,Barranquilla
+1096,01/07/2025,Jean,Ropa,3,162900,12000,Cali
+1057,2025-05-23,Camiseta,Ropa,3,88000,25000,Barranquilla
+2094,2025-03-07,Camiseta,Ropa,4,48800,12000,Cali
+1098,20/12/2025,Esterilla de yoga,Deportes,4,-123400,25000,Barranquilla
+2513,27/08/2025,Esterilla de yoga,Deportes,1,139000,0,Medellín
+2896,2025-01-19,Zapatos casuales,Ropa,2,191600,8000,Cali
+2312,2025-04-15,Aspiradora,Hogar,2,771400,20000,Bogotá
+1355,2025-01-09,Zapatos casuales,Ropa,5,374100,25000,Barranquilla
+2111,2025-09-08,Audífonos inalámbricos,Electrónica,4,346600,15000,Barranquilla
+2169,02/03/2025,Aspiradora,Hogar,2,1070100,15000,Barranquilla
+2531,11/07/2025,Smartphone,Electrónica,2,-2443500,20000,Medellín
+2810,2025-01-02,Bicicleta,Deportes,3,2197700,12000,Cali
+1628,15/09/2025,"Televisor 55""",Electrónica,1,2408100,12000,Cali
+2785,2025-06-19,Licuadora,Hogar,1,297500,0,Barranquilla
+2659,09/04/2025,Sartén antiadherente,Hogar,1,188400,20000,Bogotá
+2656,11/07/2025,"Televisor 55""",Electrónica,5,2550600,25000,Bogotá
+2080,13/10/2025,Licuadora,Hogar,5,432900,25000,Medellín
+1112,2025-03-30,Camiseta,Ropa,5,39400,0,Medellín
+2431,2025-04-04,Lámpara de mesa,Hogar,1,183700,0,
+2400,08/08/2025,Esterilla de yoga,Deportes,5,71600,25000,Medellín
+2607,2025-09-08,Vestido,Ropa,2,224100,15000,Bogotá
+1588,2025-07-06,Sartén antiadherente,Hogar,1,211600,8000,Barranquilla
+2578,25/04/2025,Zapatos casuales,Ropa,1,146700,0,
+2884,2025-05-03,Sartén antiadherente,Hogar,2,112700,15000,Medellín
+1626,19/11/2025,Vestido,Ropa,4,179200,15000,Cali
+2672,12/09/2025,Camiseta,Ropa,5,36200,8000,Cali
+2815,2025-05-27,Camiseta,Ropa,2,52800,12000,Medellín
+1991,2025-09-26,Lámpara de mesa,Hogar,3,118600,0,Barranquilla
+2149,2025-12-07,Vestido,Ropa,2,172900,8000,Barranquilla
+2912,2025-10-25,Juego de sábanas,Hogar,4,106300,15000,Bogotá
+1213,2025-03-23,Esterilla de yoga,Deportes,3,97500,12000,Cali
+2006,2025-04-24,Smartphone,Electrónica,2,1287300,20000,Bogotá
+1048,2025-08-15,Lámpara de mesa,Hogar,5,70000,25000,Barranquilla
+2004,2025-10-24,Chaqueta,Ropa,3,178800,8000,Bogotá
+1852,2025-02-28,Jean,Ropa,1,106800,20000,Bogotá
+1772,11/08/2025,Chaqueta,Ropa,4,413900,0,Medellín
+1891,2025-05-14,Tenis para correr,Deportes,2,563500,15000,Medellín
+2657,19/08/2025,Lámpara de mesa,Hogar,4,61700,8000,Medellín
+1873,09/10/2025,Lámpara de mesa,Hogar,1,54700,0,Cali
+2282,2025-06-16,"Televisor 55""",Electrónica,4,2657500,15000,Medellín
+1599,2025-03-12,Vestido,Ropa,4,275100,20000,Cali
+1405,03/07/2025,Esterilla de yoga,Deportes,1,45900,15000,Medellín
+2563,02/02/2025,Chaqueta,Ropa,4,419400,8000,Bogotá
+2670,26/12/2025,Tablet,Electrónica,1,2318200,12000,
+1277,2025-09-21,Juego de sábanas,Hogar,4,154700,15000,Cali
+2643,21/02/2025,Tenis para correr,Deportes,5,330300,15000,Cali
+1578,17/12/2025,Zapatos casuales,Ropa,2,-127500,15000,Barranquilla
+1411,2025-06-28,Camiseta,Ropa,1,57000,15000,Bogotá
+2317,2025-03-20,Audífonos inalámbricos,Electrónica,5,389500,25000,Medellín
+2118,2025-02-11,Chaqueta,Ropa,5,226500,0,Bogotá
+2550,2025-02-17,Chaqueta,Ropa,1,418400,15000,Cali
+1807,2025-01-22,Bicicleta,Deportes,5,1740600,25000,Barranquilla
+2068,07/06/2025,Vestido,Ropa,1,254600,25000,Bogotá
+2089,2025-05-12,Mancuernas,Deportes,1,-239300,0,Bogotá
+2909,2025-04-04,Juego de sábanas,Hogar,2,108700,8000,Barranquilla
+2177,16/06/2025,Mancuernas,Deportes,1,-104300,20000,Barranquilla
+2726,25/12/2025,Tenis para correr,Deportes,2,540900,25000,Medellín
+2079,2025-07-08,Jean,Ropa,2,94300,15000,Barranquilla
+1656,2025-02-28,Sartén antiadherente,Hogar,4,187900,25000,Barranquilla
+2341,2025-03-13,Mancuernas,Deportes,1,236800,20000,Bogotá
+2358,24/08/2025,Balón de fútbol,Deportes,3,120000,8000,Cali
+1186,2025-02-25,Sartén antiadherente,Hogar,3,88100,20000,Cali
+2064,04/03/2025,Balón de fútbol,Deportes,3,80900,12000,Barranquilla
+1202,2025-02-24,Camiseta,Ropa,2,56200,15000,
+2873,2025-01-12,Zapatos casuales,Ropa,3,232200,20000,Barranquilla
+2812,2025-04-04,"Televisor 55""",Electrónica,1,3360600,8000,Cali
+2449,01/01/2025,Juego de sábanas,Hogar,3,161600,25000,Cali
+2350,07/12/2025,Jean,Ropa,4,202300,25000,Bogotá
+1983,2025-04-23,Camiseta,Ropa,4,54100,12000,Bogotá
+1120,2025-03-31,Zapatos casuales,Ropa,4,130500,20000,Barranquilla
+2811,2025-12-23,Audífonos inalámbricos,Electrónica,1,322500,20000,Barranquilla
+1085,2025-05-07,"Televisor 55""",Electrónica,2,3082200,0,Medellín
+1827,04/02/2025,Chaqueta,Ropa,4,419300,20000,Bogotá
+2626,2025-06-15,Aspiradora,Hogar,5,664000,8000,Medellín
+1385,2025-12-21,Esterilla de yoga,Deportes,4,95700,20000,Bogotá
+2844,2025-06-27,Portátil,Electrónica,1,5205500,25000,Barranquilla
+1490,2025-07-06,Licuadora,Hogar,1,399300,12000,Barranquilla
+1289,2025-12-02,Tablet,Electrónica,5,1501700,20000,Medellín
+1748,01/06/2025,Tablet,Electrónica,3,894500,20000,Cali
+1504,2025-07-29,Jean,Ropa,5,245600,25000,Cali
+1692,2025-05-04,Bicicleta,Deportes,3,1316700,8000,Medellín
+1134,2025-10-06,Tenis para correr,Deportes,4,349600,15000,Cali
+2135,2025-10-28,Bicicleta,Deportes,3,1916800,20000,Barranquilla
+2369,28/03/2025,Mancuernas,Deportes,1,226300,0,Cali
+1238,2025-02-13,Bicicleta,Deportes,5,2261600,12000,Bogotá
+1917,2025-07-19,Bicicleta,Deportes,1,1457500,25000,Cali
+2605,2025-12-08,Bicicleta,Deportes,4,2916900,15000,
+1796,2025-08-07,Bicicleta,Deportes,3,2060400,20000,Cali
+2502,04/07/2025,Bicicleta,Deportes,5,1545800,15000,Bogotá
+2348,2025-10-04,Balón de fútbol,Deportes,2,112700,8000,Medellín
+1931,2025-10-31,Licuadora,Hogar,3,353200,15000,Barranquilla
+1690,24/07/2025,Jean,Ropa,3,128800,0,Medellín
+2255,14/09/2025,Camiseta,Ropa,5,47700,20000,Bogotá
+2082,2025-02-15,Esterilla de yoga,Deportes,3,-68600,8000,Bogotá
+2235,21/12/2025,Licuadora,Hogar,2,330800,15000,Medellín
+1395,2025-11-19,Bicicleta,Deportes,2,2555100,8000,Barranquilla
+2019,2025-07-01,Balón de fútbol,Deportes,4,73500,15000,Medellín
+1204,29/09/2025,Tablet,Electrónica,5,1803100,8000,Cali
+1342,2025-01-08,Chaqueta,Ropa,2,437100,8000,Bogotá
+2061,2025-02-12,Balón de fútbol,Deportes,3,57200,20000,Cali
+2208,11/04/2025,Esterilla de yoga,Deportes,4,63000,0,Cali
+1369,2025-03-20,Licuadora,Hogar,4,147100,25000,Medellín
+2740,2025-09-20,Chaqueta,Ropa,1,286000,25000,Cali
+1714,12/01/2025,Bicicleta,Deportes,2,1204500,25000,Medellín
+1220,21/03/2025,Juego de sábanas,Hogar,1,250000,12000,Bogotá
+1596,18/09/2025,Esterilla de yoga,Deportes,2,93100,25000,Medellín
+1638,04/12/2025,Mancuernas,Deportes,3,145500,25000,Medellín
+2894,2025-12-22,Camiseta,Ropa,1,49800,15000,Barranquilla
+1246,12/09/2025,Tenis para correr,Deportes,4,638200,12000,Cali
+2625,20/02/2025,Mancuernas,Deportes,3,292400,12000,
+2100,2025-02-17,Smartphone,Electrónica,2,1169900,12000,Medellín
+1079,12/08/2025,Sartén antiadherente,Hogar,4,87300,0,Barranquilla
+2274,2025-12-30,Lámpara de mesa,Hogar,4,112000,8000,Cali
+1062,2025-12-08,Audífonos inalámbricos,Electrónica,4,343700,12000,Barranquilla
+1911,2025-03-18,Balón de fútbol,Deportes,1,166500,0,Barranquilla
+2677,2025-05-02,Vestido,Ropa,2,301200,0,Bogotá
+2667,07/10/2025,Vestido,Ropa,1,232300,20000,Barranquilla
+1304,2025-05-28,Bicicleta,Deportes,3,2463000,12000,Bogotá
+2900,2025-01-15,Tenis para correr,Deportes,2,486500,20000,Cali
+1199,2025-01-22,Portátil,Electrónica,4,5433200,0,Barranquilla
+2581,05/06/2025,Camiseta,Ropa,1,36600,12000,Cali
+2859,2025-02-10,Esterilla de yoga,Deportes,3,147800,25000,
+1902,2025-05-09,Jean,Ropa,2,203300,0,Bogotá
+1362,2025-05-24,"Televisor 55""",Electrónica,5,2963500,20000,Bogotá
+2782,30/08/2025,Zapatos casuales,Ropa,4,277200,8000,Cali
+1766,24/04/2025,Camiseta,Ropa,2,48000,12000,Bogotá
+2228,2025-06-09,Licuadora,Hogar,5,140000,15000,Cali
+1316,2025-08-21,Juego de sábanas,Hogar,5,150900,12000,Barranquilla
+2399,2025-08-23,Aspiradora,Hogar,2,647300,15000,Cali
+1198,2025-12-27,Juego de sábanas,Hogar,2,132200,20000,Cali
+1707,2025-06-21,Balón de fútbol,Deportes,3,108500,12000,Cali
+1447,2025-05-18,Lámpara de mesa,Hogar,1,64700,0,Cali
+2897,2025-10-16,Smartphone,Electrónica,3,4044600,25000,Cali
+1372,01/07/2025,Balón de fútbol,Deportes,5,53400,0,Cali
+2020,2025-06-10,Sartén antiadherente,Hogar,1,69200,15000,Bogotá
+2271,2025-01-30,Zapatos casuales,Ropa,3,138200,20000,Bogotá
+2303,2025-04-30,Esterilla de yoga,Deportes,5,110500,20000,Bogotá
+1386,13/02/2025,Zapatos casuales,Ropa,1,274400,8000,Cali
+1353,11/07/2025,Smartphone,Electrónica,1,2621800,20000,Barranquilla
+1142,2025-01-15,Bicicleta,Deportes,1,2326800,12000,Bogotá
+1767,20/10/2025,Zapatos casuales,Ropa,5,252900,8000,Bogotá
+2153,2025-01-30,Smartphone,Electrónica,5,4129500,12000,Barranquilla
+1192,2025-11-13,Smartphone,Electrónica,1,1298200,25000,Bogotá
+2638,2025-11-06,"Televisor 55""",Electrónica,1,1800100,20000,Bogotá
+2935,2025-02-07,Camiseta,Ropa,3,58300,25000,Barranquilla
+1627,2025-10-01,Portátil,Electrónica,1,4660500,25000,Bogotá
+1787,2025-04-13,Jean,Ropa,5,90200,12000,Bogotá
+1669,2025-01-04,Jean,Ropa,5,-80900,20000,Bogotá
+1009,2025-12-16,Lámpara de mesa,Hogar,1,153800,20000,Medellín
+2422,2025-06-25,Smartphone,Electrónica,4,897800,20000,Bogotá
+2083,2025-08-21,Tablet,Electrónica,4,1426800,0,Medellín
+1003,2025-01-04,Esterilla de yoga,Deportes,2,70600,25000,Barranquilla
+1345,2025-08-27,Zapatos casuales,Ropa,1,349500,25000,Barranquilla
+1195,2025-12-08,Zapatos casuales,Ropa,3,246500,0,Medellín
+1764,11/05/2025,Sartén antiadherente,Hogar,3,-180200,15000,Barranquilla
+2398,2025-05-17,Juego de sábanas,Hogar,1,132000,25000,
+1121,12/08/2025,Jean,Ropa,4,249500,0,Barranquilla
+2140,2025-03-31,Chaqueta,Ropa,5,353100,0,Bogotá
+1124,2025-03-01,Audífonos inalámbricos,Electrónica,4,211200,20000,Bogotá
+2241,2025-03-12,"Televisor 55""",Electrónica,4,3213500,25000,Bogotá
+1041,2025-02-07,Lámpara de mesa,Hogar,1,115900,15000,Bogotá
+1527,2025-02-03,Tablet,Electrónica,3,2103800,25000,Barranquilla
+2072,2025-11-26,Tenis para correr,Deportes,4,595800,0,Cali
+2784,2025-01-03,Juego de sábanas,Hogar,3,149400,25000,Medellín
+2539,11/07/2025,"Televisor 55""",Electrónica,5,1844600,25000,Cali
+2849,2025-12-12,Esterilla de yoga,Deportes,1,123600,8000,Bogotá
+1695,22/10/2025,Vestido,Ropa,3,296600,15000,Medellín
+1167,2025-01-26,Aspiradora,Hogar,3,1172500,8000,Medellín
+2296,2025-08-08,Aspiradora,Hogar,1,625300,8000,Medellín
+2325,22/08/2025,Smartphone,Electrónica,2,1693100,12000,
+1719,2025-06-16,"Televisor 55""",Electrónica,4,2928000,15000,Cali
+1464,2025-07-21,Chaqueta,Ropa,3,427800,12000,Barranquilla
+1410,06/08/2025,Portátil,Electrónica,1,4140000,25000,Medellín
+1822,04/11/2025,Mancuernas,Deportes,5,171600,0,Medellín
+1533,2025-10-20,Balón de fútbol,Deportes,2,71200,8000,Medellín
+1377,2025-01-04,Balón de fútbol,Deportes,4,67600,12000,Barranquilla
+1185,23/02/2025,Zapatos casuales,Ropa,5,201200,20000,Medellín
+2023,2025-05-29,Bicicleta,Deportes,4,2018600,8000,
+2850,2025-09-21,Zapatos casuales,Ropa,5,187000,25000,
+1881,2025-10-23,Vestido,Ropa,3,303100,0,Bogotá
+2448,23/05/2025,Camiseta,Ropa,2,68400,12000,Bogotá
+1363,17/04/2025,Lámpara de mesa,Hogar,5,47400,8000,Barranquilla
+1727,05/08/2025,Bicicleta,Deportes,2,1378600,20000,Cali
+1637,14/11/2025,Juego de sábanas,Hogar,1,79000,8000,Cali
+1196,2025-04-15,Esterilla de yoga,Deportes,3,46000,8000,Medellín
+1374,2025-05-18,Sartén antiadherente,Hogar,3,78800,12000,Barranquilla
+1703,2025-10-12,Audífonos inalámbricos,Electrónica,4,498100,15000,Medellín
+2735,10/04/2025,Tablet,Electrónica,1,1622000,15000,Bogotá
+1283,2025-07-21,Smartphone,Electrónica,3,4405300,12000,Cali
+1971,2025-09-24,Smartphone,Electrónica,3,3872800,15000,Cali
+2426,2025-03-18,Aspiradora,Hogar,2,847500,0,Medellín
+1780,2025-06-28,Portátil,Electrónica,2,3636500,12000,Cali
+1834,29/06/2025,Mancuernas,Deportes,5,80500,25000,Medellín
+2648,2025-09-15,Zapatos casuales,Ropa,2,342500,12000,
+1793,2025-09-14,Chaqueta,Ropa,3,220900,0,Cali
+2403,2025-01-06,Zapatos casuales,Ropa,4,361700,25000,Medellín
+2435,2025-04-18,Jean,Ropa,5,190500,15000,Bogotá
+2175,2025-10-21,"Televisor 55""",Electrónica,3,-2509900,20000,Barranquilla
+1826,04/07/2025,Sartén antiadherente,Hogar,1,177400,0,Cali
+1192,2025-11-13,Smartphone,Electrónica,1,1298200,25000,Bogotá
+1182,2025-02-13,Balón de fútbol,Deportes,1,61900,15000,
+1679,14/04/2025,Sartén antiadherente,Hogar,5,124600,12000,Medellín
+1244,2025-01-19,Esterilla de yoga,Deportes,2,-92100,12000,Cali
+2492,2025-02-25,Vestido,Ropa,1,134800,0,Cali
+2013,19/02/2025,Audífonos inalámbricos,Electrónica,1,427100,20000,Medellín
+2329,2025-07-23,Lámpara de mesa,Hogar,3,161100,0,Medellín
+1060,2025-01-23,Esterilla de yoga,Deportes,4,60900,0,Medellín
+1371,14/02/2025,Chaqueta,Ropa,2,180700,15000,Barranquilla
+2711,2025-01-17,Sartén antiadherente,Hogar,2,191200,15000,Bogotá
+1367,2025-08-19,Camiseta,Ropa,4,68000,8000,Cali
+2554,2025-09-05,Audífonos inalámbricos,Electrónica,5,596700,20000,Bogotá
+2584,2025-10-23,Tablet,Electrónica,4,1602400,25000,Barranquilla
+2231,2025-10-14,Smartphone,Electrónica,1,2627000,15000,Cali
+1509,09/07/2025,Tablet,Electrónica,4,1336300,12000,
+1398,2025-06-16,Tablet,Electrónica,2,955200,15000,Bogotá
+2500,2025-02-10,Juego de sábanas,Hogar,1,189700,25000,Medellín
+1330,2025-01-18,Licuadora,Hogar,4,153300,20000,Bogotá
+2495,19/10/2025,Smartphone,Electrónica,5,1722800,0,Barranquilla
+1847,2025-03-09,Tablet,Electrónica,2,1885800,25000,Bogotá
+2084,2025-05-17,Juego de sábanas,Hogar,3,239700,25000,Barranquilla
+2857,2025-05-05,Vestido,Ropa,5,248500,20000,Barranquilla
+2257,2025-05-09,Jean,Ropa,3,194800,25000,Cali
+1145,2025-08-25,Esterilla de yoga,Deportes,3,55700,15000,Cali
+2586,2025-05-05,Camiseta,Ropa,2,51200,25000,Bogotá
+1245,2025-07-08,Audífonos inalámbricos,Electrónica,4,222100,15000,Barranquilla
+2203,2025-11-29,Esterilla de yoga,Deportes,1,48900,20000,Bogotá
+1733,26/08/2025,Vestido,Ropa,1,319500,12000,Bogotá
+2545,2025-10-31,Portátil,Electrónica,2,1947300,0,Bogotá
+2458,2025-05-06,Smartphone,Electrónica,4,973800,25000,Barranquilla
+2902,26/06/2025,Esterilla de yoga,Deportes,2,139000,20000,Cali
+2248,11/09/2025,Zapatos casuales,Ropa,4,300600,12000,Barranquilla
+1013,13/03/2025,Mancuernas,Deportes,2,102900,25000,Cali
+2766,2025-12-02,Licuadora,Hogar,5,207200,15000,Barranquilla
+1644,2025-01-19,Esterilla de yoga,Deportes,5,63400,12000,Barranquilla
+2201,2025-11-03,Chaqueta,Ropa,3,213200,0,Medellín
+2395,2025-10-10,Zapatos casuales,Ropa,3,345000,20000,Bogotá
+2105,03/01/2025,Tenis para correr,Deportes,3,467400,0,Barranquilla
+2569,2025-11-08,Licuadora,Hogar,1,305100,20000,Barranquilla
+1295,07/05/2025,Zapatos casuales,Ropa,3,245900,20000,Cali
+1833,2025-08-27,Licuadora,Hogar,1,159000,25000,Medellín
+2040,30/10/2025,Chaqueta,Ropa,1,168400,8000,Cali
+2793,2025-08-06,Aspiradora,Hogar,4,1016900,12000,Cali
+1420,2025-08-08,Tablet,Electrónica,2,1355700,15000,Cali
+2326,17/02/2025,Licuadora,Hogar,4,158500,15000,Bogotá
+1476,2025-04-20,Mancuernas,Deportes,2,109700,12000,Cali
+1676,03/01/2025,Sartén antiadherente,Hogar,1,214000,8000,Barranquilla
+1623,2025-08-06,Juego de sábanas,Hogar,1,224300,8000,Barranquilla
+2381,18/01/2025,Tablet,Electrónica,1,1087800,0,Cali
+2427,2025-04-09,Balón de fútbol,Deportes,2,85600,15000,Bogotá
+2906,2025-10-19,Lámpara de mesa,Hogar,1,122300,25000,Medellín
+1634,10/05/2025,Juego de sábanas,Hogar,2,101900,0,Medellín
+1925,24/02/2025,Aspiradora,Hogar,1,310800,15000,Medellín
+2355,2025-06-10,Tablet,Electrónica,4,1298700,20000,Bogotá
+1440,2025-07-23,"Televisor 55""",Electrónica,5,3412800,12000,Barranquilla
+1811,2025-05-27,Mancuernas,Deportes,4,-273400,8000,Barranquilla
+1273,2025-06-13,Zapatos casuales,Ropa,3,157400,15000,Medellín
+2565,2025-06-15,"Televisor 55""",Electrónica,4,2105800,8000,Cali
+2442,17/10/2025,Lámpara de mesa,Hogar,1,52000,25000,Medellín
+1882,04/09/2025,Tenis para correr,Deportes,1,250900,8000,Cali
+2005,2025-09-06,Aspiradora,Hogar,4,517300,12000,Medellín
+2224,2025-08-08,Mancuernas,Deportes,5,176800,20000,Bogotá
+2461,2025-11-18,Audífonos inalámbricos,Electrónica,5,154200,0,Bogotá
+1056,2025-12-04,Jean,Ropa,2,117900,15000,Cali
+2490,2025-10-14,Sartén antiadherente,Hogar,5,81200,0,Barranquilla
+2836,2025-08-26,Sartén antiadherente,Hogar,2,163600,0,Barranquilla
+1516,2025-12-16,Portátil,Electrónica,4,2221300,8000,Medellín
+2166,2025-07-26,Audífonos inalámbricos,Electrónica,5,431900,20000,Barranquilla
+1565,07/11/2025,Tablet,Electrónica,2,1113000,15000,Bogotá
+2472,2025-12-31,Tenis para correr,Deportes,1,619800,0,Medellín
+1133,04/12/2025,Zapatos casuales,Ropa,4,270800,8000,Barranquilla
+1725,2025-01-04,Zapatos casuales,Ropa,5,180100,12000,Medellín
+2396,2025-07-19,Smartphone,Electrónica,2,1908400,12000,Barranquilla
+1130,2025-08-30,Vestido,Ropa,2,282000,15000,Medellín
+1302,2025-07-31,Juego de sábanas,Hogar,3,70000,25000,Barranquilla
+2446,2025-09-26,Esterilla de yoga,Deportes,3,117900,12000,Medellín
+2776,05/09/2025,Lámpara de mesa,Hogar,5,116500,20000,Bogotá
+1976,2025-03-01,Juego de sábanas,Hogar,1,90600,12000,Medellín
+1711,06/02/2025,Esterilla de yoga,Deportes,1,102900,8000,
+2834,20/03/2025,Balón de fútbol,Deportes,5,144100,12000,Bogotá
+1117,2025-12-19,Vestido,Ropa,3,118600,25000,Barranquilla
+2331,11/07/2025,Vestido,Ropa,2,129200,25000,Medellín
+2144,2025-11-09,"Televisor 55""",Electrónica,1,3128800,20000,Bogotá
+1918,2025-08-13,Balón de fútbol,Deportes,2,165100,8000,Bogotá
+2146,2025-02-20,Esterilla de yoga,Deportes,2,94800,25000,Cali
+1045,2025-03-21,"Televisor 55""",Electrónica,3,3062100,12000,Medellín
+1350,2025-06-30,Mancuernas,Deportes,2,108700,8000,Barranquilla
+1132,2025-09-17,Tenis para correr,Deportes,3,620400,0,Cali
+1893,14/08/2025,Mancuernas,Deportes,2,124700,8000,Cali
+2210,03/02/2025,Tablet,Electrónica,2,843700,12000,Medellín
+2018,01/09/2025,Aspiradora,Hogar,3,1058700,25000,Medellín
+1896,2025-08-11,Tenis para correr,Deportes,1,265300,12000,Barranquilla
+2267,2025-07-20,Mancuernas,Deportes,1,117000,20000,Barranquilla
+1942,2025-07-31,Licuadora,Hogar,2,198200,15000,Medellín
+1108,2025-10-23,Portátil,Electrónica,1,3916200,8000,Medellín
+2713,07/11/2025,Tablet,Electrónica,4,2116600,25000,Barranquilla
+2176,07/11/2025,Vestido,Ropa,2,199300,8000,Barranquilla
+1551,2025-04-01,Portátil,Electrónica,3,3263800,25000,Bogotá
+1952,2025-12-23,Mancuernas,Deportes,1,256200,15000,Barranquilla
+1458,2025-01-13,Licuadora,Hogar,2,427700,20000,Cali
+2681,03/12/2025,Mancuernas,Deportes,1,221200,0,Cali
+2134,2025-05-28,Mancuernas,Deportes,2,74800,15000,Cali
+2320,2025-07-11,"Televisor 55""",Electrónica,4,3264800,15000,Barranquilla
+2437,2025-02-08,Sartén antiadherente,Hogar,5,207300,20000,Cali
+2469,04/07/2025,Tablet,Electrónica,1,1234100,0,Medellín
+1713,05/07/2025,Vestido,Ropa,5,269600,20000,
+2474,2025-06-15,Tenis para correr,Deportes,2,265100,8000,Barranquilla
+1466,2025-08-27,Licuadora,Hogar,3,174200,15000,Bogotá
+2237,2025-02-07,Licuadora,Hogar,3,239700,0,Bogotá
+2692,2025-11-15,Audífonos inalámbricos,Electrónica,4,457400,15000,Bogotá
+2653,2025-03-23,"Televisor 55""",Electrónica,2,1850200,0,Bogotá
+1214,2025-12-14,Mancuernas,Deportes,5,248100,0,Cali
+1642,2025-05-24,Aspiradora,Hogar,2,327900,20000,Medellín
+2096,2025-09-09,Bicicleta,Deportes,2,1494200,20000,Barranquilla
+1974,25/01/2025,Tenis para correr,Deportes,2,636800,12000,Cali
+2450,09/10/2025,Camiseta,Ropa,3,86800,25000,Medellín
+2039,2025-10-30,Portátil,Electrónica,4,2979900,20000,Cali
+2606,2025-02-09,Smartphone,Electrónica,2,4402600,25000,Bogotá
+2878,2025-08-26,Sartén antiadherente,Hogar,3,134100,15000,Medellín
+1197,04/01/2025,Chaqueta,Ropa,4,248400,25000,Barranquilla
+1263,2025-11-25,Smartphone,Electrónica,1,4395000,15000,Barranquilla
+2185,2025-10-05,"Televisor 55""",Electrónica,2,3465600,12000,Medellín
+2102,2025-05-07,Sartén antiadherente,Hogar,4,206500,25000,
+2629,2025-08-15,Balón de fútbol,Deportes,3,68000,20000,Cali
+1505,2025-01-26,Chaqueta,Ropa,4,221300,20000,Barranquilla
+2438,2025-04-14,Vestido,Ropa,5,317600,25000,Medellín
+2694,23/09/2025,Esterilla de yoga,Deportes,3,119100,8000,Barranquilla
+2761,2025-06-04,Balón de fútbol,Deportes,1,70400,8000,Medellín
+1658,2025-03-24,Smartphone,Electrónica,2,2879200,25000,Bogotá
+1275,19/02/2025,Vestido,Ropa,1,147000,12000,Barranquilla
+2419,2025-05-17,Sartén antiadherente,Hogar,1,213100,15000,Barranquilla
+1157,2025-01-08,Camiseta,Ropa,3,77400,20000,Bogotá
+1731,2025-03-06,Licuadora,Hogar,4,213100,25000,Bogotá
+2106,25/01/2025,Zapatos casuales,Ropa,3,153600,12000,Bogotá
+1655,2025-07-05,Juego de sábanas,Hogar,5,95500,25000,Bogotá
+1480,2025-09-06,Tenis para correr,Deportes,3,415900,20000,Cali
+2918,2025-09-30,Chaqueta,Ropa,2,229300,12000,Cali
+2895,2025-12-19,Lámpara de mesa,Hogar,4,98100,12000,Barranquilla
+2843,2025-08-04,Mancuernas,Deportes,2,78000,8000,Barranquilla
+1746,2025-12-23,Esterilla de yoga,Deportes,4,72400,8000,Medellín
+1758,2025-09-23,Camiseta,Ropa,1,86700,0,Medellín
+1883,2025-11-09,Esterilla de yoga,Deportes,1,48600,8000,Barranquilla
+1539,2025-06-22,Camiseta,Ropa,3,58900,25000,Cali
+2641,2025-03-16,Esterilla de yoga,Deportes,1,53600,8000,Medellín
+2645,03/03/2025,Licuadora,Hogar,5,213500,15000,Bogotá
+1745,2025-03-10,Portátil,Electrónica,3,3368500,0,Barranquilla
+2631,2025-03-13,Portátil,Electrónica,5,2262600,12000,Medellín
+2447,2025-03-29,Chaqueta,Ropa,2,315600,0,Medellín
+1535,2025-11-04,Bicicleta,Deportes,1,2224200,8000,Cali
+2529,2025-06-07,Camiseta,Ropa,5,48100,0,Barranquilla
+1792,2025-03-22,Chaqueta,Ropa,1,297000,12000,Cali
+2847,21/11/2025,Vestido,Ropa,1,149500,20000,Barranquilla
+2819,2025-10-03,Tablet,Electrónica,5,1332800,8000,Barranquilla
+2178,23/06/2025,Bicicleta,Deportes,5,2780500,0,
+2284,2025-04-10,Tenis para correr,Deportes,4,535700,0,Bogotá
+1818,2025-12-31,Juego de sábanas,Hogar,1,94000,15000,Cali
+2189,2025-05-03,Balón de fútbol,Deportes,5,56700,20000,Medellín
+2062,10/12/2025,Portátil,Electrónica,1,5576800,15000,Medellín
+2736,20/10/2025,Jean,Ropa,4,127900,25000,Barranquilla
+1381,21/07/2025,Vestido,Ropa,3,154500,0,Medellín
+1844,2025-02-27,Aspiradora,Hogar,3,537200,0,
+1393,2025-02-28,Camiseta,Ropa,1,78600,12000,Bogotá
+2163,2025-02-23,Esterilla de yoga,Deportes,3,121100,20000,Medellín
+2128,2025-03-20,Balón de fútbol,Deportes,4,65100,15000,Barranquilla
+2139,2025-10-13,Tenis para correr,Deportes,1,305600,0,Cali
+1848,2025-09-25,Mancuernas,Deportes,1,234100,0,Cali
+1898,20/05/2025,Esterilla de yoga,Deportes,3,141000,12000,Cali
+2716,2025-06-30,Mancuernas,Deportes,5,153200,20000,
+1989,2025-08-01,Sartén antiadherente,Hogar,4,176100,12000,Medellín
+2253,2025-07-08,Mancuernas,Deportes,4,169500,12000,Cali
+2756,11/11/2025,Licuadora,Hogar,5,432800,12000,Medellín
+1042,2025-05-16,Tablet,Electrónica,2,1005000,12000,Bogotá
+1499,2025-07-12,Mancuernas,Deportes,1,150800,15000,Medellín
+1607,23/12/2025,Aspiradora,Hogar,3,995100,25000,Bogotá
+1025,2025-10-29,Licuadora,Hogar,5,231600,8000,Medellín
+1297,21/05/2025,Vestido,Ropa,3,170200,0,Barranquilla
+1442,2025-09-19,Camiseta,Ropa,2,48600,8000,
+2662,2025-09-14,Aspiradora,Hogar,3,1036200,12000,Medellín
+2326,17/02/2025,Licuadora,Hogar,4,158500,15000,Bogotá
+1901,20/02/2025,"Televisor 55""",Electrónica,5,1820300,0,
+1462,2025-09-16,Balón de fútbol,Deportes,2,125500,25000,Barranquilla
+2792,2025-01-01,Juego de sábanas,Hogar,3,150300,0,Bogotá
+1502,2025-11-11,Audífonos inalámbricos,Electrónica,4,388900,25000,Bogotá
+1448,2025-05-15,Tenis para correr,Deportes,5,435700,25000,Bogotá
+2423,06/09/2025,Mancuernas,Deportes,1,136600,15000,Medellín
+2706,2025-04-15,Tablet,Electrónica,3,747200,20000,Cali
+1459,2025-12-03,Audífonos inalámbricos,Electrónica,4,80800,25000,Cali
+2012,29/08/2025,Tablet,Electrónica,1,1727000,12000,Bogotá
+1053,01/04/2025,Juego de sábanas,Hogar,4,245500,0,Medellín
+1560,2025-03-09,Balón de fútbol,Deportes,2,79700,25000,Bogotá
+2367,30/05/2025,Sartén antiadherente,Hogar,2,168300,8000,Medellín
+1317,2025-04-22,Esterilla de yoga,Deportes,2,128200,25000,Bogotá
+2122,2025-07-22,Esterilla de yoga,Deportes,1,42000,0,Medellín
+1503,2025-08-11,Bicicleta,Deportes,2,2136100,0,Bogotá
+1083,14/07/2025,Tenis para correr,Deportes,3,351900,15000,Cali
+2691,22/06/2025,Tablet,Electrónica,3,2033500,20000,Medellín
+1906,2025-12-08,Vestido,Ropa,3,249200,12000,Medellín
+1460,02/05/2025,Smartphone,Electrónica,4,2713300,15000,Bogotá
+1663,2025-01-09,Mancuernas,Deportes,2,100400,20000,Barranquilla
+1168,11/10/2025,Licuadora,Hogar,2,393800,20000,Medellín
+2167,2025-08-05,Zapatos casuales,Ropa,4,249700,25000,Barranquilla
+2256,06/02/2025,Jean,Ropa,3,96700,0,Medellín
+1601,29/11/2025,Jean,Ropa,2,246800,20000,Cali
+2635,2025-06-19,Zapatos casuales,Ropa,1,-245200,0,Bogotá
+2817,16/05/2025,Chaqueta,Ropa,1,359300,15000,Cali
+2794,2025-07-13,Smartphone,Electrónica,4,2828600,25000,Barranquilla
+2668,04/08/2025,Camiseta,Ropa,3,31900,8000,Cali
+2507,2025-08-15,Vestido,Ropa,2,315100,0,Barranquilla
+2518,2025-04-19,Mancuernas,Deportes,1,119100,25000,Barranquilla
+2730,2025-04-02,Chaqueta,Ropa,2,265200,0,Medellín
+1212,30/03/2025,Camiseta,Ropa,1,60300,8000,Barranquilla
+1788,05/12/2025,Balón de fútbol,Deportes,3,58700,25000,Cali
+2886,2025-08-16,Bicicleta,Deportes,2,2304100,8000,Barranquilla
+1272,2025-08-01,"Televisor 55""",Electrónica,4,2068700,15000,Medellín
+1812,20/12/2025,Zapatos casuales,Ropa,5,358900,8000,Barranquilla
+1724,02/09/2025,Portátil,Electrónica,3,5782500,0,Barranquilla

@@ -1,0 +1,286 @@
+id_venta,fecha,producto,categoria,cantidad,precio_unitario,costo_envio,ciudad,ingreso_neto,tipo
+1146,2025-12-13,Portátil,Electrónica,5,5595000,8000,Bogotá,27967000,alto
+1957,2025-06-20,Portátil,Electrónica,5,5563100,0,Cali,27815500,alto
+2803,2025-11-20,Portátil,Electrónica,4,5988600,15000,Medellín,23939400,alto
+2618,2025-03-17,Portátil,Electrónica,4,5701700,25000,Medellín,22781800,alto
+2035,2025-03-02,Portátil,Electrónica,4,5508500,15000,Cali,22019000,alto
+1622,2025-10-03,Smartphone,Electrónica,5,4392200,0,Bogotá,21961000,alto
+1239,2025-01-23,Portátil,Electrónica,4,5480700,12000,Cali,21910800,alto
+2666,2025-02-08,Smartphone,Electrónica,5,4378800,20000,Medellín,21874000,alto
+2373,2025-11-29,Portátil,Electrónica,4,5446100,12000,Barranquilla,21772400,alto
+1199,2025-01-22,Portátil,Electrónica,4,5433200,0,Barranquilla,21732800,alto
+2402,2025-03-26,Smartphone,Electrónica,5,4290500,0,Bogotá,21452500,alto
+2281,2025-07-30,Smartphone,Electrónica,5,4153200,0,Cali,20766000,alto
+2153,2025-01-30,Smartphone,Electrónica,5,4129500,12000,Barranquilla,20635500,alto
+2727,2025-10-31,Smartphone,Electrónica,5,4103300,12000,Barranquilla,20504500,alto
+2514,2025-04-13,Portátil,Electrónica,4,5049700,12000,Bogotá,20186800,alto
+1845,2025-09-05,Portátil,Electrónica,5,3974600,8000,Medellín,19865000,alto
+2413,2025-02-13,Portátil,Electrónica,5,3917400,20000,Medellín,19567000,alto
+1077,2025-07-19,Smartphone,Electrónica,5,3865000,25000,Bogotá,19300000,alto
+1885,2025-08-29,Portátil,Electrónica,5,3761500,25000,Cali,18782500,alto
+1581,2025-05-08,Portátil,Electrónica,4,4613000,12000,Barranquilla,18440000,alto
+2846,2025-12-10,Portátil,Electrónica,4,4580700,15000,Bogotá,18307800,alto
+1724,2025-09-02,Portátil,Electrónica,3,5782500,0,Barranquilla,17347500,alto
+1016,2025-08-28,Portátil,Electrónica,5,3464600,12000,Bogotá,17311000,alto
+1943,2025-01-28,Portátil,Electrónica,4,4298900,8000,Desconocida,17187600,alto
+2880,2025-08-03,Portátil,Electrónica,4,4278600,15000,Medellín,17099400,alto
+1440,2025-07-23,"Televisor 55""",Electrónica,5,3412800,12000,Barranquilla,17052000,alto
+1285,2025-08-31,Smartphone,Electrónica,5,3411600,15000,Medellín,17043000,alto
+1475,2025-08-10,Smartphone,Electrónica,4,4211700,15000,Bogotá,16831800,alto
+1940,2025-08-16,"Televisor 55""",Electrónica,5,3321600,20000,Cali,16588000,alto
+2921,2025-12-18,Portátil,Electrónica,5,3304000,8000,Medellín,16512000,alto
+2703,2025-08-14,Smartphone,Electrónica,5,3300900,12000,Bogotá,16492500,alto
+1162,2025-03-11,Smartphone,Electrónica,4,4071600,15000,Cali,16271400,alto
+1179,2025-11-30,"Televisor 55""",Electrónica,5,3249700,25000,Medellín,16223500,alto
+1236,2025-09-13,"Televisor 55""",Electrónica,5,3222400,20000,Bogotá,16092000,alto
+1870,2025-08-20,Smartphone,Electrónica,5,3211300,12000,Barranquilla,16044500,alto
+1189,2025-10-17,Smartphone,Electrónica,4,4005500,0,Medellín,16022000,alto
+2649,2025-06-30,Smartphone,Electrónica,5,3192500,12000,Desconocida,15950500,alto
+1329,2025-08-03,"Televisor 55""",Electrónica,5,3176100,0,Medellín,15880500,alto
+2617,2025-10-18,Portátil,Electrónica,3,5160900,12000,Bogotá,15470700,alto
+1306,2025-04-06,Portátil,Electrónica,3,5130600,0,Bogotá,15391800,alto
+1011,2025-06-11,Smartphone,Electrónica,4,3822800,12000,Bogotá,15279200,alto
+1552,2025-03-28,Portátil,Electrónica,5,3021500,8000,Barranquilla,15099500,alto
+1113,2025-11-01,Portátil,Electrónica,4,3747100,12000,Bogotá,14976400,alto
+2790,2025-10-28,Smartphone,Electrónica,4,3728200,12000,Cali,14900800,alto
+1260,2025-05-02,Smartphone,Electrónica,4,3709800,0,Cali,14839200,alto
+1362,2025-05-24,"Televisor 55""",Electrónica,5,2963500,20000,Bogotá,14797500,alto
+2888,2025-07-28,"Televisor 55""",Electrónica,5,2959400,15000,Barranquilla,14782000,alto
+1569,2025-02-26,"Televisor 55""",Electrónica,5,2941800,25000,Barranquilla,14684000,alto
+1720,2025-12-24,Bicicleta,Deportes,5,2933000,8000,Desconocida,14657000,alto
+2934,2025-05-22,"Televisor 55""",Electrónica,5,2887400,12000,Barranquilla,14425000,alto
+2370,2025-03-02,Bicicleta,Deportes,5,2879100,25000,Desconocida,14370500,alto
+2712,2025-10-22,Smartphone,Electrónica,5,2848500,25000,Desconocida,14217500,alto
+2410,2025-11-26,Bicicleta,Deportes,5,2830700,0,Barranquilla,14153500,alto
+2226,2025-02-04,"Televisor 55""",Electrónica,5,2811800,8000,Medellín,14051000,alto
+1070,2025-12-23,Portátil,Electrónica,5,2797200,15000,Bogotá,13971000,alto
+1383,2025-03-13,Portátil,Electrónica,3,4659200,8000,Cali,13969600,alto
+1175,2025-07-25,"Televisor 55""",Electrónica,4,3497600,25000,Bogotá,13965400,alto
+2875,2025-02-26,Portátil,Electrónica,5,2795100,12000,Medellín,13963500,alto
+1037,2025-09-15,"Televisor 55""",Electrónica,5,2793100,8000,Bogotá,13957500,alto
+2178,2025-06-23,Bicicleta,Deportes,5,2780500,0,Desconocida,13902500,alto
+2220,2025-01-18,"Televisor 55""",Electrónica,4,3456700,12000,Bogotá,13814800,alto
+1670,2025-12-19,Portátil,Electrónica,3,4583600,15000,Cali,13735800,alto
+1683,2025-10-14,"Televisor 55""",Electrónica,5,2734300,12000,Desconocida,13659500,alto
+1223,2025-05-02,Portátil,Electrónica,4,3393600,20000,Cali,13554400,alto
+2215,2025-02-11,Portátil,Electrónica,5,2697900,0,Medellín,13489500,alto
+2394,2025-06-06,Smartphone,Electrónica,5,2700600,15000,Bogotá,13488000,alto
+1184,2025-12-07,Portátil,Electrónica,4,3349800,25000,Bogotá,13374200,alto
+1283,2025-07-21,Smartphone,Electrónica,3,4405300,12000,Cali,13203900,alto
+1665,2025-03-08,"Televisor 55""",Electrónica,5,2619800,20000,Bogotá,13079000,alto
+2603,2025-12-25,Smartphone,Electrónica,5,2612300,15000,Cali,13046500,alto
+2320,2025-07-11,"Televisor 55""",Electrónica,4,3264800,15000,Barranquilla,13044200,alto
+1904,2025-03-08,"Televisor 55""",Electrónica,4,3255900,25000,Medellín,12998600,alto
+1968,2025-04-15,Smartphone,Electrónica,5,2586000,25000,Bogotá,12905000,alto
+2129,2025-04-14,Portátil,Electrónica,3,4299400,20000,Barranquilla,12878200,alto
+2241,2025-03-12,"Televisor 55""",Electrónica,4,3213500,25000,Bogotá,12829000,alto
+2656,2025-07-11,"Televisor 55""",Electrónica,5,2550600,25000,Bogotá,12728000,alto
+1856,2025-04-02,"Televisor 55""",Electrónica,5,2525000,20000,Barranquilla,12605000,alto
+1519,2025-10-18,Portátil,Electrónica,5,2513500,20000,Desconocida,12547500,alto
+2151,2025-01-06,Portátil,Electrónica,5,2496900,0,Bogotá,12484500,alto
+2161,2025-01-03,Portátil,Electrónica,4,3121600,12000,Desconocida,12474400,alto
+1538,2025-07-11,Tablet,Electrónica,5,2498900,25000,Desconocida,12469500,alto
+1359,2025-07-13,"Televisor 55""",Electrónica,5,2489000,15000,Bogotá,12430000,alto
+1190,2025-04-21,"Televisor 55""",Electrónica,4,3068400,15000,Barranquilla,12258600,alto
+1960,2025-08-27,"Televisor 55""",Electrónica,5,2451000,0,Cali,12255000,alto
+2725,2025-07-01,"Televisor 55""",Electrónica,4,3055900,15000,Barranquilla,12208600,alto
+1553,2025-11-21,Smartphone,Electrónica,4,3035000,15000,Barranquilla,12125000,alto
+1545,2025-05-13,Portátil,Electrónica,5,2424600,8000,Cali,12115000,alto
+2897,2025-10-16,Smartphone,Electrónica,3,4044600,25000,Cali,12108800,alto
+2295,2025-06-17,Portátil,Electrónica,3,4001300,20000,Medellín,11983900,alto
+1428,2025-03-03,"Televisor 55""",Electrónica,4,2982500,25000,Desconocida,11905000,alto
+2039,2025-10-30,Portátil,Electrónica,4,2979900,20000,Cali,11899600,alto
+2536,2025-03-05,Smartphone,Electrónica,3,3954100,15000,Barranquilla,11847300,alto
+1719,2025-06-16,"Televisor 55""",Electrónica,4,2928000,15000,Cali,11697000,alto
+1156,2025-03-14,Portátil,Electrónica,2,5847900,25000,Barranquilla,11670800,alto
+2605,2025-12-08,Bicicleta,Deportes,4,2916900,15000,Desconocida,11652600,alto
+1971,2025-09-24,Smartphone,Electrónica,3,3872800,15000,Cali,11603400,alto
+2383,2025-05-31,Tablet,Electrónica,5,2318800,15000,Medellín,11579000,alto
+2613,2025-12-23,Smartphone,Electrónica,4,2894800,12000,Medellín,11567200,alto
+2741,2025-12-28,Portátil,Electrónica,5,2311800,12000,Medellín,11547000,alto
+2073,2025-07-31,Portátil,Electrónica,3,3831500,25000,Barranquilla,11469500,alto
+1959,2025-01-29,Tablet,Electrónica,5,2273600,25000,Cali,11343000,alto
+2631,2025-03-13,Portátil,Electrónica,5,2262600,12000,Medellín,11301000,alto
+1238,2025-02-13,Bicicleta,Deportes,5,2261600,12000,Bogotá,11296000,alto
+2794,2025-07-13,Smartphone,Electrónica,4,2828600,25000,Barranquilla,11289400,alto
+1006,2025-05-31,Portátil,Electrónica,5,2223100,12000,Medellín,11103500,alto
+1579,2025-02-02,Portátil,Electrónica,3,3706800,25000,Cali,11095400,alto
+1523,2025-06-19,Portátil,Electrónica,2,5547300,0,Barranquilla,11094600,alto
+2813,2025-04-22,Smartphone,Electrónica,3,3697200,15000,Bogotá,11076600,alto
+1203,2025-06-23,Portátil,Electrónica,2,5469200,12000,Medellín,10926400,alto
+2938,2025-02-04,Smartphone,Electrónica,3,3634000,12000,Barranquilla,10890000,alto
+2696,2025-06-01,Smartphone,Electrónica,3,3631100,20000,Barranquilla,10873300,alto
+1460,2025-05-02,Smartphone,Electrónica,4,2713300,15000,Bogotá,10838200,alto
+1975,2025-03-24,Bicicleta,Deportes,5,2161000,12000,Medellín,10793000,alto
+1620,2025-07-11,Tablet,Electrónica,5,2162000,20000,Barranquilla,10790000,alto
+2282,2025-06-16,"Televisor 55""",Electrónica,4,2657500,15000,Medellín,10615000,alto
+1575,2025-08-22,Portátil,Electrónica,3,3541000,15000,Barranquilla,10608000,alto
+1884,2025-06-09,Tablet,Electrónica,5,2116400,0,Desconocida,10582000,alto
+2499,2025-09-02,Tablet,Electrónica,5,2112500,0,Cali,10562500,alto
+2480,2025-10-10,Bicicleta,Deportes,4,2637600,8000,Medellín,10542400,alto
+2601,2025-12-21,Smartphone,Electrónica,3,3488900,15000,Medellín,10451700,alto
+1090,2025-06-27,Tablet,Electrónica,5,2087000,15000,Cali,10420000,alto
+1520,2025-05-27,Tablet,Electrónica,5,2081100,12000,Barranquilla,10393500,alto
+2088,2025-06-15,"Televisor 55""",Electrónica,4,2597100,25000,Medellín,10363400,alto
+1611,2025-05-23,Portátil,Electrónica,5,2066600,12000,Medellín,10321000,alto
+1580,2025-10-23,Tablet,Electrónica,5,2058300,8000,Cali,10283500,alto
+2196,2025-09-04,"Televisor 55""",Electrónica,3,3387000,20000,Cali,10141000,alto
+1745,2025-03-10,Portátil,Electrónica,3,3368500,0,Barranquilla,10105500,alto
+2165,2025-03-08,"Televisor 55""",Electrónica,4,2522300,8000,Barranquilla,10081200,alto
+2675,2025-12-23,Portátil,Electrónica,2,5039300,15000,Barranquilla,10063600,alto
+1768,2025-03-12,Portátil,Electrónica,3,3358200,12000,Medellín,10062600,alto
+2209,2025-12-04,Bicicleta,Deportes,5,2013900,25000,Medellín,10044500,alto
+1916,2025-05-29,Portátil,Electrónica,2,5017900,8000,Bogotá,10027800,alto
+1992,2025-05-20,"Televisor 55""",Electrónica,4,2496100,8000,Barranquilla,9976400,alto
+2599,2025-10-22,"Televisor 55""",Electrónica,3,3321600,8000,Desconocida,9956800,alto
+2552,2025-07-12,Smartphone,Electrónica,3,3311900,25000,Barranquilla,9910700,alto
+1388,2025-04-24,"Televisor 55""",Electrónica,5,1967600,25000,Medellín,9813000,alto
+1551,2025-04-01,Portátil,Electrónica,3,3263800,25000,Bogotá,9766400,alto
+1030,2025-02-25,Portátil,Electrónica,2,4885700,8000,Medellín,9763400,alto
+1751,2025-09-12,Bicicleta,Deportes,5,1953000,8000,Cali,9757000,alto
+1321,2025-08-01,Portátil,Electrónica,4,2441000,20000,Bogotá,9744000,alto
+2845,2025-10-22,Smartphone,Electrónica,5,1912300,15000,Barranquilla,9546500,alto
+2777,2025-07-12,Portátil,Electrónica,2,4766900,0,Medellín,9533800,alto
+2195,2025-11-14,"Televisor 55""",Electrónica,3,3181500,25000,Medellín,9519500,alto
+1526,2025-07-28,Smartphone,Electrónica,4,2378500,20000,Cali,9494000,alto
+1688,2025-02-04,Portátil,Electrónica,4,2376700,25000,Medellín,9481800,alto
+2757,2025-02-16,"Televisor 55""",Electrónica,3,3164100,12000,Bogotá,9480300,alto
+2621,2025-08-09,Portátil,Electrónica,3,3153900,25000,Bogotá,9436700,alto
+1986,2025-11-05,Bicicleta,Deportes,5,1879000,20000,Bogotá,9375000,alto
+2145,2025-04-16,Smartphone,Electrónica,3,3093700,8000,Cali,9273100,alto
+1311,2025-04-05,Portátil,Electrónica,2,4643900,15000,Cali,9272800,alto
+1249,2025-06-29,Bicicleta,Deportes,4,2317500,0,Cali,9270000,alto
+1926,2025-12-14,Smartphone,Electrónica,4,2319600,12000,Bogotá,9266400,alto
+2539,2025-07-11,"Televisor 55""",Electrónica,5,1844600,25000,Cali,9198000,alto
+2425,2025-02-22,Bicicleta,Deportes,5,1842600,20000,Medellín,9193000,alto
+1789,2025-11-29,"Televisor 55""",Electrónica,4,2297200,8000,Barranquilla,9180800,alto
+1045,2025-03-21,"Televisor 55""",Electrónica,3,3062100,12000,Medellín,9174300,alto
+1901,2025-02-20,"Televisor 55""",Electrónica,5,1820300,0,Desconocida,9101500,alto
+1920,2025-09-13,Tablet,Electrónica,5,1822500,15000,Bogotá,9097500,alto
+1268,2025-10-31,Tablet,Electrónica,5,1817900,8000,Medellín,9081500,alto
+1849,2025-06-20,Tablet,Electrónica,4,2256600,0,Bogotá,9026400,alto
+1204,2025-09-29,Tablet,Electrónica,5,1803100,8000,Cali,9007500,alto
+1816,2025-11-21,"Televisor 55""",Electrónica,3,3000600,0,Desconocida,9001800,alto
+2070,2025-08-15,Tablet,Electrónica,4,2247200,0,Desconocida,8988800,alto
+1018,2025-05-15,Bicicleta,Deportes,5,1798200,8000,Bogotá,8983000,alto
+2770,2025-09-02,Bicicleta,Deportes,5,1783600,0,Cali,8918000,alto
+1516,2025-12-16,Portátil,Electrónica,4,2221300,8000,Medellín,8877200,alto
+2434,2025-03-08,"Televisor 55""",Electrónica,3,2961000,12000,Cali,8871000,alto
+2742,2025-10-28,"Televisor 55""",Electrónica,4,2218100,8000,Medellín,8864400,alto
+2612,2025-04-23,Smartphone,Electrónica,2,4418800,12000,Barranquilla,8825600,alto
+1710,2025-08-26,Portátil,Electrónica,2,4416000,8000,Cali,8824000,alto
+2606,2025-02-09,Smartphone,Electrónica,2,4402600,25000,Bogotá,8780200,alto
+2085,2025-04-16,Bicicleta,Deportes,5,1748900,8000,Cali,8736500,alto
+1276,2025-03-23,Bicicleta,Deportes,3,2917900,20000,Cali,8733700,alto
+1177,2025-11-21,Smartphone,Electrónica,5,1745100,20000,Cali,8705500,alto
+1840,2025-06-19,Smartphone,Electrónica,3,2894100,0,Medellín,8682300,alto
+1807,2025-01-22,Bicicleta,Deportes,5,1740600,25000,Barranquilla,8678000,alto
+1867,2025-06-16,Tablet,Electrónica,5,1732500,0,Barranquilla,8662500,alto
+2527,2025-04-07,"Televisor 55""",Electrónica,4,2171700,25000,Medellín,8661800,alto
+2495,2025-10-19,Smartphone,Electrónica,5,1722800,0,Barranquilla,8614000,alto
+1479,2025-11-26,Bicicleta,Deportes,5,1722300,8000,Bogotá,8603500,alto
+1531,2025-11-01,Smartphone,Electrónica,4,2115400,8000,Barranquilla,8453600,alto
+2713,2025-11-07,Tablet,Electrónica,4,2116600,25000,Barranquilla,8441400,alto
+1059,2025-06-26,"Televisor 55""",Electrónica,3,2814200,15000,Bogotá,8427600,alto
+2542,2025-06-12,Bicicleta,Deportes,5,1686900,8000,Desconocida,8426500,alto
+2565,2025-06-15,"Televisor 55""",Electrónica,4,2105800,8000,Cali,8415200,alto
+1514,2025-09-22,Tablet,Electrónica,5,1685300,25000,Medellín,8401500,alto
+1657,2025-11-28,Bicicleta,Deportes,4,2099700,0,Medellín,8398800,alto
+1417,2025-05-18,Bicicleta,Deportes,4,2070300,15000,Barranquilla,8266200,alto
+1272,2025-08-01,"Televisor 55""",Electrónica,4,2068700,15000,Medellín,8259800,alto
+1820,2025-01-07,Tablet,Electrónica,4,2054300,15000,Barranquilla,8202200,alto
+1546,2025-06-07,Smartphone,Electrónica,4,2050100,12000,Cali,8188400,alto
+2023,2025-05-29,Bicicleta,Deportes,4,2018600,8000,Desconocida,8066400,alto
+1293,2025-10-15,Smartphone,Electrónica,3,2671000,25000,Barranquilla,7988000,alto
+2701,2025-05-22,Portátil,Electrónica,3,2637200,15000,Medellín,7896600,alto
+1224,2025-06-08,Bicicleta,Deportes,4,1974800,8000,Cali,7891200,alto
+1630,2025-03-11,Bicicleta,Deportes,4,1973600,20000,Cali,7874400,alto
+1889,2025-05-23,Smartphone,Electrónica,3,2621300,8000,Cali,7855900,alto
+2528,2025-04-08,Bicicleta,Deportes,5,1565800,0,Cali,7829000,alto
+2575,2025-08-01,"Televisor 55""",Electrónica,3,2598800,12000,Cali,7784400,alto
+2835,2025-08-30,Bicicleta,Deportes,5,1558400,25000,Barranquilla,7767000,alto
+2502,2025-07-04,Bicicleta,Deportes,5,1545800,15000,Bogotá,7714000,alto
+2763,2025-12-27,"Televisor 55""",Electrónica,4,1925600,0,Bogotá,7702400,alto
+1366,2025-02-08,"Televisor 55""",Electrónica,3,2543100,20000,Barranquilla,7609300,alto
+1548,2025-12-15,Bicicleta,Deportes,4,1901100,20000,Cali,7584400,alto
+1290,2025-09-26,Tablet,Electrónica,5,1512900,15000,Medellín,7549500,alto
+2420,2025-07-24,Bicicleta,Deportes,5,1514800,25000,Barranquilla,7549000,alto
+2454,2025-04-15,Bicicleta,Deportes,5,1513400,25000,Barranquilla,7542000,alto
+1488,2025-06-19,Tablet,Electrónica,5,1508200,8000,Desconocida,7533000,alto
+1809,2025-01-22,Portátil,Electrónica,2,3773300,20000,Barranquilla,7526600,alto
+1498,2025-08-13,"Televisor 55""",Electrónica,4,1881900,8000,Barranquilla,7519600,alto
+2175,2025-10-21,"Televisor 55""",Electrónica,3,2509900,20000,Barranquilla,7509700,alto
+1361,2025-12-21,Smartphone,Electrónica,5,1503400,15000,Cali,7502000,alto
+1289,2025-12-02,Tablet,Electrónica,5,1501700,20000,Medellín,7488500,alto
+2309,2025-12-23,Smartphone,Electrónica,2,3745500,20000,Barranquilla,7471000,alto
+1418,2025-05-23,"Televisor 55""",Electrónica,3,2484800,15000,Barranquilla,7439400,alto
+1304,2025-05-28,Bicicleta,Deportes,3,2463000,12000,Bogotá,7377000,alto
+1935,2025-11-13,Tablet,Electrónica,3,2455900,20000,Desconocida,7347700,alto
+1091,2025-01-07,Tablet,Electrónica,4,1830300,15000,Bogotá,7306200,alto
+1780,2025-06-28,Portátil,Electrónica,2,3636500,12000,Cali,7261000,alto
+2335,2025-02-02,Portátil,Electrónica,3,2411200,0,Medellín,7233600,alto
+1632,2025-11-02,"Televisor 55""",Electrónica,4,1808600,20000,Bogotá,7214400,alto
+2933,2025-11-07,Bicicleta,Deportes,5,1416300,15000,Bogotá,7066500,alto
+2567,2025-01-06,"Televisor 55""",Electrónica,3,2341600,8000,Barranquilla,7016800,alto
+1671,2025-10-27,Smartphone,Electrónica,3,2319100,12000,Barranquilla,6945300,alto
+2185,2025-10-05,"Televisor 55""",Electrónica,2,3465600,12000,Medellín,6919200,alto
+1031,2025-05-23,Bicicleta,Deportes,4,1728100,8000,Bogotá,6904400,alto
+1903,2025-12-03,"Televisor 55""",Electrónica,2,3395500,20000,Bogotá,6771000,alto
+1646,2025-01-06,Portátil,Electrónica,2,3391800,20000,Medellín,6763600,alto
+1939,2025-04-01,"Televisor 55""",Electrónica,2,3372300,0,Barranquilla,6744600,alto
+2375,2025-10-21,Tablet,Electrónica,4,1688700,12000,Bogotá,6742800,alto
+2819,2025-10-03,Tablet,Electrónica,5,1332800,8000,Barranquilla,6656000,alto
+1944,2025-03-11,Bicicleta,Deportes,4,1652100,25000,Medellín,6583400,alto
+2810,2025-01-02,Bicicleta,Deportes,3,2197700,12000,Cali,6581100,alto
+1067,2025-04-26,Smartphone,Electrónica,2,3256600,8000,Bogotá,6505200,alto
+1015,2025-03-20,"Televisor 55""",Electrónica,2,3263900,25000,Barranquilla,6502800,alto
+1673,2025-10-12,Bicicleta,Deportes,4,1614500,12000,Desconocida,6446000,alto
+1699,2025-02-21,Smartphone,Electrónica,3,2141800,12000,Cali,6413400,alto
+2584,2025-10-23,Tablet,Electrónica,4,1602400,25000,Barranquilla,6384600,alto
+1217,2025-02-13,Bicicleta,Deportes,3,2109100,20000,Barranquilla,6307300,alto
+2503,2025-11-09,Bicicleta,Deportes,5,1259400,0,Medellín,6297000,alto
+1527,2025-02-03,Tablet,Electrónica,3,2103800,25000,Barranquilla,6286400,alto
+1085,2025-05-07,"Televisor 55""",Electrónica,2,3082200,0,Medellín,6164400,alto
+1796,2025-08-07,Bicicleta,Deportes,3,2060400,20000,Cali,6161200,alto
+1568,2025-04-17,Tablet,Electrónica,4,1543100,12000,Medellín,6160400,alto
+2249,2025-04-14,Smartphone,Electrónica,4,1534200,8000,Barranquilla,6128800,alto
+1000,2025-05-06,"Televisor 55""",Electrónica,2,3060600,8000,Bogotá,6113200,alto
+2691,2025-06-22,Tablet,Electrónica,3,2033500,20000,Medellín,6080500,alto
+1017,2025-11-25,Tablet,Electrónica,3,2026700,0,Cali,6080100,alto
+2003,2025-10-06,Tablet,Electrónica,3,2030000,12000,Cali,6078000,alto
+1026,2025-01-31,"Televisor 55""",Electrónica,2,3003300,0,Bogotá,6006600,alto
+1332,2025-04-30,Aspiradora,Hogar,5,1193800,12000,Cali,5957000,alto
+1351,2025-01-31,Aspiradora,Hogar,5,1190800,0,Bogotá,5954000,alto
+2157,2025-10-04,Bicicleta,Deportes,3,1945000,8000,Bogotá,5827000,alto
+2889,2025-10-03,Portátil,Electrónica,1,5826100,25000,Bogotá,5801100,alto
+1658,2025-03-24,Smartphone,Electrónica,2,2879200,25000,Bogotá,5733400,alto
+2135,2025-10-28,Bicicleta,Deportes,3,1916800,20000,Barranquilla,5730400,alto
+2083,2025-08-21,Tablet,Electrónica,4,1426800,0,Medellín,5707200,alto
+1234,2025-11-08,Aspiradora,Hogar,5,1143200,15000,Bogotá,5701000,alto
+1131,2025-09-18,Bicicleta,Deportes,2,2828100,0,Cali,5656200,alto
+2062,2025-12-10,Portátil,Electrónica,1,5576800,15000,Medellín,5561800,alto
+2608,2025-05-29,"Televisor 55""",Electrónica,2,2764400,20000,Medellín,5508800,alto
+2081,2025-12-26,Portátil,Electrónica,2,2712900,0,Barranquilla,5425800,alto
+2822,2025-11-20,"Televisor 55""",Electrónica,2,2679000,15000,Medellín,5343000,alto
+1509,2025-07-09,Tablet,Electrónica,4,1336300,12000,Desconocida,5333200,alto
+2524,2025-06-15,Tablet,Electrónica,3,1771400,0,Desconocida,5314200,alto
+2456,2025-04-05,Portátil,Electrónica,2,2644200,8000,Barranquilla,5280400,alto
+1515,2025-03-27,Portátil,Electrónica,2,2608800,8000,Medellín,5209600,alto
+2844,2025-06-27,Portátil,Electrónica,1,5205500,25000,Barranquilla,5180500,alto
+2355,2025-06-10,Tablet,Electrónica,4,1298700,20000,Bogotá,5174800,alto
+2101,2025-10-16,Aspiradora,Hogar,5,1031400,8000,Bogotá,5149000,alto
+2881,2025-11-09,Tablet,Electrónica,5,1026000,20000,Bogotá,5110000,alto
+1395,2025-11-19,Bicicleta,Deportes,2,2555100,8000,Barranquilla,5102200,alto
+1028,2025-07-28,Bicicleta,Deportes,2,2526200,0,Bogotá,5052400,alto
+1352,2025-11-19,"Televisor 55""",Electrónica,2,2501100,0,Desconocida,5002200,alto
+2710,2025-06-10,Tablet,Electrónica,5,1001800,25000,Cali,4984000,alto
+1979,2025-09-13,"Televisor 55""",Electrónica,2,2487800,15000,Cali,4960600,alto
+2173,2025-10-29,Smartphone,Electrónica,4,1240100,0,Cali,4960400,alto
+2069,2025-07-16,Smartphone,Electrónica,3,1661300,25000,Cali,4958900,alto
+1795,2025-07-15,Bicicleta,Deportes,5,993100,25000,Medellín,4940500,alto
+2322,2025-10-17,"Televisor 55""",Electrónica,2,2454200,8000,Barranquilla,4900400,alto
+1941,2025-06-16,Bicicleta,Deportes,2,2443600,0,Cali,4887200,alto
+1002,2025-11-29,Tablet,Electrónica,5,977800,15000,Medellín,4874000,alto
+2531,2025-07-11,Smartphone,Electrónica,2,2443500,20000,Medellín,4867000,alto
+1585,2025-08-16,Bicicleta,Deportes,5,973400,15000,Bogotá,4852000,alto
+1111,2025-02-20,Tablet,Electrónica,2,2424200,25000,Medellín,4823400,alto
